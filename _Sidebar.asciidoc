@@ -1,2 +1,2 @@
-link:Home[]
+link:Home[] +
 link:Structure-overview[Structure overview]
