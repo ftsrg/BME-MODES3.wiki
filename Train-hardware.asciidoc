@@ -43,4 +43,4 @@ Component owners: Zsolti, Bálint
  * Configuration and monitoring dashboard: show the deployed softwares and their state (running/stopped)
  * local monitor (powered by a raspberry PI) with a screen
  * Bálintnak can use the MoDeS3 as a case study for his work during his MSc studies (executing CEP on the PRU). In the summer he plans to work on the project, but he is not planning to participate in a 7/24 shift.
- * Zsolti is going for a passive semester and will look for a job. His time depends on his boss at the firm.
+ * Zsolti is going for a passive semester and will continue to work at his current workplace. His time depends on his boss at the firm.
