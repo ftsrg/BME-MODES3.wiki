@@ -1,15 +1,14 @@
 = Train hardware
 
-Component owners: Zsolti, Bálint
+Component owners: Zsolti, Bálint +
+Date of assessment: 2016. 05. 06.
 
-== Current status and parts (2016-05-06):
-
+== Current status
  * Railroad network: condition is OK. Parts:
    ** 15 sections
    ** 5 regular switches
    ** 1 English switch
    ** 7 switch controller (English switch uses 2)
-
  * Ethernet network:
    ** Two ethernet switches
    ** 6 BeagleBone Black (BBB) units (1 for each switch).
@@ -28,13 +27,12 @@ Component owners: Zsolti, Bálint
  * Red multimouse: send controls for trains and switches
  * Ansible is used for deploying software to the platform
 
-
-== Issues
+== Issues and TODOs
  * Switch control can burn out easily. Assumed reason: the low quality switch decoder. This issue is non-blocking. Workaround: cache a backup module (approx. price: 5000 HUF).
  * Integration of the PC adapter card. Using this device, a PC can also control the switches and trains, but cannot be a master controller, which means a master multimouse has to be connected as well. Further drawback: the JMRI library (Java Model Railroad Interface) is incredibly slow (~6sec delay on switch control signals)
 
 
-== Development directions:
+== Development directions and plans
  * Eliminate SPOFs. It is a challenging task, because in the current version every item is a SPOF when the system is running
    * RaspberryPI: hot backup can easily be added to the current configuration
    * The others are hard to replicate
@@ -42,5 +40,5 @@ Component owners: Zsolti, Bálint
  * Replace the wooden desk. Bálint finds this task to be too time consuming, and Zsolti also have other things to do.
  * Configuration and monitoring dashboard: show the deployed softwares and their state (running/stopped)
  * local monitor (powered by a raspberry PI) with a screen
- * Bálintnak can use the MoDeS3 as a case study for his work during his MSc studies (executing CEP on the PRU). In the summer he plans to work on the project, but he is not planning to participate in a 7/24 shift.
+ * Bálintnak can use the MoDeS3 as a case study for his work during his MSc studies (executing CEP on the PRU). In Summer he plans to work on the project, but he is not planning to participate in a 7/24 shift.
  * Zsolti is going for a passive semester and will continue to work at his current workplace. His time depends on his boss at the firm.
