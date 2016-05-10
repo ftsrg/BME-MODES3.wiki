@@ -1,3 +1,3 @@
 link:Home[] +
-link:Structure-overview[Structure overview] +
-link:Meeting-logs[Meeting logs]
+link:Structure-overview[Structure Overview] +
+link:Meeting-logs[Meeting Logs]
