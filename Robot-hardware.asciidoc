@@ -13,7 +13,7 @@ Date of assessment: 2016-05-08
 ** Used for detecting the end-states of lifting and rotating
 * LEGO EV3 (controller module)
 ** Runs a modified Debian Linux system from an SD card (name of the distribution: ev3dev)
-** Python MQTT client, which talks to an external broker (ev3remo.i42.hu)
+** Python MQTT client, which talks to an MQTT broker running locally
 *** The client received the control from the Yakindu statechart and sent events and sensor data back to the channel
 * LEGO parts
 ** Certain parts of the robot are made from given color to represent a CV marker
