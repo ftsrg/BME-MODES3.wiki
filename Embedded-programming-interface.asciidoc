@@ -1,6 +1,7 @@
 = Embedded Programming Interface
 
-Component owners: Beni, Zsolti, Bálint
+Component owners: Beni, Zsolti, Bálint +
+Date of assessment: 2016-05-10
 
 == Current status:
 
