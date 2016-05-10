@@ -8,7 +8,7 @@ Date of assessment: 2016. 05. 09.
 ** The train can move either clockwise or counterclockwise on the track
 ** The live model contains the following:
 *** Section model: describes sections and switches
-*** Train model: current position and speed vector of the trains
+*** Train model: current position, direction and speed of the trains
 * VQL patterns describe unsafe situations
 * The live model is built from the information obtained from CV
 ** Markers have different colors
