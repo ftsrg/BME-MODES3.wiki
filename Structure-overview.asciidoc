@@ -3,6 +3,7 @@
 We separated the components of the demonstrator into the following categories:
 
 * link:Train-hardware[Train infrastructure]
+* link:Embedded-programming-interface[Embedded programming interface]
 
 * link:Safety-logic-software[Distributed safety logic]
 * link:Safety-cv-software[CV-based safety logic]
