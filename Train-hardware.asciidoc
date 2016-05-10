@@ -30,6 +30,7 @@ Date of assessment: 2016. 05. 06.
 == Issues and TODOs
  * Switch control can burn out easily. Assumed reason: the low quality switch decoder. This issue is non-blocking. Workaround: cache a backup module (approx. price: 5000 HUF).
  * Integration of the PC adapter card. Using this device, a PC can also control the switches and trains, but cannot be a master controller, which means a master multimouse has to be connected as well. Further drawback: the JMRI library (Java Model Railroad Interface) is incredibly slow (~6sec delay on switch control signals)
+ * Move hardware designs to the open source repository
 
 
 == Development directions and plans
