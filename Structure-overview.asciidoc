@@ -10,4 +10,5 @@ We separated the components of the demonstrator into the following categories:
 
 * link:Robot-hardware[Robot Arm]
 * link:Robot-software[Robot Control Software]
+* link:Robot-cv-software[CV-based Robot Supervision]
 * link:Robot-model[Robot Model]
