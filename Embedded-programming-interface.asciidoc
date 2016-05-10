@@ -15,7 +15,7 @@ Date of assessment: 2016-05-10
  * SerialMonitor: a Java component for monitoring the Arduino software using serial communication (UART) outside the Arduino IDE
  * Documentation: link:https://github.com/FTSRG/BME-MODES3[MoDeS3 main repository readme contains links to the documentation]
 
-== Issues
+== Issues and TODOs
  * PiClient-MQTT: DCC (Digital Command and Control) API is missing, so that the switches cannot be controlled yet.
  * Testing
  * Javadoc
