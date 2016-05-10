@@ -1,6 +1,6 @@
 = Computer Vision-based Robot Supervision
 
-Feature owner: Geri
+Feature owner: Geri +
 Date of assessment: 2016. 05. 08.
 
 == Current status
