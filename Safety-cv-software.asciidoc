@@ -27,7 +27,7 @@ Date of assessment: 2016. 05. 09.
 * The base color of the table affects the white-balance in an undesired way. A white desk or some A4 sized blank papers would mitigate this issue
 ** A short term advice: fix the helper marker to the desk permanently
 
-== Future development direction
+== Development directions and plans
 * The metamodel for the live model should be replaced
 ** This is a big task
 ** Bálint has started developing this
@@ -35,5 +35,6 @@ Date of assessment: 2016. 05. 09.
 ** According to Laci, this wouldn't take too long to do
 * The new lamps should could be mounted to the camera scaffold
 ** Alternate configuration: 4 lamps to the 4 different corners
+* A long-term plan is to integrate the live model with the distributed logic. The low-level distributed logic implements a fail-stop operation mode, and only a system restart can bring the system back to operation. The purpose of the CV would be to prevent the intervention of the low level logic, and use the latter as a second (backup) safety mechanism
 * Bálint plans to continue the work with the project (not all summer)
 * Laci: almost the same as Bálint, wants to limit the amount of work on the project
