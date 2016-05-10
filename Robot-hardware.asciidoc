@@ -36,6 +36,7 @@ Date of assessment: 2016-05-08
 ** Shows some instability in the WiFi connection
 ** Rebooting takes eternity
 * *The tasks implemented in python and the features of the Yakindu statechart are not declared.* Also, a specification for the task is necessary
+* Use the MQTT broker of the table (which runs on a PI3)
 
 == Development directions and plans
 * The current controller has low performance.
