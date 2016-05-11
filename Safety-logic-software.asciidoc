@@ -1,7 +1,7 @@
 = Distributed Logic
 
 Component owner: Beni +
-Date of assessment: 2016. 05. 10.
+Date of assessment: 2016-05-10
 
 == Current status
 
