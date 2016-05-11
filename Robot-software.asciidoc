@@ -1,7 +1,7 @@
 = Robot Control Software
 
 Component owner: Anna, Marci +
-Date of assessment: 2016. 05. 10.
+Date of assessment: 2016-05-10
 
 == Current status
 
