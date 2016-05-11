@@ -1,7 +1,7 @@
 = Robot Control Software
 
 Component owner: Krisztián +
-Date of assessment: 2016. 05. 10.
+Date of assessment: 2016-05-10
 
 == Current status
  * There are three main parts of the model
