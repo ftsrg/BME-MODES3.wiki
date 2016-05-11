@@ -1,7 +1,7 @@
 = Train hardware
 
 Component owners: Zsolti, Bálint +
-Date of assessment: 2016. 05. 06.
+Date of assessment: 2016-05-06
 
 == Current status
  * Railroad network: condition is OK. Parts:
