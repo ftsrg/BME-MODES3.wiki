@@ -1,7 +1,7 @@
 = CV-based Safety Logic
 
 Component owners: Laci, Bálint +
-Date of assessment: 2016. 05. 09.
+Date of assessment: 2016-05-09
 
 == Current status
 * A live model is maintained
