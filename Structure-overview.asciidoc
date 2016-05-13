@@ -12,3 +12,4 @@ We separated the components of the demonstrator into the following categories:
 * link:Robot-software[Robot Control Software]
 * link:Robot-cv-software[CV-based Robot Supervision]
 * link:Robot-model[Robot Model]
+* link:Stereo-vision[Stereo Vision]
