@@ -17,7 +17,7 @@ Date of assessment: 2016-05-10
 == Issues and TODOs
  * PiClient-MQTT: DCC (Digital Command and Control) API is missing, so that the switches cannot be controlled yet.
  * Testing
- * Javadoc
+ * Javadoc: done by Beni on 16.05.2016.
  * New subscribers (e.g. for switch state - "initial turnout status message") are not always informed.
 
 == Development directions and plans
