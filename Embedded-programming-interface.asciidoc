@@ -15,10 +15,10 @@ Date of assessment: 2016-05-10
  * Documentation: link:https://github.com/FTSRG/BME-MODES3[MoDeS3 main repository readme contains links to the documentation]
 
 == Issues and TODOs
- * PiClient-MQTT: DCC (Digital Command and Control) API is missing, so that the switches cannot be controlled yet.
  * Testing
  * Javadoc: done by Beni on 16.05.2016.
  * New subscribers (e.g. for switch state - "initial turnout status message") are not always informed.
 
 == Development directions and plans
  * A planned new feature is the DCC control from PC. JMRI is an existing library for the PC adapter card, however, this library seems to have a big latency.
+ * PiClient-MQTT: DCC (Digital Command and Control) API is missing, so that the switches cannot be controlled yet.
