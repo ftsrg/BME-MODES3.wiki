@@ -8,7 +8,7 @@
 ** xref:section[Section]
 ** xref:turnout[Turnout]
 * xref:section-locking-protocol-from-a-high-level-perspective[Section locking protocol from a high-level perspective] (__!__)
-* xref:section-unlock-(revoke)-protocol-from-a-high-level-perspective[Section unlock (revoke) protocol from a high-level perspective] (__!__)
+* xref:section-unlock-revoke-protocol-from-a-high-level-perspective[Section unlock (revoke) protocol from a high-level perspective] (__!__)
 
 == Theoretical background
 
