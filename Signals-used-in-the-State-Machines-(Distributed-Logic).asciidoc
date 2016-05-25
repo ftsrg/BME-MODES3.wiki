@@ -4,7 +4,7 @@ The integer parameter contains the direction to which the turnout sends the even
 
 == Section
 
-Incoming signals:
+Incoming signals (they are declared in the __Section__ interface):
 
 * __revokeLock__: if the section is locked (disabled), then try to unlock it, which means the section locking protocol (begining with __sectionLockFrom: integer__) is started.
 * __lockRequestTo: integer__: the same as __sectionLockedWithReplyTo: integer__.
@@ -16,7 +16,7 @@ Incoming signals:
 * __sectionFree__: the section is free from any trains.
 
 
-Outgoing signals:
+Outgoing signals (they are declared in the __Section__ interface):
 
 The integer parameter contains the direction to which the section sends the event. If it matches with the turnout's direction field, that means the turnout is the recipient. (The direction indicates the connection direction from which the section connects to the turnout.)
 
@@ -30,7 +30,7 @@ The integer parameter contains the direction to which the section sends the even
 
 The integer parameter contains the direction to which the section or the remote turnout sends the event. If it matches with the local turnout's expected direction field, that means the local turnout is the recipient.
 
-Incoming signals:
+Incoming signals (they are declared in the __Turnout__ interface):
 
 * __turnoutStraight__: the turnout is switched to straight direction (connecting sections straight and top).
 * __turnoutDivergent__: the turnout is switched to divergent direction (connecting sections divergent and top).
@@ -43,7 +43,7 @@ Incoming signals:
 * __sectionLockFrom: integer__: a train would like to come to the turnout from a section that connects from the integer parameter direction.
 * __remSectionLockFrom: integer__a train would like to come to the turnout from a remote section that connects from the integer parameter direction.
 
-Outgoing signals:
+Outgoing signals (they are declared in the __Turnout__ interface, except the last one -- __remPassageDeniedToAll__ -- that is declared in the __Sections__ interface):
 
 The integer parameter contains the direction to which the local turnout sends the event. If it matches with the remote turnout's expected direction or the section's direction field, that means the remote turnout or section is the recipient.
 
@@ -57,13 +57,17 @@ The integer parameter contains the direction to which the local turnout sends th
 * __remPassageDeniedTo: integer__: the train is not allowed to come (and must stop) from the remote turnout or remote section denoted by the integer parameter.
 * __remPassageRequestTo: integer__: the local turnout sends this event to the neighbouring turnout (that connects from the direction denoted by the integer parameter), and tries to figure out whether there is any train on the neighbouring turnout's territory (connecting sections and the turnout itself).
 
+* __remPassageDeniedToAll__: all the trains should be stopped that are on the territority (connecting sections) of the local turnout.
+
+
+
 === English Turnout
 
 The integer parameter contains the direction to which the section or the remote turnout sends the event. If it matches with the local english turnout's expected direction field, that means the local english turnout is the recipient.
 
 Since the English turnout consists of two "normal turnouts" from the modeling perspective, it means the English turnout's statechart is instantiated two times, and are interconnected via Java glue code (for details see the respective documentation). The events/signals ending with __OtherHalf__ are those which go between these two halves, via Java glue code.
 
-Incoming signals:
+Incoming signals (they are declared in the __Turnout__ interface):
 
 * __turnoutStraight__: the turnout is switched to straight direction (connecting sections straight and top).
 * __turnoutDivergent__: the turnout is switched to divergent direction (connecting sections divergent and top).
@@ -84,7 +88,7 @@ Incoming signals:
 * __sectionLockFromOtherHalfIN__: a train would like to come from the territory of the other half of the english turnout.
 * __remSectionLockFromOtherHalfIN__: a train would like to come from a remote turnout that is the neighbour of the other half of the english turnout.
 
-Outgoing signals:
+Outgoing signals (they are declared in the __Turnout__ interface, except the last one -- __remPassageDeniedToAll__ -- that is declared in the __Sections__ interface):
 
 * __sectionAllowedTo: integer__: the train is allowed to come from the section denoted by the integer parameter.
 * __lockRequestTo: integer__: the turnout tries to stop a train on the section denoted by the integer parameter (even if there is none there).
@@ -101,3 +105,5 @@ Outgoing signals:
 * __passingDeniedFromOtherHalfOUT__: the train is not allowed to come from the other half of the english turnout.
 * __remPassingAllowedFromOtherHalfOUT__: the train is allowed to come from the remote turnout that connects to the other half of the english turnout.
 * __remPassingDeniedFromOtherHalfOUT__: the train is not allowed to come from the remote turnout that connects to the other half of the english turnout.
+
+* __remPassageDeniedToAll__: all the trains should be stopped that are on the territority (connecting sections) of the local turnout.
