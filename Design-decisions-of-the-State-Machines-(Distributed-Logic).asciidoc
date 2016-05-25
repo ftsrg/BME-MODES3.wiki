@@ -1,4 +1,4 @@
-= Design decisions of the State Machines (Distributed Logic and the generated code)
+= Design decisions of the State Machines (Distributed Logic)
 
 == Table of Contents
 
