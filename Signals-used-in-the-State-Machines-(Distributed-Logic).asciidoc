@@ -2,6 +2,7 @@
 
 == Table of Contents
 
+* xref:related-documents[Related documents]
 * xref:section[Section]
 * xref:turnout[Turnout]
 ** xref:normal-turnout[Normal Turnout]
@@ -9,11 +10,16 @@
 
 '''
 
-The integer parameter contains the direction to which the turnout sends the event. If it matches with the section's direction field, that means the section is the recipient.
+== Related documents
+
+* link:https://github.com/FTSRG/BME-MODES3/wiki/Generated-and-glue-code-from-the-State-Machines-%28Distributed-Logic%29[Generated and glue codes from the state machines]
+* link:https://github.com/FTSRG/BME-MODES3/wiki/Rules-implemented-by-the-State-Machines-(Distributed-Logic)[Rules implemented in the safety logic]
 
 == Section
 
 Incoming signals (they are declared in the __Section__ interface):
+
+The integer parameter contains the direction to which the turnout sends the event. If it matches with the section's direction field, that means the section is the recipient.
 
 * __revokeLock__: if the section is locked (disabled), then try to unlock it, which means the section locking protocol (begining with __sectionLockFrom: integer__) is started.
 * __lockRequestTo: integer__: the same as __sectionLockedWithReplyTo: integer__.
