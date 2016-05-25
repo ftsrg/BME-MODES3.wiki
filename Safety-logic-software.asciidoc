@@ -22,10 +22,11 @@ Date of assessment: 2016-05-10
 ** link:https://github.com/FTSRG/BME-MODES3[MoDeS3 main repository readme contains links to the documentation]
 ** link:https://github.com/FTSRG/BME-MODES3/wiki/Signals-used-in-the-State-Machines-%28Distributed-Logic%29[Signals used in the state machines]
 ** link:https://github.com/FTSRG/BME-MODES3/wiki/Generated-and-glue-code-from-the-State-Machines-%28Distributed-Logic%29[Generated and glue codes from the state machines]
+** link:https://github.com/FTSRG/BME-MODES3/wiki/Rules-implemented-by-the-State-Machines-(Distributed-Logic)[Rules implemented in the safety logic]
 
 == Issues
 * Detailed documentation is missing
-** Especially for the rules implemented in the safety logic
+** link:https://github.com/FTSRG/BME-MODES3/wiki/Rules-implemented-by-the-State-Machines-(Distributed-Logic)[Especially for the rules implemented in the safety logic]
 ** link:https://github.com/FTSRG/BME-MODES3/wiki/Signals-used-in-the-State-Machines-%28Distributed-Logic%29[Signals used in the state machines]: done
 ** link:https://github.com/FTSRG/BME-MODES3/wiki/Generated-and-glue-code-from-the-State-Machines-%28Distributed-Logic%29[Relationship of the glue code and the generated code]: done
 * Testing
