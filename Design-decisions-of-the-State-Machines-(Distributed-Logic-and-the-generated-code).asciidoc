@@ -1,4 +1,4 @@
-= Design decisions of the State Machines (Distributed Logic)
+= Design decisions of the State Machines (Distributed Logic and the generated code)
 
 == Table of Contents
 
@@ -11,7 +11,7 @@
 ** xref:implementing-the-declared-interfaces[Implementing the declared interfaces]
 ** xref:defects-in-the-generated-code[Defects in the generated code] (__!!__)
 ** xref:glue-code-base[Glue code base] (__!__)
-** xref:deploying the code base[Deploying the code base]
+* xref:deploying-the-code-base[Deploying the code base]
 
 *If you regenerate the code for the statecharts, please consider the important notes in the xref:codes-generated-by-yakindu-statechart-tools[connecting glue code with generated code] section.*
 
