@@ -112,6 +112,7 @@ Inside the `org.yakindu.scr.turnout` package there are several intefaces and cla
 * TurnoutStatemachine.java: a not thread-safe implementation of the statechart.
 
 anchor:generated-important[]
+
 *Important notes: for each incoming event's generated function (starting with _get_ and the return type is a _long_ value) an exception-throwing row should be commented (deleted) otherwise we will receive runtime exception. That is neccessary, because of some glitches in the code-generator or the way we used the generated code (automatic execution, but I have not debugged it yet).*
 
 *The respective row should look like this (after applying the comment):*
