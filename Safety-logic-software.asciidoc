@@ -30,7 +30,7 @@ Date of assessment: 2016-05-10
 == Development directions and plans
 * Verification of the state machines
 ** Bence Graics can help with Yakindu2Uppaal transformation
-** The product of the transformation need to be validated (make sure that the transformation is correct)
+** The product of the transformation needs to be validated (make sure that the transformation is correct)
 ** Create traceability between the design model (State chart in Yakindu) and the formal model (timed automata in Uppaal)
 ** Run model checking on the generated models
 * Section occupancy currently is a boolean true/false, so that the state machines are not prepared for fine-grained position information (e.g. opto sensors embedded to the track)
