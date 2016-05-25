@@ -1,4 +1,4 @@
-= Codes generated from the Statecharts (Distributed Logic)
+= Generated a glue code from the State Machines (Distributed Logic)
 
 == Table of Contents
 
