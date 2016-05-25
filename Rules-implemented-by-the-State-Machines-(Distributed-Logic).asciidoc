@@ -2,6 +2,7 @@
 
 == Table of Contents
 
+* xref:related-documents[Related documents]
 * xref:theoretical-background[Theoretical background] (__!__)
 * xref:former-version-of-the-state-machines[Former version of the State Machines]
 * xref:recent-version-of-the-state-machines[Recent version of the State Machines]
@@ -9,6 +10,13 @@
 ** xref:turnout[Turnout]
 * xref:section-locking-protocol-from-a-high-level-perspective[Section locking protocol from a high-level perspective] (__!__)
 * xref:section-unlock-revoke-protocol-from-a-high-level-perspective[Section unlock (revoke) protocol from a high-level perspective] (__!__)
+
+'''
+
+== Related documents
+
+* link:https://github.com/FTSRG/BME-MODES3/wiki/Signals-used-in-the-State-Machines-%28Distributed-Logic%29[Signals used in the state machines]
+* link:https://github.com/FTSRG/BME-MODES3/wiki/Generated-and-glue-code-from-the-State-Machines-%28Distributed-Logic%29[Generated and glue codes from the state machines]
 
 == Theoretical background
 
