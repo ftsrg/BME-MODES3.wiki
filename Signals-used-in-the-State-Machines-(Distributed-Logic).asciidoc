@@ -1,5 +1,12 @@
 = Signals used in the State Machines (Distributed Logic)
 
+== Table of Contents
+
+* xref:section[Section]
+* xref:turnout[Turnout]
+** xref:normal-turnout[Normal Turnout]
+** xref:english-turnout[EnglishTurnout]
+
 The integer parameter contains the direction to which the turnout sends the event. If it matches with the section's direction field, that means the section is the recipient.
 
 == Section
@@ -58,7 +65,6 @@ The integer parameter contains the direction to which the local turnout sends th
 * __remPassageRequestTo: integer__: the local turnout sends this event to the neighbouring turnout (that connects from the direction denoted by the integer parameter), and tries to figure out whether there is any train on the neighbouring turnout's territory (connecting sections and the turnout itself).
 
 * __remPassageDeniedToAll__: all the trains should be stopped that are on the territority (connecting sections) of the local turnout.
-
 
 
 === English Turnout
