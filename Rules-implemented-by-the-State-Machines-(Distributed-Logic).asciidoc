@@ -1,1 +1,63 @@
 = Rules implemented by the State Machines (Distributed Logic)
+
+== Table of Contents
+
+* xref:theoretical-background[Theoretical background] (__!__)
+* xref:former-version-of-the-state-machines[Former version of the State Machines]
+* xref:recent-version-of-the-state-machines[Recent version of the State Machines]
+** xref:section[Section]
+** xref:turnout[Turnout]
+* xref:section-locking-protocol-from-a-high-level-perspective[Section locking protocol from a high-level perspective] (__!__)
+* xref:section-unlock-(revoke)-protocol-from-a-high-level-perspective[Section unlock (revoke) protocol from a high-level perspective] (__!__)
+
+== Theoretical background
+
+A paper was written by Benedek Horváth, Raimund Andreas Konnerth, Zsolt Mázló for the Scientific Student's Conference at BME in 2014. The title of the paper is link:http://tdk.bme.hu/VIK/Beagyazott/Elosztott-biztonsagkritikus-rendszerek[Elosztott biztonságkritikus rendszerek modellvezérelt fejlesztése] and was written in Hungarian. The relevant parts are pp. 35--45.
+
+== Former version of the State Machines
+
+At the time of the Scientific Student's Conference we used BridgePoint as a designer and simulator tool for creating State Machines. The relevant models and transformations are stored in the link:https://github.com/FTSRG/BME-MODES3/tree/master/bp2uppaal[BP2UPPAAL] module, that has been deprecated since that time. It is because we switched for Yakindu Statechart Tools that is an easier-to-handle and more robust tool on this purpose.
+
+== Recent version of the State Machines
+
+As a general rule of thumb we interchangeably use statecharts and state machines in terminology.
+
+In Yakindu we redesigned the state machines and separated them for different satecharts. We designed a (general) statechart for the __Section__, and a separate one for the __Turnot__, that can either be a __Normal Turnout__ or an __English Turnout__.
+
+=== Section
+
+The __Section__'s statechart is a composite one which means, if the top-level statechart consists of two states: __Free Section__ and __OccupiedSection__. The former one is a simple state, with on-event event-handling, while the latter one is a composite state consisting of many other states. However, there are no parallel regions in either states.
+
+The __Section__ communicates with the respective __Turnout__ (that connects to the Section) via the generated code through the __out__ events (that has a matching __in__ event pair in the respective statechart, see the event-handling of the __out__ events in the generated code and in the glue code, resp. link:https://github.com/FTSRG/BME-MODES3/tree/master/hu.bme.mit.inf.yakindu.sc.normal/src/main/java/hu/bme/mit/inf/yakindu/sc/normal/control/sm/handler[#1] and link:https://github.com/FTSRG/BME-MODES3/tree/master/hu.bme.mit.inf.yakindu.sc.english/src/main/java/hu/bme/mit/inf/yakindu/sc/english/control/sm/handler[#2]).
+
+=== Turnout
+
+As for the turnouts although we separate between __Normal Turnout__ and __English Turnout__, in the naming of the statecharts there is no difference between them. That is because, it was easier to integrate the glue code with the generated one, since less references had to be replaced. Of course in the details of the statecharts there are differences between them, because they are different up to an extent.
+
+The __Normal Turnout__'s model is stored link:https://github.com/FTSRG/BME-MODES3/tree/master/hu.bme.mit.inf.yakindu.sc.normal/models/normal-turnout[here], while the __English Turnout__'s model is stored link:https://github.com/FTSRG/BME-MODES3/tree/master/hu.bme.mit.inf.yakindu.sc.english/models/english-turnout[here]. It should be noted that the same __Section__ models are used for both turnouts.
+
+The highest level of the __Turnout__ statechart makes difference between __StraightTurnout__ and __DivergentTurnout__. Inside each state there are multiple parallel regions. Each event that is relevant from the locking protocol's perspective is in a separate region that means, the different lockings (from different directions) can be handled in parallel due to the good nature of Yakindu Statecharts. 
+
+It should be noted as well, that if a locking comes from a direction that is perpenticular to the recent direction of the turnout (e.g. a train would come from divergent direction while the turnout is straight), the the respective train will be stopped immediately. In case of a __StraightTurnout__ (__DivergentTurnout__) it is handled by the __HandlerStraight__ (__HandlerDivergent__) region of the __StraightTurnout__ (__DivergentTurnout__) state (respectively).
+
+
+== Section locking protocol from a high-level perspective
+
+__It is detailed in the paper referred in the xref:theoretical-background[Theoretical background] section of this documentation.__
+
+When a train occupies a section, then the respective __Section__'s statechart sends a __sectionLockFrom:direction__ event to the turnout which it connects from the respective __direction__. After that the __Turnout__ checks whether its direction is perpenticular to the one from which the section sent the event. If it is, the train must stop on the section (otherwise it would cut the turnout). 
+
+If it is not, then the Turnout checks to connecting section (other side of the turnout) if there is a train there. If there is, then on both sections the trains must be stopped. If there is no train there, then the neighbouring turnouts in BOTH directions are checked. (Both directions should be checked, because the statecharts do not know where the train is heading to physically on the track, and they always presume that the train would come towards the turnout.)
+
+If from any of the neighbouring turnouts a passage denied or lock answer is received, then the train must be stopped on the section that originated the locking protocol. Otherwise the train is free to go.
+
+If a turnout receives a lock request from a neighbouring turnout, then it decides whether there is any train on the local turnout's (that received the recent lock request) territory (the turnout itself and the connecting sections according to the turnout's direction). If there is and this turnout's priority is lower than the one's priority who sent the lock request, then this local turnout will stop the train that is on its territory, and allow the remote turnout to let the remote train come. Otherwise if the local turnout's priority is higher than the remote turnout's, then the remote turnout must stop the train that would come near to the local turnout.
+
+If there is no train on the territory of the turnout then any train can come from the remote turnouts' territory.
+
+
+== Section unlock (revoke) protocol from a high-level perspective
+
+__It is detailed in the paper referred in the xref:theoretical-background[Theoretical background] section of this documentation.__
+
+The section revoke protocol is periodically applied when a section is locked. It means the section sends a lock request to the turnout it connects to. It is the same protocol that is used for deciding whether the train should be stopped, but at this time if the train can go (according to the reply received from the turnout), then the section will be unlocked and the train is free to go.
