@@ -18,12 +18,14 @@ Date of assessment: 2016-05-10
 ** Yakindu-Codes-Normal-Turnout: state machines for a switch and the corresponding 3 sections. This component is ready to deploy to the hardware
 ** Yakindu-Codes-English-Turnout: state machines for an English switch and the corresponding 4 sections. This component is ready to deploy to the hardware
 ** Yakindu-MQTT-Client: code required for communication between state machines. This is not modeled in Yakindu (glue code)
-* Documentation: link:https://github.com/FTSRG/BME-MODES3[MoDeS3 main repository readme contains links to the documentation]
+* Documentation: 
+** link:https://github.com/FTSRG/BME-MODES3[MoDeS3 main repository readme contains links to the documentation]
+** link:https://github.com/FTSRG/BME-MODES3/wiki/Signals-used-in-the-State-Machines-%28Distributed-Logic%29[Signals used in the state machines]
 
 == Issues
 * Detailed documentation is missing
 ** Especially for the rules implemented in the safety logic
-** Signals used in the state machines
+** link:https://github.com/FTSRG/BME-MODES3/wiki/Signals-used-in-the-State-Machines-%28Distributed-Logic%29[Signals used in the state machines]: done
 ** Relationship of the glue code and the generated code
 * Testing
 
