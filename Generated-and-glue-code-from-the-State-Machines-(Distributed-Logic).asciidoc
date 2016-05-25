@@ -2,6 +2,7 @@
 
 == Table of Contents
 
+* xref:related-documents[Related documents]
 * xref:concepts[Concepts]
 ** xref:section[Section]
 ** xref:turnout[Turnout]
@@ -12,6 +13,13 @@
 ** xref:defects-in-the-generated-code[Defects in the generated code] (__!!__)
 ** xref:glue-code-base[Glue code base] (__!__)
 * xref:deploying-the-code-base[Deploying the code base]
+
+'''
+
+== Related documents
+
+* link:https://github.com/FTSRG/BME-MODES3/wiki/Signals-used-in-the-State-Machines-%28Distributed-Logic%29[Signals used in the state machines]
+* link:https://github.com/FTSRG/BME-MODES3/wiki/Rules-implemented-by-the-State-Machines-(Distributed-Logic)[Rules implemented in the safety logic]
 
 '''
 
