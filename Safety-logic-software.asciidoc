@@ -38,4 +38,4 @@ Date of assessment: 2016-05-10
 ** Create traceability between the design model (State chart in Yakindu) and the formal model (timed automata in Uppaal)
 ** Run model checking on the generated models
 * Section occupancy currently is a boolean true/false, so that the state machines are not prepared for fine-grained position information (e.g. opto sensors embedded to the track)
-* Beni: available until 2016. June 4. and between 2016. Aug. 22 -- 2016. Sept. 30. He already has the task of "providing detailed documentation for this component" in his agenda
+* Beni: available until 2016. June 4. and between 2016. Aug. 22 -- 2016. Sept. 30. He already has the task of "providing detailed documentation for this component" in his agenda; and is done with the documentation (both javadoc and github wiki for the distributed, statechart based safety logic, and the embedded java programming interface) as of 25.05.2016.
