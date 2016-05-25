@@ -25,8 +25,8 @@ Date of assessment: 2016-05-10
 ** link:https://github.com/FTSRG/BME-MODES3/wiki/Rules-implemented-by-the-State-Machines-(Distributed-Logic)[Rules implemented in the safety logic]
 
 == Issues
-* Detailed documentation is missing
-** link:https://github.com/FTSRG/BME-MODES3/wiki/Rules-implemented-by-the-State-Machines-(Distributed-Logic)[Especially for the rules implemented in the safety logic]
+* Detailed documentation is done:
+** link:https://github.com/FTSRG/BME-MODES3/wiki/Rules-implemented-by-the-State-Machines-(Distributed-Logic)[Especially for the rules implemented in the safety logic]: done
 ** link:https://github.com/FTSRG/BME-MODES3/wiki/Signals-used-in-the-State-Machines-%28Distributed-Logic%29[Signals used in the state machines]: done
 ** link:https://github.com/FTSRG/BME-MODES3/wiki/Generated-and-glue-code-from-the-State-Machines-%28Distributed-Logic%29[Relationship of the glue code and the generated code]: done
 * Testing
