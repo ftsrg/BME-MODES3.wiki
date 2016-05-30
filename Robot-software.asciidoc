@@ -31,7 +31,8 @@ Date of assessment: 2016-05-10
 * Basic documentation for the state machine
 * Tests
 * Use the MQTT broker of the table
-* * 
+** Use QoS  
+** Use retained messages in event driven devices to store latest state for devices subsribing later
 * Logging and monitoring
 
 == Development directions:
