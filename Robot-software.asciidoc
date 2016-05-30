@@ -31,6 +31,7 @@ Date of assessment: 2016-05-10
 * Basic documentation for the state machine
 * Tests
 * Use the MQTT broker of the table
+* * 
 * Logging and monitoring
 
 == Development directions:
