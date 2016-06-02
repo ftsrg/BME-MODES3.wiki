@@ -38,7 +38,7 @@ Date of assessment: 2016-05-06
    * RaspberryPI: hot backup can easily be added to the current configuration
    * The others are hard to replicate
  * Optimize the speed of the PC adapter card
- * Replace the wooden desk. Bálint finds this task to be too time consuming, and Zsolti also have other things to do.
+ * Replace the wooden desk. Bálint finds this task to be too time consuming, and Zsolti also has other things to do.
  * Configuration and monitoring dashboard: show the deployed softwares and their state (running/stopped)
  * local monitor (powered by a raspberry PI) with a screen
  * Bálint can use the MoDeS3 as a case study for his work during his MSc studies (executing CEP on the PRU). In Summer he plans to work on the project, but he is not planning to participate in a 7/24 shift.
