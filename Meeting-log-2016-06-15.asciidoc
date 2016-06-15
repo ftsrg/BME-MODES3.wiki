@@ -6,12 +6,12 @@
 	** In charge: Bálint, Zsolt
 
 * Automatic deployment, configuration management
-	** _Topic 1_: Automatic deployment of Linux images to the BeagleBone Black
+	** *Topic 1*: Automatic deployment of Linux images to the BeagleBone Black
 		*** DHCP server (DD-WRT based router)
 		*** PXE boot server (on Raspberry Pi)
 		*** TFTP image server (on Raspberry Pi)
 		*** U-boot configuration (on BeagleBone Blacks)
-	** _Topic 2_: Configuration management of installed images with Ansible
+	** *Topic 2*: Configuration management of installed images with Ansible
 		*** Linux update
 		*** Automatic
 			**** Java (currently: Oracle JDK 8)
@@ -31,7 +31,7 @@
 		*** Possibile alternative solution: U-crane
 			**** Research: Existing build-kits
 
-* _Topic 3_ - Engine control from PC -- replace multimouse
+* *Topic 3* - Engine control from PC -- replace multimouse
 	** e.g. PC interface card
 	** PC interface is a serial-USB converter
 		*** Arbitatrary programming language
