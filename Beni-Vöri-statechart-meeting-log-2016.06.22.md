@@ -1,15 +1,9 @@
-[9:07:07] András Vörös: mert akkor esetleg ezeket még megjelölhetnéd a githubon, csak h legyen vmi kis hint
-[9:07:09] András Vörös: ok
-[9:07:13] Horváth Benedek: figy
-[9:07:15] Horváth Benedek: az a gond
-hogy mostani állásban csak annyit tudok hogy van-e ott valaki az adott szakaszon
-se irányt, se sebességet nem tudok
-márpedig ha ezeket tudnám, akkor lehet hogy egyszerűsíteni tudnék és kevesebb jelzés kéne
-mertpl ha tudsz irányt akkor nem kell a msáik irányt megnézni
-máris feleakkorák lennének az állapotok
-pontosabban mondva ||-os régiók
-mert ugye most úgy van, hogy mindegiyk jelzés pl a VÁLTÓ állapotgépében egy külön ||-os régióba fut be, hogy egymástól függetlenül lehessen őke tkezelni
+[9:07:13] Horváth Benedek: figy, az a gond, hogy mostani állásban csak annyit tudok hogy van-e ott valaki az adott szakaszon, se irányt, se sebességet nem tudok, márpedig ha ezeket tudnám, akkor lehet hogy egyszerűsíteni tudnék és kevesebb jelzés kéne.  Mert pl ha tudsz irányt akkor nem kell a msáik irányt megnézni, máris feleakkorák lennének az állapotok pontosabban mondva ||-os régiók. Mert ugye most úgy van, hogy mindegiyk jelzés pl a VÁLTÓ állapotgépében egy külön ||-os régióba fut be, hogy egymástól függetlenül lehessen őke tkezelni
+
+
 [9:08:35] András Vörös: aham
+
+
 [9:08:37] Horváth Benedek: ahol lehet függetleníteni őket
 és ha nem kell megnézni mind a két szomszédos vátlót
 akkor értelemszerűen feleakkora ||-os régiók kellenek
