@@ -3,4 +3,4 @@
 * link:team-meeting-2016-05-06[Meeting log 2016-05-06]
 * link:Meeting-log-2016-06-15[Meeting log 2016-06-15]
 
-https://github.com/FTSRG/BME-MODES3/wiki/Beni-V%C3%B6ri-statechart-meeting-log-2016.06.22
+* link:Statechart Meeting-log-2016-06-22[Beni-V%C3%B6ri-statechart-meeting-log-2016.06.22]
