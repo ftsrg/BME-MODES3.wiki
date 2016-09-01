@@ -64,8 +64,7 @@ DCC issues
 - [ ] integrate the generated Yakindu codes with the (communication) software stack (HorváthB)
 
 = Monitoring
-* Finished:
-* To be done:
+
 
 = Control
 - [x] Java code that would be deployed on BBB is integrated with the communication component and reimplemented in Xtend
@@ -79,6 +78,5 @@ DCC issues
 - [ ] Write unit tests for the framework components (BaloghL, HegyiB, HorváthB)
 
 = Computer vision
-* Finished:
-* To be done:
+
 
