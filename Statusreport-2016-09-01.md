@@ -20,13 +20,23 @@ Safety system:
 * To be done: 
     - Build with Gradle, and use the new communication API
 
+Safety system (Yakindu):
+* Finished:
+* To be done:
+    - create proto messages for the inter-statechart communication (between the BBBs; HorváthB)
+    - integrate the generated Yakindu codes with the (communication) software stack (HorváthB)
+
 Monitoring:
 * Finished:
 * To be done:
 
 Control:
-* Finished:
-* To be done:
+* Finished (software):
+     - Java code that would be deployed on BBB is integrated with the communication component and reimplemented in Xtend
+* To be done (software):
+     - unit tests and comments for the BBB code (HorváthB)
+     - make it a standanlone jar that would be deployed on the BBBs (HorváthB)
+     - update the control methods which disable/enable section or set the turnout straight/divergent according to the new pinout headers, as soon as the corresponding PCB's are manufactured (HegyiB)
 
 Integration/testing:
 * Finished:
