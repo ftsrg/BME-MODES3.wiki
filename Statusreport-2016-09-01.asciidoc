@@ -41,12 +41,19 @@ Segment electronics
 - [ ] S88 interpreter device
 - [x] wiring all segments to their associated BeagleBone Black
 - [x] connection testing for every segment
+- [ ] wiring all turnout actuator device to their associated BeagleBone
 
 DCC issues
 
 - [ ] connecting one rail to DCC (one side of the table already done)
 - [ ] PC Interface mounting and connection
 
+== PCB
+- [x] design section actuator PCB
+- [x] design turnout actuator PCB
+- [ ] create BOM (Bill of materials)
+- [ ] test PCBs
+- [ ] manage PCB manufacturing
 
 = Safety system (System level)
 - [x] Projects are commited to the repository
