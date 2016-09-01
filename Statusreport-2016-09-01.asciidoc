@@ -14,27 +14,27 @@ Status of the project.
 * To be done:
 
 = Safety system (System level)
-[x] Projects are commited to the repository
-[ ] Build with Gradle, and use the new communication API
+- [x] Projects are commited to the repository
+- [ ] Build with Gradle, and use the new communication API
 
 = Safety system (Yakindu)
-[ ] create proto messages for the inter-statechart communication (between the BBBs; HorváthB)
-[ ] integrate the generated Yakindu codes with the (communication) software stack (HorváthB)
+- [ ] create proto messages for the inter-statechart communication (between the BBBs; HorváthB)
+- [ ] integrate the generated Yakindu codes with the (communication) software stack (HorváthB)
 
 = Monitoring
 * Finished:
 * To be done:
 
 = Control
-[x] Java code that would be deployed on BBB is integrated with the communication component and reimplemented in Xtend
-[ ] unit tests and comments for the BBB code (HorváthB)
-[ ] make it a standanlone jar that would be deployed on the BBBs (HorváthB)
-[ ] update the control methods which disable/enable section or set the turnout straight/divergent according to the new pinout headers, as soon as the corresponding PCB's are manufactured (HegyiB)
+- [x] Java code that would be deployed on BBB is integrated with the communication component and reimplemented in Xtend
+- [ ] unit tests and comments for the BBB code (HorváthB)
+- [ ] make it a standanlone jar that would be deployed on the BBBs (HorváthB)
+- [ ] update the control methods which disable/enable section or set the turnout straight/divergent according to the new pinout headers, as soon as the corresponding PCB's are manufactured (HegyiB)
 
 = Integration/testing
-[x] Unit testing on CI
-[x] Support network configuration for production / testing systems
-[ ] Write unit tests for the framework components (BaloghL, HegyiB, HorváthB)
+- [x] Unit testing on CI
+- [x] Support network configuration for production / testing systems
+- [ ] Write unit tests for the framework components (BaloghL, HegyiB, HorváthB)
 
 = Computer vision
 * Finished:
