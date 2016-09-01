@@ -2,12 +2,12 @@ Status of the project.
 
 = Software stack
 
-- [x] Gradle project structure
-- [x] Travis CI build
-- [x] The core structure of the framework
-- [ ] Test the communication layer (HegyiB)
-- [ ] Central logging (FarkasF)
-- [ ] Upper layer refactor (BaloghL)
+-[x] Gradle project structure
+-[x] Travis CI build
+-[x] The core structure of the framework
+-[ ] Test the communication layer (HegyiB)
+-[ ] Central logging (FarkasF)
+-[ ] Upper layer refactor (BaloghL)
 
 = Hardware
 * Finished:
