@@ -14,7 +14,7 @@ Hardware:
 * Finished:
 * To be done:
 
-Safety system:
+Safety system (System level):
 * Finished: 
     - Projects are commited to the repository
 * To be done: 
