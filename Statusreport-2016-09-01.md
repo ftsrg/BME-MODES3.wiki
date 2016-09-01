@@ -9,8 +9,8 @@ Hardware:
 * To be done:
 
 Safety system:
-* Finished:
-* To be done:
+* Finished: Projects are commited to the repository
+* To be done: Build with Gradle, and use the new communication API
 
 Monitoring:
 * Finished:
