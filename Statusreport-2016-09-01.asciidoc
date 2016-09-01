@@ -10,8 +10,33 @@ Status of the project.
 - [ ] Upper layer refactor (BaloghL)
 
 = Hardware
-* Finished:
-* To be done:
+
+== Building new layout (surface)
+- [x] track placement
+- [x] wiring through surface
+- [x] mounting raspberry Pi 2 display
+- [ ] On/Off switch (it may goes under the table, not decided yet)
+
+== Building new layout (under the hood)
+- [ ] general issues
+-- [x] wiring box for table to table connection
+-- [ ] Raspberry Pi 2 Ethernet connection
+-- [ ] Raspberry Pi 2 5VDC connection
+- [ ] wiring 230VAC
+-- [x] wiring 230VAC on both sides for electric devices
+-- [ ] safety boxes for 230VAC connections
+- [x] wiring 12VDC
+-- [x] wiring 12VDC on both sides
+-- [x] testing all 12VDC connection
+- [ ] segment electronics
+-- [ ] wiring S88 connections (some parts are already done)
+-- [ ] S88 interpreter device
+-- [x] wiring all segments to their associated BeagleBone Black
+-- [x] connection testing for every segment
+- [ ] DCC issues
+-- [ ] connecting one rail to DCC (one side of the table already done)
+-- [ ] PC Interface mounting and connection
+
 
 = Safety system (System level)
 - [x] Projects are commited to the repository
