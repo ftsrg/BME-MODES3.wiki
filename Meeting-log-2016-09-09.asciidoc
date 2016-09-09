@@ -1,0 +1,14 @@
+= PCBs
+
+In progress, a few parts are still missing
+Earliest completion time is 19th Sept.
+
+= Software
+ * Gradle issues - mixing Xtend and Java causes errors.
+ * Components are being formed. Unit tests run in the CI system, integration tests  are ready for ZeroMQ transport (k components, communicating with each other). Travis still has some issues running these integration tests.
+ * Yakindu: config generation based on the parameterization of the statecharts of the system. Code generated from Yakindu statecharts is not integrated yet to the system. No Yakindu-for-Gradle plugin, so generated code is added to the repository. Missing tests for the statecharts as well. Extra feature: it seems that the current logic can handle cases where a train occupies two segments at the same time.
+ * High level integration tests are blocked by the incomplete features of the transport.
+
+= Web interface
+ * Design of the user interface started
+ 
