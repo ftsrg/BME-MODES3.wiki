@@ -1,5 +1,8 @@
 To test the expander headers, two scripts can be used. The preferred way to run these script is through [clusterssh](https://github.com/duncs/clusterssh).
 
+The devices can be reached through t1.modes3.intra -- t6.modes3.intra
+The following scripts can be found in the home directory.
+
 ## enabler.py
 
 This scripts enables/disables all the pins on the expander header.
@@ -9,6 +12,7 @@ To start, please consider running the following command in the shell of the Beag
 
 This script iterate through all the pins. All of the expander headers are divided into two configurations:
 
+Pinout of the section controller:
 ```
   Lower half
   _____
