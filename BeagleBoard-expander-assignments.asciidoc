@@ -1,0 +1,160 @@
+== Table circuit
+
+
+
+
+=== BBB for t1
+expander1:
+expander2:
+expander3:
+expander4:
+
+ * TODO: allocate
+ * t1 turnout
+ * yellow marker on cables: 901
+ * sense: 14
+
+expander5: 
+expander6:
+expander7:
+
+ * A: 12 
+ * B: 15
+
+expander8:
+
+
+=== BBB for t2
+expander1:
+expander2:
+
+ * A: 18
+ * B: 31
+
+expander3:
+expander4:
+expander5: 
+expander6:
+expander7:
+
+ * A: 24
+ * B: 29
+
+expander8:
+
+ * t2 turnout
+ * yellow marker on cables: 902
+ * sense: 28
+
+
+=== BBB for t3
+expander1: -
+expander2: -
+expander3:
+
+ * A: 20
+ * B: 19
+
+expander4:
+
+ * t3 Z turnout branch distant from edge of the table
+ * yellow marker on cables: 903 2
+ * sense: 25
+
+expander5: -
+expander6: -
+expander7:
+
+ * A: 30
+ * B: 26
+
+expander8:
+
+ * t3 Z turnout branch closer to the edge of the table
+ * yellow marker on cables: 903 1
+ * sense: 32
+
+
+=== BBB for t4
+expander1:
+expander2:
+
+ * A: 1 (TODO: yellow marker missing)
+ * B: 4 (TODO: yellow marker missing)
+
+expander3:
+expander4:
+
+ * A: 2 (TODO: yellow marker missing)
+ * B: 5 (TODO: yellow marker missing)
+
+expander5:
+expander6:
+
+ * A: 6 
+ * B: 7 (TODO: yellow marker missing)
+
+expander7:
+expander8:
+
+ * TODO: allocate
+ * t4 tunrout
+ * yellow marker on cables: 904
+ * sense 9
+
+TODO: expander6 should be moved to expander7
+
+
+=== BBB for t5
+expander1:
+expander2:
+expander3:
+expander4:
+
+ * t5 turnout
+ * yellow marker on cables: 905
+ * sense: 9
+
+expander5: 
+expander6:
+
+ * A: 10
+ * B: 11
+
+expander7:
+expander8:
+
+ * A: 13
+ * B: 8
+
+
+
+=== BBB for t6
+expander1:
+expander2:
+expander3:
+
+ * A: 27
+ * B: 23
+
+expander4:
+expander5:
+expander6:
+expander7:
+
+ * A: 17
+ * B: 22
+
+expander8:
+
+ * t6 turnout
+ * yellow marker on cables: 906
+ * sense: 21
+
+---------------
+
+TODO: explain pXX gXX
+
+
+
+
