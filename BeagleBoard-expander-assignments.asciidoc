@@ -28,8 +28,8 @@ marker: 902
 8+>| image:expanders/T3.jpg[]
 | *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
 | | Segment A. (dummy) | Segment A. +
-slot A: 30 +
-slot B: 26 | Turnout A. +
+slot A: 20 +
+slot B: 19 | Turnout A. +
 sense: 25 +
 marker: 9032 | | Segment A. (dummy) | Segment A. +
 slot A: 30 + 
