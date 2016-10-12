@@ -1,160 +1,80 @@
 == Table circuit
 
+[cols="1,1,1,1,1,1,1,1"]
+.Expander locations on each BeagleBone Black Unit
+|====
+8+>| *T1*
+8+>| image
+| *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
 
+| | | | Turnout A. +
+sense: 14 +
+marker: 901 | | Segment A. (dummy) | Segment A. +
+ slot A: 12 +
+ slot B: 15 |
 
+8+>| *T2*
+8+>| image
+| *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
+| Segment A. (dummy) | Segment A. +
+slot A: 18 +
+slot B: 31 | | | | Segment A. (dummy) | Segment A. +
+slot A: 24 +
+slot B: 29 | Turnout A. +
+sense: 28 +
+marker: 902
 
-=== BBB for t1
-expander1:
-expander2:
-expander3:
-expander4:
+8+>| *T3*
+8+>| image
+| *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
+| | Segment A. (dummy) | Segment A. +
+slot A: 30 +
+slot B: 26 | Turnout A. +
+sense: 25 +
+marker: 9032 | | Segment A. (dummy) | Segment A. +
+slot A: 30 + 
+slot B: 26 | Turnout A. +
+sense: 32 +
+marker: 9031
 
- * TODO: allocate
- * t1 turnout
- * yellow marker on cables: 901
- * sense: 14
+8+>| *T4*
+8+>| image
+| *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
+| Segment A. (dummy) | Segment A. +
+slot A: 1 +
+slot B: 4 | Segment A. (dummy) | Segment A. +
+slot A: 2 +
+slot B: 5 + | Segment A. (dummy) | Segment A. +
+slot A: 6 +
+slot B: 7 | | Turnout A. +
+sense: 3 +
+marker: 904
 
-expander5: 
-expander6:
-expander7:
+8+>| *T5*
+8+>| image
+| *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
+| | | | Turnout A. +
+sense: 9 +
+marker: 905 + | Segment A. (dummy) | Segment A. +
+slot A: 10 +
+slot B: 11 | Segment A. (dummy) | Segment A. +
+slot A: 13 +
+slot B: 8
 
- * A: 12 
- * B: 15
+8+>| *T6*
+8+>| image
+| *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
+| | Segment A. (dummy) | Segment A. +
+slot A: 27 +
+slot B: 23 |  | | Segment A. (dummy) | Segment A. +
+slot A: 17 +
+slot B: 22 | Turnout A. +
+sense: 21 +
+marker: 906
+ 
+|==== 
 
-expander8:
+=== Jobs to do
 
-
-=== BBB for t2
-expander1:
-expander2:
-
- * A: 18
- * B: 31
-
-expander3:
-expander4:
-expander5: 
-expander6:
-expander7:
-
- * A: 24
- * B: 29
-
-expander8:
-
- * t2 turnout
- * yellow marker on cables: 902
- * sense: 28
-
-
-=== BBB for t3
-expander1: -
-expander2: -
-expander3:
-
- * A: 20
- * B: 19
-
-expander4:
-
- * t3 Z turnout branch distant from edge of the table
- * yellow marker on cables: 903 2
- * sense: 25
-
-expander5: -
-expander6: -
-expander7:
-
- * A: 30
- * B: 26
-
-expander8:
-
- * t3 Z turnout branch closer to the edge of the table
- * yellow marker on cables: 903 1
- * sense: 32
-
-
-=== BBB for t4
-expander1:
-expander2:
-
- * A: 1 (TODO: yellow marker missing)
- * B: 4 (TODO: yellow marker missing)
-
-expander3:
-expander4:
-
- * A: 2 (TODO: yellow marker missing)
- * B: 5 (TODO: yellow marker missing)
-
-expander5:
-expander6:
-
- * A: 6 
- * B: 7 (TODO: yellow marker missing)
-
-expander7:
-expander8:
-
- * TODO: allocate
- * t4 tunrout
- * yellow marker on cables: 904
- * sense 9
-
-TODO: expander6 should be moved to expander7
-
-
-=== BBB for t5
-expander1:
-expander2:
-expander3:
-expander4:
-
- * t5 turnout
- * yellow marker on cables: 905
- * sense: 9
-
-expander5: 
-expander6:
-
- * A: 10
- * B: 11
-
-expander7:
-expander8:
-
- * A: 13
- * B: 8
-
-
-
-=== BBB for t6
-expander1:
-expander2:
-expander3:
-
- * A: 27
- * B: 23
-
-expander4:
-expander5:
-expander6:
-expander7:
-
- * A: 17
- * B: 22
-
-expander8:
-
- * t6 turnout
- * yellow marker on cables: 906
- * sense: 21
-
----------------
-
-TODO: explain pXX gXX
-
-
-
-
+* allocate Turnout Actuator to T6
+* On Unit T6, every segment cable missing yellow markers
