@@ -4,9 +4,7 @@
 .Expander locations on each BeagleBone Black Unit
 |====
 8+>| *T1*
-8+>| 
-image::expanders/T1.jpg["T1"]
-
+8+>| image::expanders/T1.jpg[]
 | *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
 
 | | | | Turnout A. +
