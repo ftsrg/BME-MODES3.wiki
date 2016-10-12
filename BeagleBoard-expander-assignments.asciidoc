@@ -1,5 +1,7 @@
 == Table circuit
 
+image::expanders/T1.jpg[]
+
 [cols="1,1,1,1,1,1,1,1"]
 .Expander locations on each BeagleBone Black Unit
 |====
