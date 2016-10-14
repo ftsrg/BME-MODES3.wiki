@@ -74,7 +74,7 @@ marker: 906
  
 |==== 
 
-=== T3 clearification
+=== T3 clarification
 
 image::expanders/t3-clearification.png[]
 
