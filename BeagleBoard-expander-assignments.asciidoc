@@ -74,6 +74,10 @@ marker: 906
  
 |==== 
 
+=== T3 clearification
+
+image::expanders/t3.svg[]
+
 === Jobs to do
 
 * allocate Turnout Actuator to T6
