@@ -1,6 +1,6 @@
 == Overview
 
-In the previous phase of the development cycle we have designed and manufactured so called CAPs for the BeagleBone Black devices for the following purposes:
+In the previous phase of the development cycle we have designed and manufactured so called _capes_ for the BeagleBone Black devices for the following purposes:
 
 * We wanted to power the units from 12VDC source instead of 5VDC
 * Better access for I2C interface
@@ -8,13 +8,13 @@ In the previous phase of the development cycle we have designed and manufactured
 
 We have named these additional circuits as expanders, and after the CAP installment these expanders could use to extend the functionality of the BeagleBone unit.
 
-image::cap/cap1.jpg[title="BeagleBone Black CAP"]
+image::cap/cap1.jpg[title="BeagleBone Black cape"]
 
-image::cap/cap2.jpg[title="BeagleBone Black CAP"]
+image::cap/cap2.jpg[title="BeagleBone Black cape"]
 
 == Expander design
 
-There is 8 expander slots on each CAP and all of them are designed for general purposes, therefore each and every slot has the following pinout (front view).
+There are 8 general purpose expander slots on each cape, therefore each slot has the following pinout (front view).
 
 
 image::cap/cap-expanders.jpg[title="Expander pin layout"]
@@ -25,15 +25,15 @@ image::cap/cap-expanders.jpg[title="Expander pin layout"]
 |  3V3 | 5V  | Gnd  | 12V
 |====
 
-The upper row of each slot is dedicated for GPIO connections, and all of them contains 2 GPIO pin connected to the PRU units, and 2 GPIO pins connected to the application processor. The pins connected to the application processor are called G0..G15, and the GPIOs connected to the PRUs are called P0..P15.
+The upper row of each connector is dedicated for GPIO connections. Two of the GPIO pins connected to the application processor, and two of the GPIO pins are connected to the PRU unit. The pins connected to the application processor are labeled G0..G15, and the pins connected to the PRUs are called P0..P15.
 
-With this setup, we are able to create a cooperation between the PRUs and the application processor on the hardware level. Also, if we want we could use the P0..P15 GPIOs from the application processor as well.
+With this setup, the PRU and the application processor can cooperate on hardware level. Also, if we want we could use the P0..P15 GPIOs from the application processor as well.
 
-*Before applying anything on these pins, you must ensure that the highest voltage level which could apply on each pin is 3.3VDC, bigger voltages on these pins could destroy the BeagleBone unit.*
+*Before applying input on these pins, you must ensure that they are configured as inputs and the highest voltage level is not higher than 3.3VDC. Higher voltages on these pins could destroy the BeagleBone unit.*
 
 == GPIO basic usage
 
-On the BeagleBone systems we can use the *sysfs* interface, where we can set the direction of the GPIO, set the value of it (or read it) and other several features as well. For this usage, we need to know the ID of each pin, which are enlisted in the following table.
+On the BeagleBone systems we can use the *sysfs* interface, where we can set the direction of the GPIOs, set or read value of the pins, and other several features as well. In order to use this feature, we need to know the ID of each pin, which are enlisted in the following table.
 
 [title="BeagleBone pin-sysfs mapping"]
 |====
@@ -105,7 +105,7 @@ On the BeagleBone systems we can use the *sysfs* interface, where we can set the
 
 |====
 
-With the following script, you can set up a GPIO as an output, and set the value of it LOW or HIGH. All GPIO need to export before usage and if there is no need for it, it must unexport also. These nodes of the file-system could only write as administrator.
+With the following script, you can set up a GPIO as an output, and set its value LOW or HIGH. All GPIO need to be exported before its usage, and if it is no longer needed, it must be unexported. These nodes of the file-system can only be written by root.
 
 [title="Basic GPIO usage with sysfs commands"]
 ....
