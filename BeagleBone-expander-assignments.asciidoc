@@ -4,7 +4,7 @@
 .Expander locations on each BeagleBone Black Unit
 |====
 8+>| *T1*
-8+>| image:expanders/T1.jpg[]
+8+>| image:cap/T1.jpg[]
 | *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
 
 | | | | Turnout A. +
@@ -14,7 +14,7 @@ marker: 901 | | Segment A. (dummy) | Segment A. +
  slot B: 15 |
 
 8+>| *T2*
-8+>| image:expanders/T2.jpg[]
+8+>| image:cap/T2.jpg[]
 | *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
 | Segment A. (dummy) | Segment A. +
 slot A: 18 +
@@ -25,20 +25,20 @@ sense: 28 +
 marker: 902
 
 8+>| *T3*
-8+>| image:expanders/T3.jpg[]
+8+>| image:cap/T3.jpg[]
 | *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
 | | Segment A. (dummy) | Segment A. +
 slot A: 20 +
 slot B: 19 | Turnout A. +
 sense: 25 +
 marker: 9032 | | Segment A. (dummy) | Segment A. +
-slot A: 30 + 
+slot A: 30 +
 slot B: 26 | Turnout A. +
 sense: 32 +
 marker: 9031
 
 8+>| *T4*
-8+>| image:expanders/T4.jpg[]
+8+>| image:cap/T4.jpg[]
 | *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
 | Segment A. (dummy) | Segment A. +
 slot A: 1 +
@@ -51,7 +51,7 @@ sense: 3 +
 marker: 904
 
 8+>| *T5*
-8+>| image:expanders/T5.jpg[]
+8+>| image:cap/T5.jpg[]
 | *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
 | | | | Turnout A. +
 sense: 9 +
@@ -62,7 +62,7 @@ slot A: 13 +
 slot B: 8
 
 8+>| *T6*
-8+>| image:expanders/T6.jpg[]
+8+>| image:cap/T6.jpg[]
 | *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
 | | Segment A. (dummy) | Segment A. +
 slot A: 27 +
@@ -71,12 +71,12 @@ slot A: 17 +
 slot B: 22 | Turnout A. +
 sense: 21 +
 marker: 906
- 
-|==== 
+
+|====
 
 === T3 clarification
 
-image::expanders/t3-clearification.png[]
+image::t3/t3-clearification.png[]
 
 === Jobs to do
 
