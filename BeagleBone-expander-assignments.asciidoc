@@ -3,7 +3,7 @@
 [cols="1,1,1,1,1,1,1,1"]
 .Expander locations on each BeagleBone Black Unit
 |====
-8+>| *T1*
+8+^| *T1*
 8+>| image:cap/T1.jpg[]
 | *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
 
@@ -13,7 +13,7 @@ marker: 901 | | Segment A. (dummy) | Segment A. +
  slot A: 12 +
  slot B: 15 |
 
-8+>| *T2*
+8+^| *T2*
 8+>| image:cap/T2.jpg[]
 | *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
 | Segment A. (dummy) | Segment A. +
@@ -24,7 +24,7 @@ slot B: 29 | Turnout A. +
 sense: 28 +
 marker: 902
 
-8+>| *T3*
+8+^| *T3*
 8+>| image:cap/T3.jpg[]
 | *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
 | | Segment A. (dummy) | Segment A. +
@@ -37,7 +37,7 @@ slot B: 26 | Turnout A. +
 sense: 32 +
 marker: 9031
 
-8+>| *T4*
+8+^| *T4*
 8+>| image:cap/T4.jpg[]
 | *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
 | Segment A. (dummy) | Segment A. +
@@ -50,7 +50,7 @@ slot B: 7 | | Turnout A. +
 sense: 3 +
 marker: 904
 
-8+>| *T5*
+8+^| *T5*
 8+>| image:cap/T5.jpg[]
 | *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
 | | | | Turnout A. +
@@ -61,7 +61,7 @@ slot B: 11 | Segment A. (dummy) | Segment A. +
 slot A: 13 +
 slot B: 8
 
-8+>| *T6*
+8+^| *T6*
 8+>| image:cap/T6.jpg[]
 | *Expander1* | *Expander2* | *Expander3* | *Expander4* | *Expander5* | *Expander6* | *Expander7* | *Expander8*
 | | Segment A. (dummy) | Segment A. +
@@ -76,9 +76,4 @@ marker: 906
 
 === T3 clarification
 
-image::t3/t3-clearification.png[]
-
-=== Jobs to do
-
-* allocate Turnout Actuator to T6
-* On Unit T6, every segment cable missing yellow markers
+image::t3/t3-clearification.png[title="T3 sensing"]

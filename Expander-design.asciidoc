@@ -8,17 +8,18 @@ In the previous phase of the development cycle we have designed and manufactured
 
 We have named these additional circuits as expanders, and after the CAP installment these expanders could use to extend the functionality of the BeagleBone unit.
 
-image::cap/cap1.jpg[]
+image::cap/cap1.jpg[title="BeagleBone Black CAP"]
 
-image::cap/cap2.jpg[]
+image::cap/cap2.jpg[title="BeagleBone Black CAP"]
 
 == Expander design
 
 There is 8 expander slots on each CAP and all of them are designed for general purposes, therefore each and every slot has the following pinout (front view).
 
 
-image::cap/cap-expanders.jpg[]
+image::cap/cap-expanders.jpg[title="Expander pin layout"]
 
+[title="Expander pin layout"]
 |====
 | pin3 | pin2 | pin1 | pin0
 |  3V3 | 5V  | Gnd  | 12V
@@ -34,6 +35,7 @@ With this setup, we are able to create a cooperation between the PRUs and the ap
 
 On the BeagleBone systems we can use the *sysfs* interface, where we can set the direction of the GPIO, set the value of it (or read it) and other several features as well. For this usage, we need to know the ID of each pin, which are enlisted in the following table.
 
+[title="BeagleBone pin-sysfs mapping"]
 |====
 | Expander | GPIO name | GPIO number
 
@@ -105,6 +107,7 @@ On the BeagleBone systems we can use the *sysfs* interface, where we can set the
 
 With the following script, you can set up a GPIO as an output, and set the value of it LOW or HIGH. All GPIO need to export before usage and if there is no need for it, it must unexport also. These nodes of the file-system could only write as administrator.
 
+[title="Basic GPIO usage with sysfs commands"]
 ....
 echo 30 > /sys/class/gpio/export
 echo "out" > /sys/class/gpio/gpio30/direction
