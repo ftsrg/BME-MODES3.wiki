@@ -4,7 +4,7 @@ link:Meeting-logs[Meeting Logs]
 
 ==== Hardware
 
-link:Expander design[Expander-design] +
+link:Expander-design[Expander design] +
 link:Segment-Actuator[BeagleBone expander: Segment actuator] +
 link:Turnout-Actuator[BeagleBone expander: Turnout Actuator] +
 link:BeagleBone-expander-assignments[BeagleBone expander assignments]
