@@ -6,7 +6,7 @@ In the previous phase of the development cycle we have designed and manufactured
 * Better access for I2C interface
 * We had needs for easy-to-use ports to attach additional circuits to the main board
 
-We call them as _expanders_, and after the cape installment these expanders could be use to extend the functionality of the BeagleBone unit.
+We call them _expanders_, and after the cape installment these expanders could be use to extend the functionality of the BeagleBone unit.
 
 image::cap/cap1.jpg[title="BeagleBone Black cape"]
 
