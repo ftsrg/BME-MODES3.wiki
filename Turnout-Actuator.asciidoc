@@ -48,7 +48,7 @@ To upload a new firmware, there are two options:
 
 *Caution:* To upload new Arduino bootloader to the board, the FUSE bits must be set to use internal oscillator instead of external oscillator.
 
-*Hint:* Do not try to upload new Arduino bootloader, it is hard to bring back to life an MCU if you do something wrong :) With uploading Arduino-based codes, it is much harder to mess up things.
+*Hint:* Do not try to upload new Arduino bootloader, it is hard to bring back to life an MCU if you do something wrong :) With uploading Arduino-based codes, it is much harder to mess things up.
 
 === Photos
 
