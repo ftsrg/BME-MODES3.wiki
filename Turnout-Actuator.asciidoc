@@ -2,11 +2,11 @@
 
 image::expanders/turnout-top.jpg[title="Turnout Actuator, top view"]
 
-Turnout Actuator expanders are designed and manufactured to satisfy the need of switching turnout positions on the table. Previously, we have managed to solve this with COTS units but in that case we weren't able to detect the position of the switch. This expander gives the ability for both switching the turnout and sensing the state of it.
+Turnout Actuator expanders can switch turnouts on the table. Previously, we have managed to solve this with COTS units, but in that case we weren't able to query the position of the switch programmatically. This expander gives the ability for both switching the turnout and sensing its state.
 
-The concept behind this unit based on the fact, that turnout mechanism is working as an wire between the common (COM) pole and an other pole (STR or DIV) when switched in one position, therefore we could use this feature for measurement.
+The concept behind this unit is based on the fact, that turnout mechanism is working as an wire between the common (COM) pole and an other pole (STR or DIV) when switched in one position, therefore we can sense its state.
 
-The electronic characteristics of the BeagleBone unit couldn't satisfy the switching process electrically, thus we had to use a micro-controller (an Atmega328 MCU). Also, the state-sensing process is based on Analog to Digital Converters, which are also integrated into the MCU.
+The electronic characteristics of the BeagleBone unit couldn't satisfy the switching process electrically, thus we had to use a microcontroller (an Atmega328 MCU). Also, the state-sensing process is based on Analog to Digital Converters, which are also integrated into the MCU.
 
 === Usage
 
@@ -31,13 +31,13 @@ The MCU has 2 inputs and 2 outputs connected to the expander connector as shown 
 
 image::etc/20919_b.jpg[title="PIKO 55271 turnout mechanism"]
 
-The Turnout Actuator expander has an 5 pole terminal-block for wiring, and it tested only with PIKO 55271 turnout mechanism yet (link::http://www.vasutmodell-centrum.hu/palyaepites/sinrendszerek/piko-55271-elektromos-allitomu-balos-jobbos-h0-p-19536-73-3.html?utm_source=termek-kartya&utm_medium=termek_kep&utm_term=termek-Piko%2055271&utm_campaign=termekkartyarol-adatlapra[PIKO 55271 item in an hungarian webshop]). The turnout mechanism should connected to the DIV, COM, and STR poles directly, red wire goes to COM pole and the two black wires to the DIV and STR poles. Unfortunately, there is no way to distinguish which black wire goes in which pole, therefore to use the turnout mechanism correctly, it must checked the position after wiring.
+The Turnout Actuator expander has a 5 pole terminal-block for wiring, and it is tested only with PIKO 55271 turnout mechanism so far (link::http://www.vasutmodell-centrum.hu/palyaepites/sinrendszerek/piko-55271-elektromos-allitomu-balos-jobbos-h0-p-19536-73-3.html?utm_source=termek-kartya&utm_medium=termek_kep&utm_term=termek-Piko%2055271&utm_campaign=termekkartyarol-adatlapra[PIKO 55271 item in an hungarian webshop]). The turnout mechanism should be connected to the DIV, COM, and STR poles directly, red wire goes to COM pole and the two black wires to the DIV and STR poles. Unfortunately, there is no way to distinguish which black wire goes in which pole, therefore to use the turnout mechanism correctly, the controller software must be calibrated after wiring after wiring.
 
-Also, there is two other poles for connecting the turnout rail to the occupancy sensor, which are routed to a jumper connector -- it could be used for any other porpuse later, for now they are only connects the two wires for sensing.
+Also, there are two other poles for connecting the turnout rail to the occupancy sensor, which are routed to a jumper connector -- this jumper connector could be used for any other purpose later, for now the two wires are connected directly.
 
 === Firmware upgrade
 
-All Turnout Actuator expander are already flashed with the right firmware version, but the board has the ability of uploading new firmware to the MCU. Currently, we are using the Arduino bootloader and Arduino-based code for this purpose, but there is an option to use AVR-C or even assembly.
+All Turnout Actuator expanders are already flashed with the right firmware version, but the board has the ability of uploading new firmware to the MCU. Currently, we are using the Arduino bootloader and Arduino-based code for this purpose, but there is an option to use AVR-C or even assembly.
 
 To upload a new firmware, there are two options:
 
@@ -46,9 +46,9 @@ To upload a new firmware, there are two options:
 
 *Caution:* For uploading Arduino-based codes, the chip should be flashed with the Arduino bootloader before.
 
-*Caution:* To upload new Arduino bootloader to the board, the FUSE bits must be setted to use internal oscillator instead of external oscillator.
+*Caution:* To upload new Arduino bootloader to the board, the FUSE bits must be set to use internal oscillator instead of external oscillator.
 
-*Hint:* Do not try to upload new Arduino bootloader, it is hard to bring back to life an MCU if you do something wrong :) With uploading Arduino-based codes, you can't mess up things.
+*Hint:* Do not try to upload new Arduino bootloader, it is hard to bring back to life an MCU if you do something wrong :) With uploading Arduino-based codes, it is much harder to mess up things.
 
 === Photos
 
