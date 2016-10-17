@@ -4,6 +4,6 @@ link:Meeting-logs[Meeting Logs]
 
 ==== Hardware
 
-link:Segment-Actuator[BeagleBone expander: Segment actuator]+
-link:Turnout-Actuator[BeagleBone expander: Turnout Actuator]+
+link:Segment-Actuator[BeagleBone expander: Segment actuator] +
+link:Turnout-Actuator[BeagleBone expander: Turnout Actuator] +
 link:BeagleBone-expander-assignments[BeagleBone expander assignments]
