@@ -1,6 +1,19 @@
-= Developer's guide
+= Development environment setup
 
-This short guide aims to summarize the steps you should follow in order to create your own software component in the MoDeS3 project.
+To set up the development environment on your machine, follow these steps:
+
+. Obtain an Eclipse with Gradle, Xtend, Xtext and Viatra installed.
+. Clone the BME-MODES3 repository on your machine.
+. Run gradle from command line in order to generate java messge definitions from protobuff.
+. Import the gradle project located in `BME-MODES3/src/java`.
+. In the `hu.bme.mit.inf.modes3.messaging.proto` project add `src/main/java` to build path.
+. The Viatra nature is missing from the `hu.bme.mit.inf.modes3.components.safetylogic.systemlevel.patterns`, configure it accordingly.
+. This Viatra project may have an error saying "Error executing EValidator". This has no effect basically, simply get rid of the error by deleting the markers.
+. Additional info: projects using Xtend often need cleaning to remove obsolete error markers
+
+= Creating and integrating a new software component
+
+The following guide aims to summarize the steps you should follow in order to create your own software component in the MoDeS3 project.
 
 == Sample Component
 

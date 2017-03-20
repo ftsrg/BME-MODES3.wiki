@@ -4,6 +4,10 @@ link:Structure-overview[Structure overview] +
 link:Meeting-logs[Meeting logs]
 
 
+==== Software
+
+
+link:Developer's-guide[Developer's guide]
 
 ==== Table hardware
 
