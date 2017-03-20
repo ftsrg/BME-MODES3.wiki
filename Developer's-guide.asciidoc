@@ -1,0 +1,31 @@
+= Developer's guide
+
+This short guide aims to summarize the steps you should follow in order to create your own software component in the MoDeS3 project.
+
+== Sample Component
+
+There is a sample component under link:https://github.com/FTSRG/BME-MODES3/blob/gen3-arch/src/java/components/hu.bme.mit.inf.modes3.components.sample/src/main/java/hu/bme/mit/inf/modes3/components/sample/SampleComponent.xtend[].
+
+== How to communicate with other MoDeS3 components
+
+In order to be able to communicate with other components, your component should extend the abstract supertype `AbstractRailRoadCommunicationComponent`. This allows you to use the high-level API described below in the next section.
+
+=== Abstract Common Supertype for components
+
+There is an Abstract class which you can extend in package `hu.bme.mit.inf.modes3.components.common` called `AbstractRailRoadCommunicationComponent`.
+Your component extending this can access the inherited `locator` member which can be used to communicate with the railroad system.
+The several relevant members of the `locator` are summarized described in the next section.
+
+=== Communication classes
+
+[options="header"]
+|=======
+| Function            | Message Senders           | Message Receivers             | Related enums
+| Segment occupation  | `TrackElementStateSender` | `TrackElementStateRegistry`   | `SegmentOccupancy`
+| Turnout state       | `TrackElementStateSender` | `TrackElementStateRegistry`   | `TurnoutState`
+| Enabling segments   | `TrackElementCommander`   | `TrackElementCommandCallback` | `SegmentState`
+| Switching turnouts  | `TrackElementCommander`   | `TrackElementCommandCallback` | `TurnoutState`
+| Emergency stop      | `TrackElementCommander`   | `TrackElementCommandCallback` |  none
+| Train Speed         | C++                       | `TrainReferenceSpeedState`    |  none
+| Train Direction     | C++                       | `TrainReferenceSpeedState`    | `TrainDirection`
+|=======
