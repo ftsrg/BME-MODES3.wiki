@@ -14,10 +14,10 @@ link:Signals-used-in-the-State-Machines-(Distributed-Logic)[State machine signal
 
 ==== Table hardware
 
-link:hw-expander-design[Expander design] +
-link:hw-segment-Actuator[BeagleBone expander: Segment actuator] +
-link:hw-turnout-Actuator[BeagleBone expander: Turnout Actuator] +
-link:hw-beaglebone-expander-assignments[BeagleBone expander assignments]
+link:HW-Expander-design[Expander design] +
+link:HW-Segment-actuator[BeagleBone expander: Segment actuator] +
+link:HW-Turnout-actuator[BeagleBone expander: Turnout Actuator] +
+link:HW-BeagleBone-expander-assignments[BeagleBone expander assignments]
 
 
 ==== Robot documentation
