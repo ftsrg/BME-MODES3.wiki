@@ -1,4 +1,4 @@
-To test the expander headers, two scripts can be used. The preferred way to run these script is through [clusterssh](https://github.com/duncs/clusterssh).
+To test the expander headers, two scripts can be used. The preferred way to run these script is through link:https://github.com/duncs/clusterssh[clusterssh].
 
 The devices can be reached through t1.modes3.intra -- t6.modes3.intra
 The following scripts can be found in the home directory.

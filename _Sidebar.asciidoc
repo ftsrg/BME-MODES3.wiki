@@ -6,8 +6,11 @@ link:Meeting-logs[Meeting logs]
 
 ==== Software
 
+link:Developer's-guide[Developer's guide] +
+link:Testing-the-BeagleBone---Section-controller-integration[BBB-Section controller integration] +
+link:Generated-and-glue-code-from-the-State-Machines-(Distributed-Logic)[State machine glue code] +
+link:Signals-used-in-the-State-Machines-(Distributed-Logic)[State machine signals]
 
-link:Developer's-guide[Developer's guide]
 
 ==== Table hardware
 
@@ -23,4 +26,5 @@ Archive
 link:Robot-cv-software[Robot CV software] + 
 link:Robot-hardware[Robot hardware] + 
 link:Robot-model[Robot model] + 
-link:Robot-software[Robot software]
+link:Robot-software[Robot software] +
+link:Stereo-vision[Stereo Vision]
