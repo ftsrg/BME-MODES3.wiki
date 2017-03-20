@@ -1,3 +1,12 @@
+This page describes how to start the components of the demonstrator.
+
+== Table startup
+
+. Start the standalone Raspberry PI before powerint on the table
+. After approximately 60s, power on the table. `systemd` scripts are starting the necessary services on the components after a few seconds.
+
+== System-level safety logic
+
 To run the system-level safety logic, follow these steps:
 
 . The entry point of the logic is located in the `hu.bme.mit.inf.modes3.components.safetylogic.systemlevel.event` project (`Main.xtend˙)

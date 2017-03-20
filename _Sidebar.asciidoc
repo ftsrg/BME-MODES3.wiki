@@ -5,6 +5,7 @@ link:Meeting-logs[Meeting logs]
 
 ==== Software
 
+link:Starting-the-demonstrator[Starting the demonstrator] +
 link:Developer's-guide[Developer's guide] +
 link:Testing-the-BeagleBone---Section-controller-integration[BBB-Section controller integration] +
 link:Generated-and-glue-code-from-the-State-Machines-(Distributed-Logic)[State machine glue code] +
