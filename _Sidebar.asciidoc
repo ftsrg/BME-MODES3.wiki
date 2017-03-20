@@ -1,10 +1,22 @@
+link:https://github.com/FTSRG/BME-MODES3/blob/gen3-arch/README.md[README of the repository] +
 link:Home[] +
-link:Structure-overview[Structure Overview] +
-link:Meeting-logs[Meeting Logs]
+link:Structure-overview[Structure overview] +
+link:Meeting-logs[Meeting logs]
 
-==== Hardware
 
-link:Expander-design[Expander design] +
-link:Segment-Actuator[BeagleBone expander: Segment actuator] +
-link:Turnout-Actuator[BeagleBone expander: Turnout Actuator] +
-link:BeagleBone-expander-assignments[BeagleBone expander assignments]
+
+==== Table hardware
+
+link:hw-expander-design[Expander design] +
+link:hw-segment-Actuator[BeagleBone expander: Segment actuator] +
+link:hw-turnout-Actuator[BeagleBone expander: Turnout Actuator] +
+link:hw-beaglebone-expander-assignments[BeagleBone expander assignments]
+
+
+==== Robot documentation
+Archive
+
+link:Robot-cv-software[Robot CV software] + 
+link:Robot-hardware[Robot hardware] + 
+link:Robot-model[Robot model] + 
+link:Robot-software[Robot software]

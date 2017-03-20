@@ -1,8 +1,7 @@
-= This is an aggregator site for the meeting logs
+= This is an aggregator site for meeting logs
 
-* link:team-meeting-2016-05-06[Meeting log 2016-05-06]
+* link:Meeting-log-2016-05-06[Meeting log 2016-05-06 (Grand team meeting)]
 * link:Meeting-log-2016-06-15[Meeting log 2016-06-15]
-
-* link:Beni-V%C3%B6ri-statechart-meeting-log-2016.06.22[Statechart Meeting-log-2016-06-22]
-
-* link:Statusreport-2016-09-01[Statusreport-2016-09-01]
+* link:Meeting-log-2016.06.22[Meeting log 2016-06-22 (Statecharts)]
+* link:Meeting-log-2016-09-01[Meeting log 2016-09-01 (Status report)]
+* link:Meeting-log-2016-09-09[Meeting log 2016-09-09]
