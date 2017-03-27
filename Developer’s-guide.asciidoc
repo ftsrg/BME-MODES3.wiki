@@ -2,7 +2,9 @@
 
 To set up the development environment on your machine, follow these steps:
 
-. Obtain an Eclipse with Gradle, Xtend, Xtext and Viatra installed.
+. Obtain an Eclipse with Gradle, Xtend, Xtext and Viatra installed
+.. The currently used Viatra version is `1.15.2`. You can always check it at https://github.com/FTSRG/BME-MODES3/blob/gen3-arch/src/java/build.gradle 
+.. The Xtend and Xtext sources are compiled with the `org.xtext.xtend` plugin. However the needed runtime Xtend lib version is `2.9.0`. You can also check this at https://github.com/FTSRG/BME-MODES3/blob/gen3-arch/src/java/build.gradle 
 . Clone the BME-MODES3 repository on your machine.
 . Run gradle from command line in order to generate java messge definitions from protobuff.
 . Import the gradle project located in `BME-MODES3/src/java`.
