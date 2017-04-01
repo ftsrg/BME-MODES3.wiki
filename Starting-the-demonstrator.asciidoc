@@ -2,7 +2,7 @@ This page describes how to start the components of the demonstrator.
 
 == Table startup
 
-. Start the standalone Raspberry PI before powering on the table
+. Start the standalone Raspberry PI before powering on the table.
 . After approximately 60s, power on the table. `systemd` scripts are starting the necessary services on the components after a few seconds.
 
 == System-level safety logic
