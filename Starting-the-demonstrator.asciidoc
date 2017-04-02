@@ -5,6 +5,11 @@ This page describes how to start the components of the demonstrator.
 . Start the standalone Raspberry PI before powering on the table.
 . After approximately 60s, power on the table. `systemd` scripts are starting the necessary services on the components after a few seconds.
 
+== Opening the dashboard
+
+. After initializing the table, connect to the MIT_SIPp network, using the same password as we usually use for VMs.
+. Access the dashboard on `http://192.168.1.4:7070/`
+
 == System-level safety logic
 
 To run the system-level safety logic, follow these steps:
