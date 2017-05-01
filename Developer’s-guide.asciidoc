@@ -3,8 +3,8 @@
 To set up the development environment on your machine, follow these steps:
 
 . Obtain an Eclipse with Gradle, Xtend, Xtext and Viatra installed
-.. The currently used Viatra version is `1.15.2`. You can always check it at https://github.com/FTSRG/BME-MODES3/blob/gen3-arch/src/java/build.gradle 
-.. The Xtend and Xtext sources are compiled with the `org.xtext.xtend` plugin. However the needed runtime Xtend lib version is `2.9.0`. You can also check this at https://github.com/FTSRG/BME-MODES3/blob/gen3-arch/src/java/build.gradle 
+.. The currently used Viatra version is `1.15.2`. You can always check it at https://github.com/FTSRG/BME-MODES3/blob/gen3-arch/src/java/build.gradle
+.. The Xtend and Xtext sources are compiled with the `org.xtext.xtend` plugin. However the needed runtime Xtend lib version is `2.9.0`. You can also check this at https://github.com/FTSRG/BME-MODES3/blob/gen3-arch/src/java/build.gradle
 . Clone the BME-MODES3 repository on your machine.
 . Run gradle from command line in order to generate java messge definitions from protobuff.
 . Import the gradle project located in `BME-MODES3/src/java`.
@@ -44,3 +44,117 @@ The several relevant members of the `locator` are summarized described in the ne
 | Train Speed         | C++                       | `TrainReferenceSpeedState`    |  none
 | Train Direction     | C++                       | `TrainReferenceSpeedState`    | `TrainDirection`
 |=======
+
+=== Networking setup
+
+|===
+| Node | SBC type | DNS name | IP address | MAC address | Links
+
+| root node
+| Raspberry Pi
+| root.modes3.intra
+| 192.168.1.2/24
+| b8:27:eb:22:5a:bc
+| link:networking/root.modes3.intra-ipconfig.txt[IPConfig dump]
+
+| Manager node
+| Raspberry Pi
+| manage.modes3.intra
+| 192.168.1.4/24
+| b8:27:eb:f7:0e:f7
+| link:networking/manage.modes3.intra-ipconfig.txt[IPConfig dump]
+
+| Safety controller, T1 turnout
+| BeagleBone Black
+| t1.modes3.intra
+| 192.168.1.101/24
+| 04:a3:16:b3:95:00
+| link:networking/t1.modes3.intra-ipconfig.txt[IPConfig dump]
+
+| Safety controller, T2 turnout
+| BeagleBone Black
+| t2.modes3.intra
+| 192.168.1.102/24
+| 04:a3:16:b3:be:6b
+| link:networking/t2.modes3.intra-ipconfig.txt[IPConfig dump]
+
+| Safety controller, T3 turnout
+| BeagleBone Black
+| t3.modes3.intra
+| 192.168.1.103/24
+| 54:4a:16:ee:92:b9
+| link:networking/t3.modes3.intra-ipconfig.txt[IPConfig dump]
+
+| Safety controller, T4 turnout
+| BeagleBone Black
+| t4.modes3.intra
+| 192.168.1.104/24
+| 54:4a:16:bb:d1:db
+| link:networking/t4.modes3.intra-ipconfig.txt[IPConfig dump]
+
+| Safety controller, T5 turnout
+| BeagleBone Black
+| t5.modes3.intra
+| 192.168.1.105/24
+| 54:4a:16:c5:fe:0d
+| link:networking/t5.modes3.intra-ipconfig.txt[IPConfig dump]
+
+| Safety controller, T6 turnout
+| BeagleBone Black
+| t6.modes3.intra
+| 192.168.1.106/24
+| 54:4a:16:f9:2f:73
+| link:networking/t6.modes3.intra-ipconfig.txt[IPConfig dump]
+
+|===
+
+=== Connections with switches
+
+image::networking/switch1.jpg[title="Switch #1"]
+
+image::networking/switch2.jpg[title="Switch #2"]
+
+|===
+| node | Connected to switch | Port number on switch | Cable marker
+
+| root node
+| #1
+| 2
+| Light gray
+
+| Manager node
+| #2
+| 6
+| Black (with light gray cable)
+
+| Safety controller, T1 turnout
+| #1
+| 7
+| green
+
+| Safety controller, T2 turnout
+| #2
+| 2 +
+*4*
+| Black +
+*Temporary replaced with swinger cable*
+
+| Safety controller, T3 turnout
+| #2
+| 1
+| yellow
+
+| Safety controller, T4 turnout
+| #1
+| 5
+| Blue
+
+| Safety controller, T5 turnout
+| #1
+| 6
+| Red
+
+| Safety controller, T6 turnout
+| #2
+| 7
+| Red
