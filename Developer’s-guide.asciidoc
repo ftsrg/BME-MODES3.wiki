@@ -158,3 +158,15 @@ image::networking/switch2.jpg[title="Switch #2"]
 | #2
 | 7
 | Red
+
+| Switch #2
+| #1
+| 8
+| Light gray with dark gray cable
+
+| Switch #1
+| #2
+| 8
+| Light gray with dark gray cable
+
+|===
