@@ -173,7 +173,7 @@ image::networking/switch2.jpg[title="Switch #2"]
 
 === Accessing multiple computers 
 
-ClusterSSH is a tool suitable to handle multiple SSH sessions. It's handy in case the same process shall be started.
+ClusterSSH is a tool suitable to handle multiple SSH sessions. It's handy in case the same process shall be started on multiple machines.
 
 Example:
 ```
