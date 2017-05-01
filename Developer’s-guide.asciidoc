@@ -170,3 +170,12 @@ image::networking/switch2.jpg[title="Switch #2"]
 | Light gray with dark gray cable
 
 |===
+
+=== Accessing multiple computers 
+
+ClusterSSH is a tool suitable to handle multiple SSH sessions. It's handy in case the same process shall be started.
+
+Example:
+```
+clusterssh -l debian t1.modes3.intra t2.modes3.intra t3.modes3.intra t4.modes3.intra t5.modes3.intra t6.modes3.intra
+```
