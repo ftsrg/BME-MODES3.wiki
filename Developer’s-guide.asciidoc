@@ -171,7 +171,7 @@ image::networking/switch2.jpg[title="Switch #2"]
 
 |===
 
-image::networking/networking.svg[title="EMF model of networking"]
+image::networking/networking.png[title="EMF model of networking"]
 
 === Accessing multiple computers
 
