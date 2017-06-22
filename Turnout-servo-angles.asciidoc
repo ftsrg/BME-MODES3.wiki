@@ -1,9 +1,12 @@
-.Servo angles
-[width="40%",frame="topbot",options="header,footer"]
+.Servo angles (using the Servo Arduino library)
+[width="60%",frame="topbot",options="header,footer"]
 |======================
 |Turnout |Straight | Divergent
-|T1        |Item 1 |Item 2
-|T1        |Item 1 |Item 2
-|T1        |Item 1 |Item 2
-|T1        |Item 1 |Item 2
+|T1        | 115 | 63
+|T2        |Item 1 |Item 2
+|T3/1        |Item 1 |Item 2
+|T3/2        |Item 1 |Item 2
+|T4        | 85 | 122
+|T5        | 70 | 100
+|T6        | 65 | 125
 |======================
