@@ -1,7 +1,9 @@
 Best practices for Arduino IDE
 
 .Add files to the project
-The Arduino IDE gives you the opportunity to add extra files to your project.
+....
+.The Arduino IDE gives you the opportunity to add extra files to your project.
  1. Clikk on the little triangle on the right side side.
  2. Choose the "New file" in the toolbar.
  3. At the bottom of the page type the name of the new file and clikk on the "Ok" button.
+....
