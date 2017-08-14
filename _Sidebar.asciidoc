@@ -28,3 +28,8 @@ link:Robot-hardware[Robot hardware] +
 link:Robot-model[Robot model] + 
 link:Robot-software[Robot software] +
 link:Stereo-vision[Stereo Vision]
+
+==== Developers' guide
+
+link:arduino-ide-best-practices[Arduino IDE best practices] + 
+
