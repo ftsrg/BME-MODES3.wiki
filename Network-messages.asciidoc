@@ -6,6 +6,13 @@ The messages as of 07.09.2017 are defined by the https://github.com/google/proto
 . go to the https://github.com/FTSRG/BME-MODES3/tree/master/src/java)[root java folder] of the repository,
 . execute the following commands in command-line: `./gradlew :messaging:hu.bme.mit.inf.modes3.messaging.proto:generateProto`
 
+
+*Notes*
+
+* In the following sections each messages is illustrated by a screenshot created from its protobuf definition. You may notice that each field has an equation mark and a number on the right hand side that is due to the protobuf data format. One may ignore it when interpreting the different fields. 
+
+* On the https://github.com/FTSRG/BME-MODES3/tree/refactoring[__refactoring__ branch] (API v2.0), there is a separate Java class for every message (except from the ComplexGesture and the TurnoutReferenceCommand) in the https://github.com/FTSRG/BME-MODES3/tree/refactoring/src/java/messaging/hu.bme.mit.inf.modes3.messaging.messages[hu.bme.mit.inf.modes3.messaging.messages] project. One should use this representation in a Java project, instead of the serialization dependent one.
+
 == Command messages
 
 
@@ -32,6 +39,10 @@ image::img/command/TrainReferenceSpeedCommand.PNG[TrainReferenceSpeedCommand]
 === TurnoutCommand
 
 image::img/command/TurnoutCommand.PNG[TurnoutCommand]
+
+=== TurnoutReferenceCommand
+
+image::img/status/TurnoutReferenceCommand.PNG[TurnoutReferenceCommand]
 
 == Status messages
 
