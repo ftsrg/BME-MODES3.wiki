@@ -4,12 +4,7 @@ The messages as of 07.09.2017 are defined by the https://github.com/google/proto
 
 . install https://gradle.org/install/[gradle] on your machine, 
 . go to the https://github.com/FTSRG/BME-MODES3/tree/master/src/java)[root java folder] of the repository,
-. execute the following commands in command-line: 
-
-```bash
-./gradlew :messaging:hu.bme.mit.inf.modes3.messaging.proto:clean
-./gradlew :messaging:hu.bme.mit.inf.modes3.messaging.proto:generateProto
-```
+. execute the following commands in command-line: `./gradlew :messaging:hu.bme.mit.inf.modes3.messaging.proto:generateProto`
 
 == Command messages
 
