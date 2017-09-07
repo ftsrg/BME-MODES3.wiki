@@ -9,7 +9,7 @@ link:Starting-the-demonstrator[Starting the demonstrator] +
 link:Developer's-guide[Developer's guide] +
 link:Testing-the-BeagleBone---Section-controller-integration[BBB-Section controller integration] +
 link:Generated-and-glue-code-from-the-State-Machines-(Distributed-Logic)[State machine glue code] +
-link:Signals-used-in-the-State-Machines-(Distributed-Logic)[State machine signals]
+link:Signals-used-in-the-State-Machines-(Distributed-Logic)[State machine signals] +
 link:Network-messages[Network messages]
 
 
