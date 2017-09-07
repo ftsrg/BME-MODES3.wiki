@@ -2,7 +2,7 @@
 
 == Implementing your own stack
 
-Use find the protobuf definition of the https://github.com/FTSRG/BME-MODES3/wiki/Network-messages[Network messages] that are used by the system. You should generate the Java / C++ / Python / etc. classes from those definitions and connect to the network via MQTT.
+Use find the protobuf definition of the link:Network-messages[Network messages] that are used by the system. You should generate the Java / C++ / Python / etc. classes from those definitions and connect to the network via MQTT.
 
 == Using the services provided by the API
 
@@ -59,7 +59,7 @@ What is more, it implements the I*CommandListener interface, so it can register 
 
 ==== *StateRegistry
 
-This class is only implemented in case of a message which reports status info (see https://github.com/FTSRG/BME-MODES3/wiki/Network-messages[Network messages] page for more info). 
+This class is only implemented in case of a message which reports status info (see link:Network-messages[Network messages] page for more info). 
 
 In its constructor it expects a ProtobufMessageDispatcher (v1.1 API) or an AbstractMessageDispatcher (v2.0 API), and it implicitly creates a *Callback and registers listeners inside the callback so that whenever a particular status message arrives, they will be invoked. In the listeners it usually stores each status message if it is different from the previous one. E.g. if a section's status has changed, then it updates its status in a data structure. 
 
@@ -71,3 +71,9 @@ Moreover, each status can be queried by a getter method, based on the message fo
 ==== *Commander
 
 This class is implemented in order to send particular commands. It requires a MessagingService both in v1.1 and v2.0 API. It usually implements those interfaces which correspond to what commands we want to send. The arguments of these interfaces should have the fields of the message that should be sent by the commander. The commander creates the message itself and forwards it to the MessagingService.
+
+==== Example
+
+If we want to receive _DccOperationsStateMessage_ message, we should add a new `IMessageHandler<DccOperationsStateMessage>` field to the ProtobufMessageDispatcher (v1.1) or the AbstractMessageDispatcher (v2.0). Then, we should implement the `DccStateClient` class that disassembles the fields of the state message and invokes the `onDccOperationsState` method of the `DccStateCallback` field. After that we should implement the `DccStateCallback` which can register the message handler in the dispatcher and invoke our listener whenever a disassembled message arrives. Finally, we can implement the ˙DccStateRegistry` in order to track the changes of the status and send change notifications if we need them.
+
+You can find the implementation of these classes in the https://github.com/FTSRG/BME-MODES3/tree/refactoring/src/java/messaging/hu.bme.mit.inf.modes3.messaging.communication/src/main/java/hu/bme/mit/inf/modes3/messaging/communication/state/dcc[hu.bme.mit.inf.modes3.messaging.communication.state.dcc] package of the https://github.com/FTSRG/BME-MODES3/tree/refactoring/src/java/messaging/hu.bme.mit.inf.modes3.messaging.communication[hu.bme.mit.inf.modes3.messaging.communication] project on the _refactoring_ (v2.0 API) branch.
