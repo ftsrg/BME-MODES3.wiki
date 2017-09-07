@@ -9,6 +9,72 @@ The messages as of 07.09.2017 are defined by the https://github.com/google/proto
 == Command messages
 
 
+=== DccOperationsCommand
 
+image::img/command/DccOperationsCommand.PNG[DccOperationsCommand]
+
+=== SegmentCommand
+
+image::img/command/SegmentCommand.PNG[SegmentCommand]
+
+=== SendAllStatus
+
+image::img/command/SendAllStatus.PNG[SendAllStatus]
+
+=== TrainFunctionCommand
+
+image::img/command/TrainFunctionCommand.PNG[TrainFunctionCommand]
+
+=== TrainReferenceSpeedCommand
+
+image::img/command/TrainReferenceSpeedCommand.PNG[TrainReferenceSpeedCommand]
+
+=== TurnoutCommand
+
+image::img/command/TurnoutCommand.PNG[TurnoutCommand]
 
 == Status messages
+
+=== ComplexGesture
+
+image::img/status/ComplexGesture.PNG[ComplexGesture]
+
+=== ComputerVisionObjectPositions
+
+image::img/status/ComputerVisionObjectPositions.PNG[ComputerVisionObjectPositions]
+
+=== DccOperationsState
+
+image::img/status/DccOperationsState.PNG[DccOperationsState]
+
+=== SegmentOccupancy
+
+image::img/status/SegmentOccupancy.PNG[SegmentOccupancy]
+
+=== SegmentState
+
+image::img/status/SegmentState.PNG[SegmentState]
+
+=== TrainCurrentSegment
+
+image::img/status/TrainCurrentSegment.PNG[TrainCurrentSegment]
+
+=== TrainCurrentSpeed
+
+image::img/status/TrainCurrentSpeed.PNG[TrainCurrentSpeed]
+
+=== TrainFunctionState
+
+image::img/status/TrainFunctionState.PNG[TrainFunctionState]
+
+=== TrainReferenceSpeed
+
+image::img/status/TrainReferenceSpeed.PNG[TrainReferenceSpeed]
+
+=== TurnoutReferenceState
+
+image::img/status/TurnoutReferenceState.PNG[TurnoutReferenceState]
+
+=== TurnoutState
+
+image::img/status/TurnoutState.PNG[TurnoutState]
