@@ -22,7 +22,6 @@ The messages as of 07.09.2017 are defined by the https://github.com/google/proto
 
 image::img/command/DccOperationsCommand.PNG[DccOperationsCommand]
 
-.Semantic
 Operation command that should be executed by the DCC (via XPressNet) protocol.
 
 
@@ -30,7 +29,6 @@ Operation command that should be executed by the DCC (via XPressNet) protocol.
 
 image::img/command/SegmentCommand.PNG[SegmentCommand]
 
-.Semantic
 A command if a segment should be enabled or disabled.
 
 
@@ -38,7 +36,6 @@ A command if a segment should be enabled or disabled.
 
 image::img/command/SendAllStatus.PNG[SendAllStatus]
 
-.Semantic
 Every recipient should send status information about everything it controls or knows about. See <<Status messages>>
 
 
@@ -46,10 +43,9 @@ Every recipient should send status information about everything it controls or k
 
 image::img/command/TrainFunctionCommand.PNG[TrainFunctionCommand]
 
-.Semantic
 A function on the train controller (MultiMaus) that should be executed by the DCC (via XPressNet) protocol.
 
-.Note
+.*Note*
 This message is translated into Java only in v2.0 (refactoring) API.
 
 
@@ -57,7 +53,6 @@ This message is translated into Java only in v2.0 (refactoring) API.
 
 image::img/command/TrainReferenceSpeedCommand.PNG[TrainReferenceSpeedCommand]
 
-.Semantic
 A command to set the speed and direction of a train. It should be executed by the DCC (via XPressNet) protocol.
 
 
@@ -65,7 +60,6 @@ A command to set the speed and direction of a train. It should be executed by th
 
 image::img/command/TurnoutCommand.PNG[TurnoutCommand]
 
-.Semantic
 A command if a turnout should be set straight or divergent.
 
 
@@ -73,10 +67,9 @@ A command if a turnout should be set straight or divergent.
 
 image::img/command/TurnoutReferenceCommand.PNG[TurnoutReferenceCommand]
 
-.Semantic
 A command if a turnout should be set straight or divergent by the MultiMaus.
 
-.Note
+.*Note*
 This message is translated not into Java either in v1.1 or in v2.0 (refactoring) API. Its protobuf definiton is actually removed in v2.0 API.
 
 
@@ -86,7 +79,6 @@ This message is translated not into Java either in v1.1 or in v2.0 (refactoring)
 
 image::img/status/ComplexGesture.PNG[ComplexGesture]
 
-.Semantic
 A complex gesture message created by the motion sensor.
 
 .Note
@@ -97,7 +89,6 @@ This message is translated not into Java either in v1.1 or in v2.0 (refactoring)
 
 image::img/status/ComputerVisionObjectPositions.PNG[ComputerVisionObjectPositions]
 
-.Semantic
 Position information about physical objects on the track. The information is originates from CV.
 
 
@@ -105,10 +96,9 @@ Position information about physical objects on the track. The information is ori
 
 image::img/status/DccOperationsState.PNG[DccOperationsState]
 
-.Semantic
 Status info about the DCC operation.
 
-.Note
+.*Note*
 This message is translated into Java only in v2.0 (refactoring) API.
 
 
@@ -116,7 +106,6 @@ This message is translated into Java only in v2.0 (refactoring) API.
 
 image::img/status/SegmentOccupancy.PNG[SegmentOccupancy]
 
-.Semantic
 Status info about a segment if it is occupied or free.
 
 
@@ -124,7 +113,6 @@ Status info about a segment if it is occupied or free.
 
 image::img/status/SegmentState.PNG[SegmentState]
 
-.Semantic
 Status info about a segment if it is enabled or disabled.
 
 
@@ -132,10 +120,9 @@ Status info about a segment if it is enabled or disabled.
 
 image::img/status/TrainCurrentSegment.PNG[TrainCurrentSegment]
 
-.Semantic
 Status info about a train's current segment.
 
-.Note
+.*Note*
 This message is translated into Java only in v2.0 (refactoring) API.
 
 
@@ -143,10 +130,9 @@ This message is translated into Java only in v2.0 (refactoring) API.
 
 image::img/status/TrainCurrentSpeed.PNG[TrainCurrentSpeed]
 
-.Semantic
 Status info about a train's current speed.
 
-.Note
+.*Note*
 This message is translated into Java only in v2.0 (refactoring) API.
 
 
@@ -154,10 +140,9 @@ This message is translated into Java only in v2.0 (refactoring) API.
 
 image::img/status/TrainFunctionState.PNG[TrainFunctionState]
 
-.Semantic
-Status info about a function on the train controller.
+Status info about a train function set by the train controller (MultiMaus).
 
-.Note
+.*Note*
 This message is translated into Java only in v2.0 (refactoring) API.
 
 
@@ -165,20 +150,30 @@ This message is translated into Java only in v2.0 (refactoring) API.
 
 image::img/status/TrainReferenceSpeed.PNG[TrainReferenceSpeed]
 
-.Semantic
-Status info about a train's current speed.
+Status info about a train's reference speed.
 
-.Note
+.*Note*
 This message is translated into Java only in v2.0 (refactoring) API.
+
 
 === TurnoutReferenceState
 
 image::img/status/TurnoutReferenceState.PNG[TurnoutReferenceState]
 
+Status info about a turnout's reference state (if it is straight or divergent), set by the train controller (MultiMaus).
+
+.*Note*
+This message is translated into Java only in v2.0 (refactoring) API.
+
+
 === TurnoutState
 
 image::img/status/TurnoutState.PNG[TurnoutState]
 
+Status info about a turnout's reference state, if it is straight or divergent)
+
+.*Note*
+This message is translated into Java only in v2.0 (refactoring) API.
 
 == Enums
 
