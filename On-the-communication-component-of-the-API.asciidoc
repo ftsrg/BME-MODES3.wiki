@@ -90,7 +90,9 @@ The interface declares two methods for conversions between the _serialized_ and 
 
 = How to create a new message format?
 
-Should you create a new message format, you only have to implement the internal message to your message format conversion (and the opposite direction also), if you use v2.0 API. See https://github.com/FTSRG/BME-MODES3/blob/refactoring/src/java/messaging/hu.bme.mit.inf.modes3.messaging.proto/src/main/java/hu/bme/mit/inf/modes3/messaging/proto/dispatcher/ProtobufMessageDispatcher.xtend[ProtobufMessageDispatcher (v2.0)] class, how it is done. It should also work on the v1.1 API.
+Should you create a new message format, you only have to implement the internal message to your message format conversion (and the opposite direction also), if you use v2.0 API. See https://github.com/FTSRG/BME-MODES3/blob/refactoring/src/java/messaging/hu.bme.mit.inf.modes3.messaging.proto/src/main/java/hu/bme/mit/inf/modes3/messaging/proto/dispatcher/ProtobufMessageDispatcher.xtend[ProtobufMessageDispatcher (v2.0)] class, how it is done. 
+
+It should also work on the v1.1 API, however with slight diferences, since there is no common message format for the deserialized classes. (See https://github.com/FTSRG/BME-MODES3/blob/refactoring/src/java/messaging/hu.bme.mit.inf.modes3.messaging.messages[hu.bme.mit.inf.modes3.messaging.messages] project.)
 
 = How to attach your own protobuf message?
 
