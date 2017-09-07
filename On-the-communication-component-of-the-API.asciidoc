@@ -19,4 +19,4 @@ Use find the protobuf definition of the https://github.com/FTSRG/BME-MODES3/wiki
 
 === How to use the TrackCommunicationServiceLocator?
 
-. Should you use the v2.0 API, you can find example classes, in the https://github.com/FTSRG/BME-MODES3/tree/refactoring/src/java/components/hu.bme.mit.inf.modes3.components.sample/src/main/java/hu/bme/mit/inf/modes3/components/sample[sample project], which explain how you can send commands and retrieve status information by the TrackCommunicationServiceLocator. These examples can be used in the v1.1 API in a similar way, though.
+* Should you use the v2.0 API, you can find example classes, in the https://github.com/FTSRG/BME-MODES3/tree/refactoring/src/java/components/hu.bme.mit.inf.modes3.components.sample/src/main/java/hu/bme/mit/inf/modes3/components/sample[sample project], which explain how you can send commands and retrieve status information by the TrackCommunicationServiceLocator. These examples can be used in the v1.1 API in a similar way though.
