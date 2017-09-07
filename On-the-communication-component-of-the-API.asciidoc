@@ -51,12 +51,23 @@ This interface declares a `on*StateChanged(..)` method which has several argumen
 
 This class usually implements the `IMessageHandler<T>` interface, and has a *Callback field to which it forwards the disassembled message.
 
-=== *Callback
+==== *Callback
 
-This class has a constructor which expects a ProtobufMessageDispatcher (v1.1 API) or an AbstractMessageDispatcher (v2.0 API), and it implicitly creates a *Client and registers it as a MessageHandler in the dispatcher. So that if a particuar message arrives, this callback can be invoked. What is more, it implements the I*CommandListener interface, so it can register listeners which will be invoked upon a particular message arrives. _The user can register its message handler, if it should be notified about a particular message's arrival._
+This class has a constructor which expects a https://github.com/FTSRG/BME-MODES3/blob/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.mms/src/main/java/hu/bme/mit/inf/modes3/messaging/mms/dispatcher/ProtobufMessageDispatcher.xtend[ProtobufMessageDispatcher] (v1.1 API) or an https://github.com/FTSRG/BME-MODES3/blob/refactoring/src/java/messaging/hu.bme.mit.inf.modes3.messaging.mms/src/main/java/hu/bme/mit/inf/modes3/messaging/mms/dispatcher/AbstractMessageDispatcher.xtend[AbstractMessageDispatcher] (v2.0 API), and it implicitly creates a *Client and registers it as a MessageHandler in the dispatcher. So that if a particuar message arrives, this callback can be invoked. 
 
-=== *StateRegistry
+What is more, it implements the I*CommandListener interface, so it can register listeners which will be invoked upon a particular message arrives. _The user can register its message handler, if it should be notified about a particular message's arrival._
+
+==== *StateRegistry
 
 This class is only implemented in case of a message which reports status info (see https://github.com/FTSRG/BME-MODES3/wiki/Network-messages[Network messages] page for more info). 
 
-In its constructor it expects a ProtobufMessageDispatcher (v1.1 API) or an AbstractMessageDispatcher (v2.0 API), and it implicitly creates a *Callback and registers listeners inside the callback so that whenever a particular status message arrives, they will be invoked. In the listeners it usually stores each status message if it is different from the previous one. E.g. if a section's status has changed, then it updates its status in a data structure. What's more, it offers a I*ChangeListener interface to be
+In its constructor it expects a ProtobufMessageDispatcher (v1.1 API) or an AbstractMessageDispatcher (v2.0 API), and it implicitly creates a *Callback and registers listeners inside the callback so that whenever a particular status message arrives, they will be invoked. In the listeners it usually stores each status message if it is different from the previous one. E.g. if a section's status has changed, then it updates its status in a data structure. 
+
+What's more, it offers a I*ChangeListener interface to be invoked, so whenever a status changes, the listener can be notified about it.
+
+Moreover, each status can be queried by a getter method, based on the message for which this *StateRegistry was instantiated.
+
+
+==== *Commander
+
+This class is implemented in order to send particular commands. It requires a MessagingService both in v1.1 and v2.0 API. It usually implements those interfaces which correspond to what commands we want to send. The arguments of these interfaces should have the fields of the message that should be sent by the commander. The commander creates the message itself and forwards it to the MessagingService.
