@@ -23,6 +23,10 @@ Use find the protobuf definition of the https://github.com/FTSRG/BME-MODES3/wiki
 
 * The main difference between https://github.com/FTSRG/BME-MODES3/blob/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.communication/src/main/java/hu/bme/mit/inf/modes3/messaging/communication/factory/TrackCommunicationServiceLocator.xtend[v1.1] and https://github.com/FTSRG/BME-MODES3/blob/refactoring/src/java/messaging/hu.bme.mit.inf.modes3.messaging.communication/src/main/java/hu/bme/mit/inf/modes3/messaging/communication/factory/TrackCommunicationServiceLocator.xtend[v2.0] versions of the *Locator is, in the latter version there are separate commanders for Train annd DCC commands, while in the first version they are included in the TrackElementCommander.
 
+Fields of the TrackCommunicationServiceLocator v1.1:
+
 image::img/locator/LocatorFieldsv1.PNG[TrackCommunicationServiceLocator v1.1]
+
+Fields of the TrackCommunicationServiceLocator v2.0:
 
 image::img/locator/LocatorFieldsv2.PNG[TrackCommunicationServiceLocator v2.0]
