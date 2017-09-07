@@ -30,3 +30,33 @@ image::img/locator/LocatorFieldsv1.PNG[TrackCommunicationServiceLocator v1.1]
 Fields of the TrackCommunicationServiceLocator v2.0:
 
 image::img/locator/LocatorFieldsv2.PNG[TrackCommunicationServiceLocator v2.0]
+
+
+=== What is the difference between: IMessageHandler<T>, I*[Command/State]Listener interfaces, *Client, *Callback, *StateRegistry, *Commander classes in the communication component?
+
+==== IMessageHandler<T>
+
+This interface has declares a `handleMessage(T message)` method that should handle the arrival of a message. Usually it disassembles the field of a message
+
+==== I*[Command/State]Listener
+
+This interface declares a `on*[Command/State](..)` method which has several arguments, depending upon what message's arrival should trigger this method to be invoked. The arguments should be the disassembled fields of the message.
+
+
+==== I*StateChangeListener
+
+This interface declares a `on*StateChanged(..)` method which has several arguments, depending upon what status change should trigger it. E.g. if a segment's occupancy has been changed, then the segmentId, the old occupancy (occupied/free) and the new occupancy will be the arguments of this method.
+
+==== *Client
+
+This class usually implements the `IMessageHandler<T>` interface, and has a *Callback field to which it forwards the disassembled message.
+
+=== *Callback
+
+This class has a constructor which expects a ProtobufMessageDispatcher (v1.1 API) or an AbstractMessageDispatcher (v2.0 API), and it implicitly creates a *Client and registers it as a MessageHandler in the dispatcher. So that if a particuar message arrives, this callback can be invoked. What is more, it implements the I*CommandListener interface, so it can register listeners which will be invoked upon a particular message arrives. _The user can register its message handler, if it should be notified about a particular message's arrival._
+
+=== *StateRegistry
+
+This class is only implemented in case of a message which reports status info (see https://github.com/FTSRG/BME-MODES3/wiki/Network-messages[Network messages] page for more info). 
+
+In its constructor it expects a ProtobufMessageDispatcher (v1.1 API) or an AbstractMessageDispatcher (v2.0 API), and it implicitly creates a *Callback and registers listeners inside the callback so that whenever a particular status message arrives, they will be invoked. In the listeners it usually stores each status message if it is different from the previous one. E.g. if a section's status has changed, then it updates its status in a data structure. What's more, it offers a I*ChangeListener interface to be
