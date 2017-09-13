@@ -1,4 +1,7 @@
-+#include <ArduinoJson.h>
+.sorompo.cpp
+[source,c++]
+----
+#include <ArduinoJson.h>
 
 #define T_PING 0
 #define T_FLAG 1
@@ -48,4 +51,4 @@ void setup() {
 void loop() {
 	// Nem kell használni
 }
-+
+----
