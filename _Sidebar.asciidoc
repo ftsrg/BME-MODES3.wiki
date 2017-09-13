@@ -11,7 +11,7 @@ link:Testing-the-BeagleBone---Section-controller-integration[BBB-Section control
 link:Generated-and-glue-code-from-the-State-Machines-(Distributed-Logic)[State machine glue code] +
 link:Signals-used-in-the-State-Machines-(Distributed-Logic)[State machine signals] +
 link:Network-messages[Network messages] +
-link:On-the-communication-component-of-the-API[On the communication component of the API]
+link:On-the-communication-component-of-the-API[On the communication component of the API] +
 link:Sensor-JSON-messages[Sensor JSON messages]
 
 ==== Table hardware
