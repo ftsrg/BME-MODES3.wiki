@@ -1,1 +1,50 @@
-TODO
+#include <ArduinoJson.h>
+
+#define T_PING 0
+#define T_FLAG 1
+#define T_DATA 2
+#define MQTT_CH "/modes3/data"
+#define DEVICE_NAME "Bela"
+
+void callback(char* topic, byte* payload, unsigned int length);
+struct Data {
+   const char* sender;      // Aki kuldi az uzenetet
+   int time;                // Amikor kuldi az uzenetet
+   int type;                // Uzenet tipus (PING/FLAG/DATA)
+   bool detect;             // A szenzor elott van?
+   bool direction;          // 1->0 iranyba megy?
+};
+
+bool JSONDeser(Data& data, char* json)
+{
+    StaticJsonBuffer<200> jsonBuffer;
+    JsonObject& root = jsonBuffer.parseObject(json);
+    data.sender = root["sender"];
+    data.time = root["time"];
+    data.type = root["type"];
+    if(data.type!=T_FLAG) return false;
+    data.detect = root["detect"];
+    data.direction = root["direction"];
+    return root.success();
+}
+
+void callback(char* topic, byte* payload, unsigned int length) {
+    Data data;
+    JSONDeser(data, (char*)payload);
+    /*
+    *   data feldolgozasa
+    */
+}
+
+void setup() {
+
+    client.connect(DEVICE_NAME);
+
+    if (client.isConnected()) {
+        client.subscribe("/modes3/data");
+    }
+}
+
+void loop() {
+	// Nem kell használni
+}
