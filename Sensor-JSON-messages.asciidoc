@@ -1,4 +1,4 @@
-#include <ArduinoJson.h>
++#include <ArduinoJson.h>
 
 #define T_PING 0
 #define T_FLAG 1
@@ -48,3 +48,4 @@ void setup() {
 void loop() {
 	// Nem kell használni
 }
++
