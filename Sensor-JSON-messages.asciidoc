@@ -8,6 +8,10 @@
 #define DEVICE_NAME "SoromposBela"
 #define EVENT_CH "/modes3/event"
 
+GetTime(){
+    return 100;
+}
+
 void callback(char* topic, byte* payload, unsigned int length);
 
 enum type{
@@ -59,6 +63,8 @@ void PongSend(){
     StaticJsonBuffer<200> jsonBuffer;
     JsonObject& root =  jsonBuffer.createObject();
     root["sender"]=DEVICE_NAME;
+    root["time"]=GetTime();
+    root["type"]="pong";
     array.printTo(buffer, sizeof(buffer));
     client.publish(EVENT_CH, buffer);
 }
