@@ -31,6 +31,7 @@ bool JSONDeser(Data& data, char* json)
 {
     StaticJsonBuffer<200> jsonBuffer;
     JsonObject& root = jsonBuffer.parseObject(json);
+    if((root["type"]!="ping")||(root["type"]!="event")) return false;
     data.sender = root["sender"];
     data.time = root["time"];
     switch(root["type"]){
@@ -53,12 +54,23 @@ bool JSONDeser(Data& data, char* json)
     return root.success();
 }
 
+void PongSend(){
+    StaticJsonBuffer<200> jsonBuffer;
+    JsonObject& root =  jsonBuffer.createObject();
+}
+
 void callback(char* topic, byte* payload, unsigned int length) {
     Data data;
-    JSONDeser(data, (char*)payload);
-    /*
-    *   data feldolgozasa
-    */
+    if(JSONDeser(data, (char*)payload)){
+        switch(data.type){
+            case ping:
+                PongSend();
+            break;
+            case event:
+                
+            break;
+        }
+    }
 }
 
 void setup() {
