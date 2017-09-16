@@ -55,8 +55,12 @@ bool JSONDeser(Data& data, char* json)
 }
 
 void PongSend(){
+    char buffer[256];
     StaticJsonBuffer<200> jsonBuffer;
     JsonObject& root =  jsonBuffer.createObject();
+    root["sender"]=DEVICE_NAME;
+    array.printTo(buffer, sizeof(buffer));
+    client.publish(EVENT_CH, buffer);
 }
 
 void callback(char* topic, byte* payload, unsigned int length) {
