@@ -81,3 +81,21 @@ void loop() {
   "detect": "false"
 }
 ----
+.Ping.json
+[source,json]
+----
+{
+  "sender": "Bela01",
+  "time": 100,
+  "type": "ping"
+}
+----
+.Pong.json
+[source,json]
+----
+{
+  "sender": "Bela01",
+  "time": 100,
+  "type": "pong"
+}
+----
