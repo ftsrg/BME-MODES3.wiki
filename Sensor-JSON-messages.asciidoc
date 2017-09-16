@@ -9,12 +9,22 @@
 #define EVENT_CH "/modes3/event"
 
 void callback(char* topic, byte* payload, unsigned int length);
+
+enum type{
+   ping,
+   pong,
+   event
+}
+enum detect{
+   left,
+   right,
+   false
+};
 struct Data {
-   const char* sender;      // Aki kuldi az uzenetet
+   char sender[20];         // Aki kuldi az uzenetet
    int time;                // Amikor kuldi az uzenetet
-   int type;                // Uzenet tipus (PING/FLAG/DATA)
-   bool detect;             // A szenzor elott van?
-   bool direction;          // 1->0 iranyba megy?
+   enum type;               // Uzenet tipus (PING/FLAG/DATA)
+   enum detect;             // A szenzor elott van?
 };
 
 bool JSONDeser(Data& data, char* json)
@@ -23,10 +33,23 @@ bool JSONDeser(Data& data, char* json)
     JsonObject& root = jsonBuffer.parseObject(json);
     data.sender = root["sender"];
     data.time = root["time"];
-    data.type = root["type"];
-    if(data.type!=T_FLAG) return false;
-    data.detect = root["detect"];
-    data.direction = root["direction"];
+    switch(root["type"]){
+        case "ping": data.type=ping;
+        break;
+        case "event": data.type=event;
+        break;
+        case "pong": data.type=pong;
+        break;
+    }
+    if((data.type!=ping)||(data.type!=event)) return false;
+    switch(root["detect"]){
+        case "left": data.detect=left;
+        break;
+        case "right": data.detect=right;
+        break;
+        case "false": data.detect=false;
+        break;
+    }
     return root.success();
 }
 
