@@ -52,26 +52,24 @@ void loop() {
 	// Nem kell használni
 }
 ----
-.ABarrive.json
+.LeftArrive.json
 [source,json]
 ----
 {
   "sender": "Bela01",
   "time": 100,
-  "type": 1,
-  "detect": true,
-  "direction": false
+  "type": "event",
+  "detect": "left"
 }
 ----
-.BAarrive.json
+.RightArrive.json
 [source,json]
 ----
 {
   "sender": "Bela01",
   "time": 100,
-  "type": 1,
-  "detect": true,
-  "direction": true
+  "type": "event",
+  "detect": "right"
 }
 ----
 .leave.json
@@ -80,8 +78,7 @@ void loop() {
 {
   "sender": "Bela01",
   "time": 100,
-  "type": 1,
-  "detect": false,
-  "direction": false
+  "type": "event",
+  "detect": "false"
 }
 ----
