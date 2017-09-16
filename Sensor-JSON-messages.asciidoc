@@ -3,11 +3,10 @@
 ----
 #include <ArduinoJson.h>
 
-#define T_PING 0
-#define T_FLAG 1
-#define T_DATA 2
-#define MQTT_CH "/modes3/data"
-#define DEVICE_NAME "Bela"
+#define T_PING "ping"
+#define T_EVENT "event"
+#define DEVICE_NAME "SoromposBela"
+#define EVENT_CH "/modes3/event"
 
 void callback(char* topic, byte* payload, unsigned int length);
 struct Data {
@@ -44,7 +43,7 @@ void setup() {
     client.connect(DEVICE_NAME);
 
     if (client.isConnected()) {
-        client.subscribe("/modes3/data");
+        client.subscribe(EVENT_CH);
     }
 }
 
