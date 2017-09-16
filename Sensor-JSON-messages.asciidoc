@@ -77,7 +77,7 @@ void callback(char* topic, byte* payload, unsigned int length) {
                 PongSend();
             break;
             case event:
-                
+                ////////////// <--- IDE
             break;
         }
     }
