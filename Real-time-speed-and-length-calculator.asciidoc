@@ -75,3 +75,21 @@ public:
 
 #endif // REALTIMESELECT_HPP_INCLUDED
 ----
+.main.cpp
+[source,cpp]
+----
+#define SENSOR_DISTANCE 3.178
+
+#include <realtimespeed.hpp>
+#include <realtimelength.hpp>
+#include <realtimeselect.hpp>
+#include <string>
+
+
+
+void setup(){
+}
+
+void loop(){
+}
+----
