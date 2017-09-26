@@ -1,5 +1,5 @@
 .realtimespeed.hpp
-[source,c++]
+[source,cpp]
 ----
 #ifndef REALTIMESPEED_HPP_INCLUDED
 #define REALTIMESPEED_HPP_INCLUDED
