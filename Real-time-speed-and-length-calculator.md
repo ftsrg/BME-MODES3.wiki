@@ -1,4 +1,7 @@
-`#ifndef REALTIMESPEED_HPP_INCLUDED
+.realtimespeed.hpp
+[source,c++]
+----
+#ifndef REALTIMESPEED_HPP_INCLUDED
 #define REALTIMESPEED_HPP_INCLUDED
 
 #ifndef SENSOR_DISTANCE
@@ -21,4 +24,5 @@ public:
 	bool Reset();                                   //resetting calculation
 };
 
-#endif // REALTIMESPEED_HPP_INCLUDED`
+#endif // REALTIMESPEED_HPP_INCLUDED
+----
