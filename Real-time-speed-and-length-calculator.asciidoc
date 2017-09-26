@@ -79,13 +79,18 @@ public:
 [source,cpp]
 ----
 #define SENSOR_DISTANCE 3.178
+#define SENSOR_PIN0 26
+#define SENSOR_PIN1 27
 
 #include <realtimespeed.hpp>
 #include <realtimelength.hpp>
 #include <realtimeselect.hpp>
 #include <string>
 
-
+InfSensor Sensor[2]={InfSensor(SENSOR_PIN0),InfSensor(SENSOR_PIN1)};
+RealTimeSpeed RTSpeed(Sensor[0].GetDexP(),Sensor[0].DATAstack,Sensor[1].GetDexP(),Sensor[1].DATAstack);
+RealTimeLength Length(Sensor[0].GetDexP(),Sensor[0].DATAstack,Sensor[1].GetDexP(),Sensor[1].DATAstack);
+RealTimeSelect TrainSelect;
 
 void setup(){
 }
