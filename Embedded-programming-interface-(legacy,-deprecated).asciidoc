@@ -1,4 +1,4 @@
-= Embedded Programming Interface
+= Embedded Programming Interface (legacy, deprecated)
 
 Component owners: Beni, Zsolti, Bálint +
 Date of assessment: 2016-05-10
