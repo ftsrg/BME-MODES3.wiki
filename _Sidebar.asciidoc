@@ -1,14 +1,12 @@
 link:Home[] +
 link:Structure-overview[Structure overview] +
-link:Meeting-logs[Meeting logs]
+link:Starting-the-demonstrator[Starting the demonstrator] +
 
 
 ==== Software
-
-link:Starting-the-demonstrator[Starting the demonstrator] +
 link:Developer's-guide[Developer's guide] +
 link:Testing-the-BeagleBone---Section-controller-integration[BBB-Section controller integration] +
-
+link:arduino-ide-best-practices[Arduino IDE best practices] + 
 
 
 Network messages
@@ -32,16 +30,11 @@ link:HW-Turnout-actuator[BeagleBone expander: Turnout Actuator] +
 link:HW-BeagleBone-expander-assignments[BeagleBone expander assignments]
 
 
-==== Robot documentation
-Archive
+==== Archive
 
 link:Robot-cv-software[Robot CV software] + 
 link:Robot-hardware[Robot hardware] + 
 link:Robot-model[Robot model] + 
 link:Robot-software[Robot software] +
-link:Stereo-vision[Stereo Vision]
-
-==== Developers' guide
-
-link:arduino-ide-best-practices[Arduino IDE best practices] + 
-
+link:Stereo-vision[Stereo Vision] + 
+link:Starting-the-demonstrator[Starting the demonstrator] +
