@@ -10,11 +10,13 @@ link:Developer's-guide[Developer's guide] +
 link:Testing-the-BeagleBone---Section-controller-integration[BBB-Section controller integration] +
 
 
+
 Network messages
 
 link:On-the-communication-component-of-the-API[On the communication component of the API] +
 link:Network-messages[Network messages] +
 link:Sensor-JSON-messages[Sensor JSON messages]
+
 
 
 State machine based safety logic
