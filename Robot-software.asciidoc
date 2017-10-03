@@ -1,5 +1,6 @@
 = Robot Control Software
 
+_Disclaimer: Information that is presented here, might be deprecated._ +
 Component owner: Anna, Marci +
 Date of assessment: 2016-05-10
 
