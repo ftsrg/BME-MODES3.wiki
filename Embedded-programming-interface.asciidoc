@@ -1,8 +1,9 @@
 = Embedded Programming Interface
 
+_Disclaimer: Information that is presented here, might be deprecated._ +
+
 Component owners: Beni, Zsolti, Bálint +
 Date of assessment: 2016-05-10
-_Disclaimer:_ Information that is presented here, might be deprecated.
 
 == Current status:
 
