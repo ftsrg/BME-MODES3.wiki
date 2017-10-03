@@ -3,26 +3,26 @@ link:Structure-overview[Structure overview] +
 link:Starting-the-demonstrator[Starting the demonstrator] +
 
 
-==== Software
+== Software
 
 link:Developer's-guide[Developer's guide] +
 link:Testing-the-BeagleBone---Section-controller-integration[BBB-Section controller integration] +
 link:arduino-ide-best-practices[Arduino IDE best practices] + 
 
 
-Network messages
+=== Network messages
 
 link:On-the-communication-component-of-the-API[On the communication component of the API] +
 link:Network-messages[Network messages] +
 link:Sensor-JSON-messages[Sensor JSON messages] +
 
 
-State machine based safety logic
+=== State machine based safety logic
 
 link:Generated-and-glue-code-from-the-State-Machines-(Distributed-Logic)[State machine glue code] +
 link:Signals-used-in-the-State-Machines-(Distributed-Logic)[State machine signals] +
 
-==== Table hardware
+==  Hardware
 
 link:HW-Expander-design[Expander design] +
 link:HW-Segment-actuator[BeagleBone expander: Segment actuator] +
@@ -30,12 +30,11 @@ link:HW-Turnout-actuator[BeagleBone expander: Turnout Actuator] +
 link:HW-BeagleBone-expander-assignments[BeagleBone expander assignments]
 
 
-==== Archive
+=== Archive
 
 link:Meeting-logs[Meeting logs] +
 
-
-Components
+=== Components
 
 link:Robot-cv-software[Robot CV software] + 
 link:Robot-hardware[Robot hardware] + 
