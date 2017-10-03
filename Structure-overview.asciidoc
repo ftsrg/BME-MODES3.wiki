@@ -2,7 +2,16 @@
 
 We separated the components of the demonstrator into the following categories:
 
+* Table hardware
+
+** link:HW-Expander-design[Expander design]
+** link:HW-Segment-actuator[BeagleBone expander: Segment actuator]
+** link:HW-Turnout-actuator[BeagleBone expander: Turnout Actuator]
+** link:HW-BeagleBone-expander-assignments[BeagleBone expander assignments]
+
 * link:Train-hardware[Train Infrastructure]
+
+* link:On-the-communication-component-of-the-API[Network layer]
 
 * link:Safety-logic-software[Distributed Safety Logic]
 * link:Safety-cv-software[CV-based Safety Logic]
