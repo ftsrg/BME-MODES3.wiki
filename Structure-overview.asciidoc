@@ -3,13 +3,13 @@
 We separated the components of the demonstrator into the following categories:
 
 * link:Train-hardware[Train Infrastructure]
-* link:Embedded-programming-interface[Embedded Programming Interface]
 
 * link:Safety-logic-software[Distributed Safety Logic]
 * link:Safety-cv-software[CV-based Safety Logic]
 
 Obsolete components:
 
+* link:Embedded-programming-interface[Embedded Programming Interface]
 * link:Robot-hardware[Robot Arm]
 * link:Robot-software[Robot Control Software]
 * link:Robot-cv-software[CV-based Robot Supervision]
