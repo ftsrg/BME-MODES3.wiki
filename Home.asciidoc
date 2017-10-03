@@ -1,4 +1,4 @@
 = MoDeS3: Model-based Demonstrator for Smart and Safe Systems.
 
 Welcome to the wiki of the MoDeS3 project! +
-A brief overview of the project is available in link:https://github.com/FTSRG/BME-MODES3/blob/gen3-arch/README.md[the README of the repository]. See the sidebar to access the contents of this wiki.
+A brief overview of the project is available in link:https://github.com/FTSRG/BME-MODES3/blob/master/README.md[the README of the repository]. See the sidebar to access the contents of this wiki.
