@@ -8,11 +8,15 @@ link:Meeting-logs[Meeting logs]
 link:Starting-the-demonstrator[Starting the demonstrator] +
 link:Developer's-guide[Developer's guide] +
 link:Testing-the-BeagleBone---Section-controller-integration[BBB-Section controller integration] +
+
+Network messages
+link:On-the-communication-component-of-the-API[On the communication component of the API] +
+link:Network-messages[Network messages] +
+link:Sensor-JSON-messages[Sensor JSON messages]
+
+State machine based safety logic
 link:Generated-and-glue-code-from-the-State-Machines-(Distributed-Logic)[State machine glue code] +
 link:Signals-used-in-the-State-Machines-(Distributed-Logic)[State machine signals] +
-link:Network-messages[Network messages] +
-link:On-the-communication-component-of-the-API[On the communication component of the API] +
-link:Sensor-JSON-messages[Sensor JSON messages]
 
 ==== Table hardware
 
