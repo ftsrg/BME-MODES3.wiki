@@ -1,6 +1,7 @@
 = Robot Arm Hardware
 
 _Disclaimer: Information that is presented here, might be deprecated._ +
+
 Component owners: Geri, Samu, Anna, Marci +
 Date of assessment: 2016-05-08
 
