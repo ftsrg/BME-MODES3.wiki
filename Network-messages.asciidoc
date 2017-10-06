@@ -2,18 +2,18 @@
 
 Messages are separated for two categories: _command_ and _state_. The previous one is to send _command_ to the recipient for which it replies with a _state_ / _status_ response. 
 
-The messages as of 07.09.2017 are defined by the https://github.com/google/protobuf[Protocol Buffers (protobuf)] format. They are inside the https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.proto[hu.bme.mit.inf.modes3.messaging.proto] project, in the https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.proto/src/main/proto[/src/main/proto] folder. In order to generate Java classes from the proto files, you should: 
+The messages as of 07.09.2017 are defined by the https://github.com/google/protobuf[Protocol Buffers (protobuf)] format. They are inside the https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.proto.messages[hu.bme.mit.inf.modes3.messaging.proto.messages] project, in the https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.proto.messages/src/main/proto[/src/main/proto] folder. In order to generate Java classes from the proto files, you should: 
 
 . install https://gradle.org/install/[gradle] on your machine, 
 . go to the https://github.com/FTSRG/BME-MODES3/tree/master/src/java)[root java folder] of the repository,
-. execute the following commands in command-line: `./gradlew :messaging:hu.bme.mit.inf.modes3.messaging.proto:generateProto`
+. execute the following commands in command-line: `./gradlew :messaging:hu.bme.mit.inf.modes3.messaging.proto.messages:generateProto`
 
 
 *Notes*
 
 * In the following sections each messages is illustrated by a screenshot created from its protobuf definition. You may notice that each field has an equation mark and a number on the right hand side that is due to the protobuf data format. One may ignore it when interpreting the different fields. 
 
-* On the https://github.com/FTSRG/BME-MODES3/tree/refactoring[__refactoring__ branch] (API v2.0), there is a separate Java class for every message (except from the <<ComplexGesture>> and the <<TurnoutReferenceCommand>>) in the https://github.com/FTSRG/BME-MODES3/tree/refactoring/src/java/messaging/hu.bme.mit.inf.modes3.messaging.messages[hu.bme.mit.inf.modes3.messaging.messages] project. One should use this representation in a Java project, instead of the serialization dependent one.
+* There is a separate Java class for every message (except from the <<ComplexGesture>> and the <<TurnoutReferenceCommand>>) in the https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.messages/src/main/java/hu/bme/mit/inf/modes3/messaging/messages[hu.bme.mit.inf.modes3.messaging.messages] project. One should use this representation in a Java project, instead of the serialization dependent one.
 
 * Enums that are used by several messages are defined in one place, on the <<Enums>> figure.
 
@@ -47,9 +47,6 @@ image::img/command/TrainFunctionCommand.PNG[TrainFunctionCommand]
 
 A function on the train controller (MultiMaus) that should be executed by the DCC (via XPressNet) protocol.
 
-.*Note*
-This message is translated into Java only in v2.0 (refactoring) API.
-
 
 === TrainReferenceSpeedCommand
 
@@ -65,16 +62,6 @@ image::img/command/TurnoutCommand.PNG[TurnoutCommand]
 A command if a turnout should be set straight or divergent.
 
 
-=== TurnoutReferenceCommand
-
-image::img/command/TurnoutReferenceCommand.PNG[TurnoutReferenceCommand]
-
-A command if a turnout should be set straight or divergent by the MultiMaus.
-
-.*Note*
-This message is translated not into Java either in v1.1 or in v2.0 (refactoring) API. Its protobuf definiton is actually removed in v2.0 API.
-
-
 == Status messages
 
 === ComplexGesture
@@ -84,7 +71,7 @@ image::img/status/ComplexGesture.PNG[ComplexGesture]
 A complex gesture message created by the motion sensor.
 
 .Note
-This message is translated not into Java either in v1.1 or in v2.0 (refactoring) API.
+This message is not translated into Java.
 
 
 === ComputerVisionObjectPositions
@@ -99,9 +86,6 @@ Position information about physical objects on the track. The information is ori
 image::img/status/DccOperationsState.PNG[DccOperationsState]
 
 Status info about the DCC operation.
-
-.*Note*
-This message is translated into Java only in v2.0 (refactoring) API.
 
 
 === SegmentOccupancy
@@ -124,18 +108,12 @@ image::img/status/TrainCurrentSegment.PNG[TrainCurrentSegment]
 
 Status info about a train's current segment.
 
-.*Note*
-This message is translated into Java only in v2.0 (refactoring) API.
-
 
 === TrainCurrentSpeed
 
 image::img/status/TrainCurrentSpeed.PNG[TrainCurrentSpeed]
 
 Status info about a train's current speed.
-
-.*Note*
-This message is translated into Java only in v2.0 (refactoring) API.
 
 
 === TrainFunctionState
@@ -144,18 +122,12 @@ image::img/status/TrainFunctionState.PNG[TrainFunctionState]
 
 Status info about a train function set by the train controller (MultiMaus).
 
-.*Note*
-This message is translated into Java only in v2.0 (refactoring) API.
-
 
 === TrainReferenceSpeed
 
 image::img/status/TrainReferenceSpeed.PNG[TrainReferenceSpeed]
 
 Status info about a train's reference speed.
-
-.*Note*
-This message is translated into Java only in v2.0 (refactoring) API.
 
 
 === TurnoutReferenceState
@@ -164,9 +136,6 @@ image::img/status/TurnoutReferenceState.PNG[TurnoutReferenceState]
 
 Status info about a turnout's reference state (if it is straight or divergent), set by the train controller (MultiMaus).
 
-.*Note*
-This message is translated into Java only in v2.0 (refactoring) API.
-
 
 === TurnoutState
 
@@ -174,8 +143,6 @@ image::img/status/TurnoutState.PNG[TurnoutState]
 
 Status info about a turnout's reference state, if it is straight or divergent)
 
-.*Note*
-This message is translated into Java only in v2.0 (refactoring) API.
 
 == Enums
 
