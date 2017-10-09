@@ -1,3 +1,4 @@
+If the sensor 
 .LeftArrive.json
 [source,json]
 ----
@@ -28,119 +29,47 @@
   "detect": "false"
 }
 ----
-.Ping.json
-[source,json]
-----
-{
-  "sender": "Bela01",
-  "time": 100,
-  "type": "ping"
-}
-----
-.Pong.json
-[source,json]
-----
-{
-  "sender": "Bela01",
-  "time": 100,
-  "type": "pong"
-}
-----
+
+
+Message decoding on Arduino example program:
 .sorompo.cpp
 [source,c++]
 ----
 #include <ArduinoJson.h>
 
-#define T_PING "ping"
-#define T_EVENT "event"
 #define DEVICE_NAME "SoromposBela"
-#define EVENT_CH "/modes3/event"
-
-GetTime(){
-    return 100;
-}
+#define A_SENSOR_NAME "Bela0"
+#define B_SENSOR_NAME "Bela1"
+#define EVENT_CH "\modes3\event"
 
 void callback(char* topic, byte* payload, unsigned int length);
 
-enum type{
-   ping,
-   pong,
-   event
-}
-enum detect{
-   left,
-   right,
-   false
-};
-struct Data {
-   char sender[20];         // Aki kuldi az uzenetet
-   int time;                // Amikor kuldi az uzenetet
-   enum type;               // Uzenet tipus (PING/FLAG/DATA)
-   enum detect;             // A szenzor elott van?
-};
-
-bool JSONDeser(Data& data, char* json)
-{
-    StaticJsonBuffer<200> jsonBuffer;
-    JsonObject& root = jsonBuffer.parseObject(json);
-    if((root["type"]!="ping")||(root["type"]!="event")) return false;
-    data.sender = root["sender"];
-    data.time = root["time"];
-    switch(root["type"]){
-        case "ping": data.type=ping;
-        break;
-        case "event": data.type=event;
-        break;
-        case "pong": data.type=pong;
-        break;
-    }
-    if((data.type!=ping)||(data.type!=event)) return false;
-    switch(root["detect"]){
-        case "left": data.detect=left;
-        break;
-        case "right": data.detect=right;
-        break;
-        case "false": data.detect=false;
-        break;
-    }
-    return root.success();
-}
-
-void PongSend(){
-    char buffer[256];
-    StaticJsonBuffer<200> jsonBuffer;
-    JsonObject& root =  jsonBuffer.createObject();
-    root["sender"]=DEVICE_NAME;
-    root["time"]=GetTime();
-    root["type"]="pong";
-    array.printTo(buffer, sizeof(buffer));
-    client.publish(EVENT_CH, buffer);
-}
-
 void callback(char* topic, byte* payload, unsigned int length) {
-    Data data;
-    if(JSONDeser(data, (char*)payload)){
-        switch(data.type){
-            case ping:
-                PongSend();
-            break;
-            case event:
-                ////////////// <--- IDE
-            break;
-        }
+    StaticJsonBuffer<200> jsonBuffer;
+    JsonObject& root = jsonBuffer.parseObject((char*)payload);
+    if((root["type"]!="ping")||(root["type"]!="event")) return false;
+    switch(root["type"]){
+        case "event":
+            switch(root["sender"]){
+                case A_SENSOR_NAME:
+                    // Sensor "A" send a new detection event: root["detect"] 
+                break;
+                case B_SENSOR_NAME:
+                    // Sensor "B" send a new detection event: root["detect"]
+                break;
+            }
+        break;
     }
 }
 
 void setup() {
-
     client.connect(DEVICE_NAME);
-
     if (client.isConnected()) {
         client.subscribe(EVENT_CH);
     }
 }
 
 void loop() {
-	// Nem kell használni
+	// Not used in this example
 }
 ----
