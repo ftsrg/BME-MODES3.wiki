@@ -1,3 +1,5 @@
+:toc:
+
 _root java folder_ is the topmost `src/java` folder from the repository's root folder.
 
 = Build
