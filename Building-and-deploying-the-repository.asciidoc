@@ -1,15 +1,13 @@
-= Building and deploying the repository
-
 _root java folder_ is the topmost `src/java` folder from the repository's root folder.
 
-== Build
+= Build
 
-=== Preqreuisites
+== Preqreuisites
 
 1. Install Java 8.
 2. Install link:https://gradle.org/install/[Gradle] (4.2.1) and have `gradle.exe` (Windows) or `gradle` (Linux / Unix) on your OS path.
 
-=== Steps
+== Steps
 
 1. In order to build the whole repository go to `root java folder` and `build` the repository with gradle:
 
@@ -33,7 +31,7 @@ cd src/java
      - The fat jar will be at the `src/java/messaging/hu.bme.mit.inf.modes3.messaging.communication/build/libs` folder and its name is `hu.bme.mit.inf.modes3.messaging.communication-all.jar`
      - For more info on the `shadow` gradle plugin, check its link:https://github.com/johnrengelman/shadow[repository].
 
-== Deployment
+= Deployment
 
 1. If you would like to create deployable zips for each component go to `root java folder` and `assemble` the repository with gradle
 
