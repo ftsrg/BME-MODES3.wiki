@@ -1,4 +1,5 @@
-If the sensor 
+New train detected from the sensor's left side JSON message:
+  
 .LeftArrive.json
 [source,json]
 ----
@@ -9,6 +10,8 @@ If the sensor
   "detect": "left"
 }
 ----
+New train detected from the sensor's right side JSON message:
+  
 .RightArrive.json
 [source,json]
 ----
@@ -19,6 +22,8 @@ If the sensor
   "detect": "right"
 }
 ----
+Train left from the sensor JSON message:
+  
 .Leave.json
 [source,json]
 ----
@@ -32,6 +37,7 @@ If the sensor
 
 
 Message decoding on Arduino example program:
+
 .sorompo.cpp
 [source,c++]
 ----
