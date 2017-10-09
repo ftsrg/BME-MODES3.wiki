@@ -42,8 +42,6 @@ Message decoding on Arduino example program:
 #define B_SENSOR_NAME "Bela1"
 #define EVENT_CH "\modes3\event"
 
-void callback(char* topic, byte* payload, unsigned int length);
-
 void callback(char* topic, byte* payload, unsigned int length) {
     StaticJsonBuffer<200> jsonBuffer;
     JsonObject& root = jsonBuffer.parseObject((char*)payload);
