@@ -6,7 +6,7 @@ link:Starting-the-demonstrator[Starting the demonstrator] +
 == Software
 
 link:Developer's-guide[Developer's guide] +
-link:Building-and-deploying-the-repository[Build and deployment guide]
+link:Building-and-deploying-the-repository[Build and deployment guide] +
 link:Testing-the-BeagleBone---Section-controller-integration[BBB-Section controller integration] +
 link:arduino-ide-best-practices[Arduino IDE best practices] + 
 
