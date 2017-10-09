@@ -15,5 +15,6 @@ This page describes how to start the components of the demonstrator.
 To run the system-level safety logic, follow these steps:
 
 . Only start this when other parts of the system has been successfully initialized.
-. The entry point of the logic is located in the `hu.bme.mit.inf.modes3.components.safetylogic.systemlevel.event` project (`Main.xtend`).
-. Add the following command line parameters to run configuration: `-pubPort 1883 -address 192.168.1.2 -config production -id safetylogic`.
+. See link:Building-and-deploying-the-repository[Build and deployment guide]
+. The entry point of the logic is located in the `hu.bme.mit.inf.modes3.components.safetylogic.systemlevel.event.app` project (`Main.xtend`).
+. Add the following command line parameters to run configuration: `-address root.modes3.intra -port 1883`.
