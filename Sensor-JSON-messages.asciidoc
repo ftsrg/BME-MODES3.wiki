@@ -1,3 +1,51 @@
+.LeftArrive.json
+[source,json]
+----
+{
+  "sender": "Bela01",
+  "time": 100,
+  "type": "event",
+  "detect": "left"
+}
+----
+.RightArrive.json
+[source,json]
+----
+{
+  "sender": "Bela01",
+  "time": 100,
+  "type": "event",
+  "detect": "right"
+}
+----
+.Leave.json
+[source,json]
+----
+{
+  "sender": "Bela01",
+  "time": 100,
+  "type": "event",
+  "detect": "false"
+}
+----
+.Ping.json
+[source,json]
+----
+{
+  "sender": "Bela01",
+  "time": 100,
+  "type": "ping"
+}
+----
+.Pong.json
+[source,json]
+----
+{
+  "sender": "Bela01",
+  "time": 100,
+  "type": "pong"
+}
+----
 .sorompo.cpp
 [source,c++]
 ----
@@ -94,53 +142,5 @@ void setup() {
 
 void loop() {
 	// Nem kell használni
-}
-----
-.LeftArrive.json
-[source,json]
-----
-{
-  "sender": "Bela01",
-  "time": 100,
-  "type": "event",
-  "detect": "left"
-}
-----
-.RightArrive.json
-[source,json]
-----
-{
-  "sender": "Bela01",
-  "time": 100,
-  "type": "event",
-  "detect": "right"
-}
-----
-.Leave.json
-[source,json]
-----
-{
-  "sender": "Bela01",
-  "time": 100,
-  "type": "event",
-  "detect": "false"
-}
-----
-.Ping.json
-[source,json]
-----
-{
-  "sender": "Bela01",
-  "time": 100,
-  "type": "ping"
-}
-----
-.Pong.json
-[source,json]
-----
-{
-  "sender": "Bela01",
-  "time": 100,
-  "type": "pong"
 }
 ----
