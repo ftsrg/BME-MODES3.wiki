@@ -1,10 +1,8 @@
-:toc:
-
 _root java folder_ is the topmost `src/java` folder from the repository's root folder.
 
 = Build
 
-== Preqreuisites
+== Prereuqisites
 
 1. Install Java 8.
 2. Install link:https://gradle.org/install/[Gradle] (4.2.1) and have `gradle.exe` (Windows) or `gradle` (Linux / Unix) on your OS path.
