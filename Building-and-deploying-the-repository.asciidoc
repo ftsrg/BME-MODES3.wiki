@@ -1,0 +1,56 @@
+= Building and deploying the repository
+
+_root java folder_ is the topmost `src/java` folder from the repository's root folder.
+
+== Build
+
+=== Preqreuisites
+
+1. Install Java 8.
+2. Install link:https://gradle.org/install/[Gradle] (4.2.1) and have `gradle.exe` (Windows) or `gradle` (Linux / Unix) on your OS path.
+
+=== Steps
+
+1. In order to build the whole repository go to `root java folder` and `build` the repository with gradle:
+
+```
+cd src/java
+./gradlew build
+```
+
+* If you would like to create a fatJar from a certain component, add `apply plugin: 'com.github.johnrengelman.shadow'` to the respective components's `build.gradle` file. 
+
+  -  Then go to the `root java folder` and run the respective project's `shadowJar` task. 
+  -  The result fat jar will be created in the respective project's `build/libs` folder and its default name will be the `<project's name>-all.jar`.
+  
+* As an example, let's see how to generate the fatJar of `link:https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.communication[hu.bme.mit.inf.modes3.messaging.communication]` project:
+
+```
+cd src/java
+./gradlew messaging:hu.bme.mit.inf.modes3.messaging.communication:fatJar
+```
+
+     - The fat jar will be at the `src/java/messaging/hu.bme.mit.inf.modes3.messaging.communication/build/libs` folder and its name is `hu.bme.mit.inf.modes3.messaging.communication-all.jar`
+     - For more info on the `shadow` gradle plugin, check its link:https://github.com/johnrengelman/shadow[repository].
+
+== Deployment
+
+1. If you would like to create deployable zips for each component go to `root java folder` and `assemble` the repository with gradle
+
+```
+cd src/java
+./gradlew assemble
+```
+
+2.  The generated zip and tar files will be in each project's `build/distributions/` folder, if the respective project is an application (see `apply plugin: 'application'` line in `build.gradle` in the project's folder). If it is not an application, then the `build/libs/` folder will contain a jar compiled from the project sources.
+
+3. The generated archives should be extracted, then the component can be run by the executable file in the extracted `bin` folder. Please note that on Windows you should use the executable which ends with `.exe`, on Linux or Unix machines use the one without the exe. Also note that the command-line parameters should be the same as if it was a jar. So that the paramters the runnable expects should be fulfilled.
+
+- E.g. if we're in the extracted `hu.bme.mit.inf.modes3.components.occupancyquery` folder and its executable expects `-address root.modes3.intra -port 1883 -serial /dev/ttyUSB0` parameters, then the `bin/hu.bme.mit.inf.modes3.components.occupancyquery` file should be run as follows:
+
+```
+bin/hu.bme.mit.inf.modes3.components.occupancyquery -address root.modes3.intra -port 1883 -serial /dev/ttyUSB0
+```
+
+4. As an alternative method to the previous section, one could use the ansible scripts which are implemented in the `link:https://github.com/FTSRG/BME-MODES3/tree/master/config-management/ansible[config-management/ansible]` folder. Note that there are helper shell scripts for Linux/Unix deployment in the `link:https://github.com/FTSRG/BME-MODES3/tree/master/config-management[config-management]` folder. Prerequisite is to have `link:http://docs.ansible.com/ansible/latest/intro_installation.html[Ansible]` installed on your machine.
+
