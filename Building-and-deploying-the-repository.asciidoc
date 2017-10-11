@@ -25,7 +25,7 @@ cd src/java
 
 ```
 cd src/java
-./gradlew messaging:hu.bme.mit.inf.modes3.messaging.communication:fatJar
+./gradlew messaging:hu.bme.mit.inf.modes3.messaging.communication:shadowJar
 ```
 
      - The fat jar will be at the `src/java/messaging/hu.bme.mit.inf.modes3.messaging.communication/build/libs` folder and its name is `hu.bme.mit.inf.modes3.messaging.communication-all.jar`
