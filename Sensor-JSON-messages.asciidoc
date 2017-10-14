@@ -1,6 +1,24 @@
 New train detected from the sensor's left side JSON message:
-  
-.LeftArrive.json
+
+.Ping.json
+[source,json]
+----
+{
+  "sender": "Bela01",
+  "time": 100,
+  "type": "Ping"
+}
+----
+.Pong.json
+[source,json]
+----
+{
+  "sender": "Bela01",
+  "time": 100,
+  "type": "Pong"
+}
+----
+.Event.json
 [source,json]
 ----
 {
@@ -10,71 +28,35 @@ New train detected from the sensor's left side JSON message:
   "detect": "left"
 }
 ----
-New train detected from the sensor's right side JSON message:
-  
-.RightArrive.json
+.Speed.json
 [source,json]
 ----
 {
   "sender": "Bela01",
   "time": 100,
-  "type": "event",
-  "detect": "right"
+  "type": "Speed",
+  "speed": 12.54
 }
 ----
-Train left from the sensor JSON message:
-  
-.Leave.json
+.Length.json
 [source,json]
 ----
 {
   "sender": "Bela01",
   "time": 100,
-  "type": "event",
-  "detect": "false"
+  "type": "Length",
+  "counter": 0,
+  "length": 21.47
 }
 ----
-
-
-Message decoding on Arduino example program:
-
-.sorompo.cpp
-[source,c++]
+.Train.json
+[source,json]
 ----
-#include <ArduinoJson.h>
-#include <PubSubClient.h>
-
-#define DEVICE_NAME "SoromposBela"
-#define A_SENSOR_NAME "Bela0"
-#define B_SENSOR_NAME "Bela1"
-#define EVENT_CH "\modes3\event"
-
-void callback(char* topic, byte* payload, unsigned int length) {
-    StaticJsonBuffer<200> jsonBuffer;
-    JsonObject& root = jsonBuffer.parseObject((char*)payload);
-    if((root["type"]!="ping")||(root["type"]!="event")) return false;
-    switch(root["type"]){
-        case "event":
-            switch(root["sender"]){
-                case A_SENSOR_NAME:
-                    // Sensor "A" send a new detection event: root["detect"] 
-                break;
-                case B_SENSOR_NAME:
-                    // Sensor "B" send a new detection event: root["detect"]
-                break;
-            }
-        break;
-    }
-}
-
-void setup() {
-    client.connect(DEVICE_NAME);
-    if (client.isConnected()) {
-        client.subscribe(EVENT_CH);
-    }
-}
-
-void loop() {
-	// Not used in this example
+{
+  "sender": "Bela01",
+  "time": 100,
+  "type": "Train",
+  "counter": 0,
+  "train": "Taurus"
 }
 ----
