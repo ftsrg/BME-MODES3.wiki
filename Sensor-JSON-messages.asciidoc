@@ -1,6 +1,6 @@
-New train detected from the sensor's left side JSON message:
 
-.Ping.json
+Control messages:
+
 [source,json]
 ----
 {
@@ -9,13 +9,21 @@ New train detected from the sensor's left side JSON message:
   "type": "Ping"
 }
 ----
-.Pong.json
 [source,json]
 ----
 {
   "sender": "Bela01",
   "time": 100,
   "type": "Pong"
+}
+----
+[source,json]
+----
+{
+  "sender": "Bela01",
+  "time": 100,
+  "type": "Command"
+  "cmd": "RESET"
 }
 ----
 .Event.json
