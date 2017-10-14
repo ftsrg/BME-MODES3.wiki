@@ -37,6 +37,7 @@
 * Train: Once per wagon.
 * Event: Once per train.
 
+.Event:
 [source,json]
 ----
 {
