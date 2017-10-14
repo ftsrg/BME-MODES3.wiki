@@ -1,6 +1,6 @@
 
-Control messages:
-
+== Control messages:
+.Ping:
 [source,json]
 ----
 {
@@ -9,6 +9,7 @@ Control messages:
   "type": "Ping"
 }
 ----
+.Pong:
 [source,json]
 ----
 {
@@ -17,6 +18,7 @@ Control messages:
   "type": "Pong"
 }
 ----
+.Command:
 [source,json]
 ----
 {
@@ -26,17 +28,25 @@ Control messages:
   "cmd": "RESET"
 }
 ----
-.Event.json
+
+== Detection messages:
+
+* Event: Once per train.
+* Speed: Twice per wagon.
+* Length: Once per wagon.
+* Train: Once per wagon.
+* Event: Once per train.
+
 [source,json]
 ----
 {
   "sender": "Bela01",
   "time": 100,
-  "type": "event",
+  "type": "Event",
   "detect": "left"
 }
 ----
-.Speed.json
+.Speed:
 [source,json]
 ----
 {
@@ -46,7 +56,7 @@ Control messages:
   "speed": 12.54
 }
 ----
-.Length.json
+.Length:
 [source,json]
 ----
 {
@@ -57,7 +67,7 @@ Control messages:
   "length": 21.47
 }
 ----
-.Train.json
+.Train:
 [source,json]
 ----
 {
