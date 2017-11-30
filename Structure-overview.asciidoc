@@ -23,3 +23,11 @@ Obsolete components:
 * link:Robot-software[Robot Control Software]
 * link:Robot-cv-software[CV-based Robot Supervision]
 * link:Robot-model[Robot Model]
+
+= High level architecture figures
+
+image::img/architecture/high-level-architecture-1.jpg[High level architecture]
+
+image::img/architecture/high-level-architecture-2.jpg[High level architecture]
+
+image::img/architecture/high-level-architecture-3.jpg[High level architecture]
