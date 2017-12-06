@@ -49,15 +49,15 @@ This class usually implements the `IMessageHandler<T>` interface, and has a *Cal
 
 ==== *Callback
 
-This class has a constructor which expects an https://github.com/FTSRG/BME-MODES3/blob/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.mms/src/main/java/hu/bme/mit/inf/modes3/messaging/mms/dispatcher/AbstractMessageDispatcher.xtend[AbstractMessageDispatcher], and it implicitly creates a *Client and registers it as a MessageHandler in the dispatcher. So that if a particuar message arrives, this callback can be invoked. 
+This class has a constructor which expects an https://github.com/FTSRG/BME-MODES3/blob/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.mms/src/main/java/hu/bme/mit/inf/modes3/messaging/mms/dispatcher/AbstractMessageDispatcher.xtend[AbstractMessageDispatcher], and it implicitly creates a *Client and registers it as a MessageHandler in the dispatcher. So that if a particuar message arrives, this callback can be invoked.
 
 What is more, it implements the I*CommandListener interface, so it can register listeners which will be invoked upon a particular message arrives. _The user can register its message handler, if it should be notified about a particular message's arrival._
 
 ==== *StateRegistry
 
-This class is only implemented in case of a message which reports status info (see link:Network-messages[Network messages] page for more info). 
+This class is only implemented in case of a message which reports status info (see link:Network-messages[Network messages] page for more info).
 
-In its constructor it expects an AbstractMessageDispatcher, and it implicitly creates a *Callback and registers listeners inside the callback so that whenever a particular status message arrives, they will be invoked. In the listeners it usually stores each status message if it is different from the previous one. E.g. if a section's status has changed, then it updates its status in a data structure. 
+In its constructor it expects an AbstractMessageDispatcher, and it implicitly creates a *Callback and registers listeners inside the callback so that whenever a particular status message arrives, they will be invoked. In the listeners it usually stores each status message if it is different from the previous one. E.g. if a section's status has changed, then it updates its status in a data structure.
 
 What's more, it offers a I*ChangeListener interface to be invoked, so whenever a status changes, the listener can be notified about it.
 
@@ -84,8 +84,12 @@ The interface declares two methods for conversions between the _serialized_ and 
 
 = How to create a new message format?
 
-Should you create a new message format, you only have to implement the internal message to your message format conversion (and the opposite direction also). See https://github.com/FTSRG/BME-MODES3/blob/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.proto/src/main/java/hu/bme/mit/inf/modes3/messaging/proto/dispatcher/ProtobufMessageDispatcher.xtend[ProtobufMessageDispatcher] class, how it is done. 
+Should you create a new message format, you only have to implement the internal message to your message format conversion (and the opposite direction also). See https://github.com/FTSRG/BME-MODES3/blob/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.proto/src/main/java/hu/bme/mit/inf/modes3/messaging/proto/dispatcher/ProtobufMessageDispatcher.xtend[ProtobufMessageDispatcher] class, how it is done.
 
 = How to attach your own protobuf message?
 
 You should define the .proto file, generate Java classes from that, create a class that extends the https://github.com/FTSRG/BME-MODES3/blob/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.messages/src/main/java/hu/bme/mit/inf/modes3/messaging/messages/core/InternalMessage.xtend[InternalMessage], attach a new method to the https://github.com/FTSRG/BME-MODES3/blob/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.proto/src/main/java/hu/bme/mit/inf/modes3/messaging/proto/dispatcher/converter/InternalToProtobufConverter.xtend[InternalToProtobufConverter] and to the https://github.com/FTSRG/BME-MODES3/blob/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.proto/src/main/java/hu/bme/mit/inf/modes3/messaging/proto/dispatcher/converter/ProtobufToInternalConverter.xtend[ProtobufToInternalConverter] classes. Implement an `IMessageDispatcher<YourMessageWithTheInternalMessageType>`, implement the *Client, *Callback and either the *Sender or the *StateRegistry classes, depending on if you want to send this message or if it is a status message if you want to track the status.
+
+= Communication components architecture
+
+image::img/architecture/communication-architecture.jpg[Communication components architecture]
