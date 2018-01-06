@@ -3,7 +3,7 @@
 To set up the development environment on your machine, follow these steps:
 
 . Obtain an Eclipse with Gradle, Xtend, Xtext, Viatra and link:https://wiki.eclipse.org/Efxclipse/Tutorials/AddingE(fx)clipse_to_eclipse[e(fx)clipse] installed
-.. The currently used Viatra version is `1.6.1`. You can always check it at https://github.com/FTSRG/BME-MODES3/blob/master/src/java/build.gradle
+.. The currently used Viatra version is `1.7.0`. You can always check it at https://github.com/FTSRG/BME-MODES3/blob/master/src/java/build.gradle
 .. The Xtend and Xtext sources are compiled with the `org.xtext.xtend` plugin. However the required runtime Xtend lib version is `2.9.0`. You can also check this at https://github.com/FTSRG/BME-MODES3/blob/main/src/java/build.gradle
 . Clone the BME-MODES3 repository on your machine.
 . Run gradle from command line in order to generate java message definitions from protobuff:
