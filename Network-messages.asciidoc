@@ -41,13 +41,6 @@ image::img/command/SendAllStatus.PNG[SendAllStatus]
 Every recipient should send status information about everything it controls or knows about. See <<Status messages>>
 
 
-=== TrainFunctionCommand
-
-image::img/command/TrainFunctionCommand.PNG[TrainFunctionCommand]
-
-A function on the train controller (MultiMaus) that should be executed by the DCC (via XPressNet) protocol.
-
-
 === TrainReferenceSpeedCommand
 
 image::img/command/TrainReferenceSpeedCommand.PNG[TrainReferenceSpeedCommand]
@@ -102,33 +95,11 @@ image::img/status/SegmentState.PNG[SegmentState]
 Status info about a segment if it is enabled or disabled.
 
 
-=== TrainCurrentSegment
-
-image::img/status/TrainCurrentSegment.PNG[TrainCurrentSegment]
-
-Status info about a train's current segment.
-
-
-=== TrainCurrentSpeed
-
-image::img/status/TrainCurrentSpeed.PNG[TrainCurrentSpeed]
-
-Status info about a train's current speed.
-
-
-=== TrainFunctionState
-
-image::img/status/TrainFunctionState.PNG[TrainFunctionState]
-
-Status info about a train function set by the train controller (MultiMaus).
-
-
 === TrainReferenceSpeed
 
 image::img/status/TrainReferenceSpeed.PNG[TrainReferenceSpeed]
 
 Status info about a train's reference speed.
-
 
 === TurnoutReferenceState
 
