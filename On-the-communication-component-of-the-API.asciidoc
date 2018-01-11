@@ -25,7 +25,18 @@ Use find the protobuf definition of the link:Network-messages[Network messages] 
 
 Fields of the TrackCommunicationServiceLocator:
 
-image::img/locator/LocatorFieldsv2.PNG[TrackCommunicationServiceLocator]
+```xtend
+	@Accessors(PUBLIC_GETTER, PRIVATE_SETTER) val ITrackElementStateSender trackElementStateSender
+	@Accessors(PUBLIC_GETTER, PRIVATE_SETTER) val ITrackElementCommander trackElementCommander
+	@Accessors(PUBLIC_GETTER, PRIVATE_SETTER) val ITrainCommander trainCommander
+	@Accessors(PUBLIC_GETTER, PRIVATE_SETTER) val IDccCommander dccCommander
+	
+	@Accessors(PUBLIC_GETTER, PRIVATE_SETTER) val ITrackElementCommandCallback trackElementCommandCallback
+	@Accessors(PUBLIC_GETTER, PRIVATE_SETTER) val ITrackElementStateRegistry trackElementStateRegistry
+	@Accessors(PUBLIC_GETTER, PRIVATE_SETTER) val ITrainSpeedStateRegistry trainSpeedStateRegistry
+	@Accessors(PUBLIC_GETTER, PRIVATE_SETTER) val ISendAllStatusCommandCallback sendAllStatusCallback
+	@Accessors(PUBLIC_GETTER, PRIVATE_SETTER) val IComputerVisionCallback computerVisionCallback
+```
 
 
 === What is the difference between: IMessageHandler<T>, I*[Command/State]Listener interfaces, *Client, *Callback, *StateRegistry, *Commander classes in the communication component?
