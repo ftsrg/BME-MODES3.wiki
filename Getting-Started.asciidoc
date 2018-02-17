@@ -94,8 +94,7 @@ bin/hu.bme.mit.inf.modes3.components.occupancyquery -address root.modes3.intra -
 
 - Should you have `Error executing EValidator in Viatra project` problems with building `hu.bme.mit.inf.modes3.components.safetylogic.systemlevel.patterns` in Eclipse, check if the `Plug-in project`, `VIATRA` natures are added to the project: `right click on project name -> Configure -> Convert to Plug-in Project (or Convert to VIATRA project)`
 
-- Should you have build problems in Eclipse with Xtend, check if there is a `build/xtend/main` and `build/xtend/test` folders in the project. If so, remove the folders. In addition to that, remove the `	<classpathentry kind="src" path="build/xtend/main"/>
-	<classpathentry kind="src" path="build/xtend/test"/>` lines from the `.classpath` file in the corresponding project.
+- Should you have build problems in Eclipse with Xtend, check if there is a `build/xtend/main` and `build/xtend/test` folders in the project. If so, remove the folders. In addition to that, remove the `<classpathentry kind="src" path="build/xtend/main"/> <classpathentry kind="src" path="build/xtend/test"/>` lines from the `.classpath` file in the corresponding project.
 
 - Never combine Xtend and pure Java files in the same source folder, because the Xtend / Xtext Compiler's Gradle plugin will get crazy and either end up in a stack overflow exception or show error markers at references for java classes in xtend files.
 
