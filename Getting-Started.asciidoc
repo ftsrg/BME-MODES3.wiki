@@ -1,5 +1,5 @@
 :toc:
-
+:tip-caption: :bulb:
 
 = Getting Started as a User
 
@@ -15,12 +15,7 @@ _Should you be a core developer of the MoDeS3 repository and extend its core fun
 
 `root java folder = src/java` from the highest folder hierarchy
 
-[NOTE]
-===============================
-*NOTE* Block
-
-Use: multi-paragraph notes.
-===============================
+TIP: Should you have any problems during compiling the repository, visit the xref:Troubleshooting[Troubleshooting] section of this document.
 
 *Prerequisites:*
 
