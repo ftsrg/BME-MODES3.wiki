@@ -1,23 +1,6 @@
 = Development environment setup
 
-To set up the development environment on your machine, follow these steps:
-
-. Obtain an Eclipse with Gradle, Xtend, Xtext, Viatra and link:https://wiki.eclipse.org/Efxclipse/Tutorials/AddingE(fx)clipse_to_eclipse[e(fx)clipse] installed
-.. The currently used Viatra version is `1.7.0`. You can always check it at https://github.com/FTSRG/BME-MODES3/blob/master/src/java/build.gradle
-.. The Xtend and Xtext sources are compiled with the `org.xtext.xtend` plugin. However the required runtime Xtend lib version is `2.9.0`. You can also check this at https://github.com/FTSRG/BME-MODES3/blob/main/src/java/build.gradle
-. Clone the BME-MODES3 repository on your machine.
-. Run gradle from command line in order to generate java message definitions from protobuff:
-
-```
-cd BME-MODES3/src/java
-./gradlew :messaging:hu.bme.mit.inf.modes3.messaging.proto.messages:generateProto
-```
-
-. Import the gradle project located in `BME-MODES3/src/java`.
-. In the `hu.bme.mit.inf.modes3.messaging.proto` project add `src/main/java` to build path.
-. The Viatra nature is missing from the `hu.bme.mit.inf.modes3.components.safetylogic.systemlevel.patterns`, configure it accordingly.
-. This Viatra project may have an error saying "Error executing EValidator". This has no effect basically, simply get rid of the error by deleting the markers.
-. Additional info: projects using Xtend often need cleaning to remove obsolete error markers
+To set up the development environment on your machine, follow the link:Getting-Started[Getting Started] page.
 
 = Creating and integrating a new software component
 
