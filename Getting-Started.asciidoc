@@ -88,7 +88,7 @@ bin/hu.bme.mit.inf.modes3.components.occupancyquery -address root.modes3.intra -
 
 - A project which depends on VIATRA may have an error saying "Error executing EValidator". This has no effect basically, simply get rid of the error by deleting the markers.
 
-- Should you use Eclipse with the Gradle plugin AND change something in any of the *.gradle files (either in the root `/src/java` folder or in your project's folder), do not forget to click on the project name with the right mouse button, and in the dropdown menu go to Gradle -> Plugin refresh. Otherwise, the plugin might not recognize the changes and will end up in an incorrect configuration.
+- Should you use Eclipse with the Gradle plugin AND change something in any of the *.gradle files (either in the root `/src/java` folder or in your project's folder), do not forget to click on the `project name with the right mouse button -> Gradle -> Plugin refresh`. Otherwise, the plugin might not recognize the changes and will end up in an incorrect configuration.
 
 - Should you use VIATRA in Eclipse in any project, do not forget to set the folder into which VIATRA generates the Java classes. To do so go to `Window -> Preferences -> VIATRA -> Query Language -> Compiler` and set the `Output Folder / Directory` for `./src/main/vql-gen`. After that, set that folder as a source folder of the project and exclude it from the .gitignore file in the project folder: write `!/src/main/vql-gen/*` in the .gitignore file. However, this last step might be unnecessary if there is a VIATRA compiler available as a gradle plugin. (As of writing these lines, it is done available yet.)
 
@@ -99,9 +99,9 @@ bin/hu.bme.mit.inf.modes3.components.occupancyquery -address root.modes3.intra -
 
 - Never combine Xtend and pure Java files in the same source folder, because the Xtend / Xtext Compiler's Gradle plugin will get crazy and either end up in a stack overflow exception or show error markers at references for java classes in xtend files.
 
-- Should some change notifications from the file system not arrive to Eclipse, don't forget to use the 'good old' right click on the project name -> Refresh project option. Restarting Eclipse might also solve problems sometimes.
+- Should some change notifications from the file system not arrive to Eclipse, don't forget to use the 'good old' right click on the `project name -> Refresh project` option. Restarting Eclipse might also solve problems sometimes.
 
-- It is also helps with already resolved errors and they are still in the `Problems View`, to do a `Project / Clean ` and `Project / Build All` in Eclipse.
+- It also helps with already resolved errors and they are still in the `Problems View`, to do a `Project / Clean` and `Project / Build All` in Eclipse.
 
 - Should you configure Eclipse for using Java JDK library instead of JRE. For doing this, open the corresponding project's properties and in the `Java Build Path / Libraries` tab add or edit the default `System Library's Execution environment` for JavaSE-1.8 (jdk1.8).
 
