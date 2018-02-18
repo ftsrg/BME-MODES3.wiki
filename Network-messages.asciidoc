@@ -6,7 +6,9 @@ The messages as of 07.09.2017 are defined by the https://github.com/google/proto
 
 . Install https://gradle.org/install/[gradle] on your machine.
 . Go to the https://github.com/FTSRG/BME-MODES3/tree/master/src/java)[root java folder] of the repository.
-. Run the following command in command-line: `./gradlew :messaging:proto.messages:generateProto`
+. Run the following command in command-line: 
+
+`./gradlew :messaging:proto.messages:generateProto`
 
 
 *Notes:*
