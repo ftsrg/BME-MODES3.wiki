@@ -2,16 +2,19 @@
 
 Messages are separated for two categories: _command_ and _state_. The previous one is to send _command_ to the recipient for which it replies with a _state_ / _status_ response. 
 
-The messages as of 07.09.2017 are defined by the https://github.com/google/protobuf[Protocol Buffers (protobuf)] format. They are inside the https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.proto.messages[hu.bme.mit.inf.modes3.messaging.proto.messages] project, in the https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.proto.messages/src/main/proto[/src/main/proto] folder. In order to generate Java classes from the proto files, you should: 
+The messages as of 07.09.2017 are defined by the https://github.com/google/protobuf[Protocol Buffers (protobuf)] format. They are inside the https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/proto.messages[hu.bme.mit.inf.modes3.messaging.proto.messages] project, in the https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.proto.messages/src/main/proto[/src/main/proto] folder. In order to generate Java classes from the proto files, you should: 
 
 . install https://gradle.org/install/[gradle] on your machine, 
 . go to the https://github.com/FTSRG/BME-MODES3/tree/master/src/java)[root java folder] of the repository,
-. execute the following commands in command-line: `./gradlew :messaging:proto.messages:generateProto`
+. execute the following command in command-line: 
+
+[source,shell]
+./gradlew :messaging:proto.messages:generateProto`
 
 
 *Notes*
 
-* In the following sections each messages is illustrated by a screenshot created from its protobuf definition. You may notice that each field has an equation mark and a number on the right hand side that is due to the protobuf data format. One may ignore it when interpreting the different fields. 
+* You may notice that each field has an equation mark and a number on the right hand side that is due to the protobuf data format. One may ignore it when interpreting the different fields. 
 
 * There is a separate Java class for every message (except from the <<ComplexGesture>> and the <<TurnoutReferenceCommand>>) in the https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/messages/src/main/java/hu/bme/mit/inf/modes3/messaging/messages[hu.bme.mit.inf.modes3.messaging.messages] project. One should use this representation in a Java project, instead of the serialization dependent one.
 
@@ -22,58 +25,53 @@ The messages as of 07.09.2017 are defined by the https://github.com/google/proto
 
 === DccOperationsCommand
 
-```protobuf
+[source,protobuf]
 message DccOperationsCommand {
 	DccOperations dccOperations = 1;
 }
-```
 
 Operation command that should be executed by the DCC (via XPressNet) protocol.
 
 
 === SegmentCommand
 
-```protobuf
+[source,protobuf]
 message SegmentCommand {
 	uint32 segmentID = 1;
 	SegmentStateValue state = 2;
 }
-```
 
 A command if a segment should be enabled or disabled.
 
 
 === SendAllStatus
 
-```protobuf
+[source,protobuf]
 message SendAllStatus {
 }
-```
 
 Every recipient should send status information about everything it controls or knows about. See <<Status messages>>
 
 
 === TrainReferenceSpeedCommand
 
-```protobuf
+[source,protobuf]
 message TrainReferenceSpeedCommand {
 	uint32 trainID = 1;
 	int32 referenceSpeed = 2;
 	TrainDirectionValue direction = 3;
 }
-```
 
 A command to set the speed and direction of a train. It should be executed by the DCC (via XPressNet) protocol.
 
 
 === TurnoutCommand
 
-```protobuf
+[source,protobuf]
 message TurnoutCommand {
 	uint32 turnoutID = 1;
 	TurnoutStateValue state = 2;
 }
-```
 
 A command if a turnout should be set straight or divergent.
 
@@ -82,7 +80,7 @@ A command if a turnout should be set straight or divergent.
 
 === ComplexGesture
 
-```protobuf
+[source,protobuf]
 message ComplexGesture {
   optional int32 id = 1;
   optional bool valid = 7;
@@ -103,7 +101,6 @@ message ComplexGesture {
   optional Type type = 9;
   optional int64 timestamp = 10;
 }
-```
 
 A complex gesture message created by the motion sensor.
 
@@ -113,7 +110,7 @@ This message is not translated into Java.
 
 === ComputerVisionObjectPositions
 
-```protobuf
+[source,protobuf]
 message ComputerVisionObjectPositions{
 	map<string , PhysicalObject> physicalObjects = 1;
 	int64 timestamp 			 = 2;
@@ -142,85 +139,78 @@ message TwoDPosition{
 	double x = 1;
 	double y = 2;
 }
-```
 
 Position information about physical objects on the track. The information is originates from CV.
 
 
 === DccOperationsState
 
-```protobuf
+[source,protobuf]
 message DccOperationsState {
 	DccOperations dccOperations = 1;
 }
-```
 
 Status info about the DCC operation.
 
 
 === SegmentOccupancy
 
-```protobuf
+[source,protobuf]
 message SegmentOccupancy {
 	uint32 segmentID = 1;
 	SegmentOccupancyValue state = 2;
 }
-```
 
 Status info about a segment if it is occupied or free.
 
 
 === SegmentState
 
-```protobuf
+[source,protobuf]
 message SegmentState {
 	uint32 segmentID = 1;
 	SegmentStateValue state = 2;
 }
-```
 
 Status info about a segment if it is enabled or disabled.
 
 
 === TrainReferenceSpeed
 
-```protobuf
+[source,protobuf]
 message TrainReferenceSpeed {
 	uint32 trainID = 1;
 	int32 referenceSpeed = 2;
 	TrainDirectionValue direction = 3;
 }
-```
 
 Status info about a train's reference speed.
 
 === TurnoutReferenceState
 
-```protobuf
+[source,protobuf]
 message TurnoutReferenceState {
 	uint32 turnoutID = 1;
 	TurnoutStateValue state = 2;
 }
-```
 
 Status info about a turnout's reference state (if it is straight or divergent), set by the train controller (MultiMaus).
 
 
 === TurnoutState
 
-```protobuf
+[source,protobuf]
 message TurnoutState {
 	uint32 turnoutID = 1;
 	TurnoutStateValue state = 2;
 }
-```
 
 Status info about a turnout's reference state, if it is straight or divergent)
 
 
 == Enums
 
-```protobuf
+[source,protobuf]
 enum DccOperations {
 	NORMAL_OPERATIONS = 0;
 	STOP_ALL_LOCOMOTIVES = 1;
@@ -257,6 +247,5 @@ enum TurnoutStateValue {
 	STRAIGHT = 0;
 	DIVERGENT = 1;
 }
-```
 
 Used by the messages.
