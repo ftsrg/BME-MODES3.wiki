@@ -6,6 +6,14 @@ To set up the development environment on your machine, follow the link:Getting-S
 
 The following guide aims to summarize the steps you should follow in order to create your own software component in the MoDeS3 project.
 
+== Gradle integration
+
+Should you integrate a new software component with gradle, use one of the projects in the link:https://github.com/FTSRG/BME-MODES3/tree/master/src/java[src/java] folder as a starting point. 
+
+If you need a project, that should be deployed and run as a standalone jar, look at the projects in the link:https://github.com/FTSRG/BME-MODES3/tree/master/src/java/components[src/java/components] folder. If you need a project and a standalone jar should be generate from that, which assembles all its dependencies, then have a look at the link:https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging[src/java/messaging] folder, especially link:https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/communication[src/java/messaging/communication]. 
+
+The respective projects `build.gradle`, `settings.gradle` files contain every necessary information to integrate a project into a link:https://docs.gradle.org/current/userguide/multi_project_builds.html[Multi-Project build with gradle]. The root project's link:https://github.com/FTSRG/BME-MODES3/tree/master/src/java/build.gradle[build.gradle] and link:https://github.com/FTSRG/BME-MODES3/tree/master/src/java/settings.gradle[settings.gradle] files are in the link:https://github.com/FTSRG/BME-MODES3/tree/master/src/java[src/java] folder.
+
 == Sample Component
 
 There is a link:https://github.com/FTSRG/BME-MODES3/blob/master/src/java/components/hu.bme.mit.inf.modes3.components.sample/src/main/java/hu/bme/mit/inf/modes3/components/sample/SampleComponent.xtend[sample component] in the sample project.
