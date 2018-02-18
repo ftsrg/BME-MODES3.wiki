@@ -11,7 +11,7 @@ The messages as of 07.09.2017 are defined by the https://github.com/google/proto
 `./gradlew :messaging:proto.messages:generateProto`
 
 
-*Notes:*
+.Notes
 
 * You may notice that each field has an equation mark and a number on the right hand side that is due to the protobuf data format. One may ignore it when interpreting the different fields. 
 
@@ -79,7 +79,7 @@ A command if a turnout should be set straight or divergent.
 
 === ComplexGesture
 
-[source,protobuf]
+```protobuf
 message ComplexGesture {
   optional int32 id = 1;
   optional bool valid = 7;
@@ -100,6 +100,7 @@ message ComplexGesture {
   optional Type type = 9;
   optional int64 timestamp = 10;
 }
+```
 
 A complex gesture message created by the motion sensor.
 
@@ -109,7 +110,7 @@ This message is not translated into Java.
 
 === ComputerVisionObjectPositions
 
-[source,protobuf]
+```protobuf
 message ComputerVisionObjectPositions{
 	map<string , PhysicalObject> physicalObjects = 1;
 	int64 timestamp 			 = 2;
@@ -138,6 +139,7 @@ message TwoDPosition{
 	double x = 1;
 	double y = 2;
 }
+```
 
 Position information about physical objects on the track. The information is originates from CV.
 
