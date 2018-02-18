@@ -209,7 +209,7 @@ Status info about a turnout's reference state, if it is straight or divergent)
 
 == Enums
 
-[source,protobuf]
+```protobuf
 enum DccOperations {
 	NORMAL_OPERATIONS = 0;
 	STOP_ALL_LOCOMOTIVES = 1;
@@ -246,5 +246,6 @@ enum TurnoutStateValue {
 	STRAIGHT = 0;
 	DIVERGENT = 1;
 }
+```
 
 Used by the messages.
