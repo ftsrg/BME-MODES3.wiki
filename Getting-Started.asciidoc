@@ -35,7 +35,7 @@ TIP: Should you have any problems during compiling the repository, visit the xre
 
 [source,shell]
 cd src/java
-./gradlew :messaging:hu.bme.mit.inf.modes3.messaging.proto.messages:generateProto 
+./gradlew :messaging:proto.messages:generateProto 
 
 4. Import the Gradle projects in your IDE and try to build the projects there. *Note:* Should you not need a project, please put a comment mark `#` in front of the line for the corresponding project, in the `root java folder`'s `build.gradle` file. *Please do not commit these changes though.*
 
@@ -48,13 +48,13 @@ _A `fat jar` is a jar which contains the compiled project along with every depen
   - Then go to the `root java folder` and run the respective project's `shadowJar` task.
   - The result fat jar will be created in the respective project's `build/libs` folder and its default name will be the `<project's name>-all.jar`.
 
-* As an example, let's see how to generate the fatJar of `link:https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.communication[hu.bme.mit.inf.modes3.messaging.communication]` project:
+* As an example, let's see how to generate the fatJar of `link:https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/communication[hu.bme.mit.inf.modes3.messaging.communication]` project:
 
 [source,shell]
 cd src/java
-./gradlew messaging:hu.bme.mit.inf.modes3.messaging.communication:shadowJar
+./gradlew :messaging:communication:shadowJar
 
-* The fat jar will be in the `src/java/messaging/hu.bme.mit.inf.modes3.messaging.communication/build/libs` folder and its name will be `hu.bme.mit.inf.modes3.messaging.communication-all.jar`
+* The fat jar will be in the `src/java/messaging/communication/build/libs` folder and its name will be `hu.bme.mit.inf.modes3.messaging.communication-all.jar`
 * For more info on the `shadow` gradle plugin, check its link:https://github.com/johnrengelman/shadow[repository].
 
 == Deployment
@@ -73,7 +73,7 @@ cd src/java
 
 2.  The generated zip and tar files will be in each project's `build/distributions/` folder, if the respective project is an application (see `apply plugin: 'application'` line in `build.gradle` in the project's folder). If it is not an application, then the `build/libs/` folder will contain a jar compiled from the project sources.
 
-3. The generated archives should be extracted, then the component can be run by the executable file in the extracted `bin` folder. Please note that on Windows you should use the executable which ends with `.exe`, on Linux or Unix machines use the one without the exe. Also note that the command-line parameters should be the same as if it was a jar. So that the parameters the runnable expects should be fulfilled.
+3. The generated archives should be extracted, then the component can be run by the executable file in the extracted `bin` folder. Please note that on Windows you should use the executable which ends with `.bat`, on Linux or Unix machines use the one without `.bat` ending. Also note that the command-line parameters should be the same as if it was a jar. So that the parameters the runnable expects should be fulfilled.
 
 - e.g. if we're in the extracted `hu.bme.mit.inf.modes3.components.occupancyquery` folder and its executable expects `-address root.modes3.intra -port 1883 -serial /dev/ttyUSB0` parameters, then the `bin/hu.bme.mit.inf.modes3.components.occupancyquery` file should be run as follows:
 
