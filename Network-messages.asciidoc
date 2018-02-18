@@ -2,7 +2,7 @@
 
 Messages are separated for two categories: _command_ and _state_. The previous one is to send _command_ to the recipient for which it replies with a _state_ / _status_ response. 
 
-The messages as of 07.09.2017 are defined by the https://github.com/google/protobuf[Protocol Buffers (protobuf)] format. They are inside the https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/proto.messages[hu.bme.mit.inf.modes3.messaging.proto.messages] project, in the https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/hu.bme.mit.inf.modes3.messaging.proto.messages/src/main/proto[/src/main/proto] folder. In order to generate Java classes from the proto files, you should: 
+The messages as of 07.09.2017 are defined by the https://github.com/google/protobuf[Protocol Buffers (protobuf)] format. They are inside the https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/proto.messages[hu.bme.mit.inf.modes3.messaging.proto.messages] project, in the https://github.com/FTSRG/BME-MODES3/tree/master/src/java/messaging/proto.messages/src/main/proto[/src/main/proto] folder. In order to generate Java classes from the proto files, you should: 
 
 . Install https://gradle.org/install/[gradle] on your machine.
 . Go to the https://github.com/FTSRG/BME-MODES3/tree/master/src/java)[root java folder] of the repository.
