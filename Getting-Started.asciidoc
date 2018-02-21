@@ -35,7 +35,7 @@ TIP: Should you have any problems during compiling the repository, visit the xre
 
 [source,shell]
 cd src/java
-./gradlew :messaging:proto.messages:generateProto 
+./gradlew :messaging:hu.bme.mit.inf.modes3.messaging.proto.messages:generateProto 
 
 4. Import the Gradle projects in your IDE and try to build the projects there. *Note:* Should you not need a project, please put a comment mark `#` in front of the line for the corresponding project, in the `root java folder`'s `build.gradle` file. *Please do not commit these changes though.*
 
@@ -52,7 +52,7 @@ _A `fat jar` is a jar which contains the compiled project along with every depen
 
 [source,shell]
 cd src/java
-./gradlew :messaging:communication:shadowJar
+./gradlew :messaging:hu.bme.mit.inf.modes3.messaging.communication:shadowJar
 
 * The fat jar will be in the `src/java/messaging/communication/build/libs` folder and its name will be `hu.bme.mit.inf.modes3.messaging.communication-all.jar`
 * For more info on the `shadow` gradle plugin, check its link:https://github.com/johnrengelman/shadow[repository].
