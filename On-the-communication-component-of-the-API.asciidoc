@@ -104,3 +104,6 @@ You should define the .proto file, generate Java classes from that, create a cla
 = Communication components architecture
 
 image::img/architecture/communication-architecture.jpg[Communication components architecture]
+
+= Message to topic mapping
+https://github.com/FTSRG/BME-MODES3/blob/master/src/java/messaging/messages/src/main/resources/topicMapping.json[Find here]
