@@ -18,3 +18,18 @@ To run the system-level safety logic, follow these steps:
 . See link:Building-and-deploying-the-repository[Build and deployment guide].
 . The entry point of the logic is located in the `hu.bme.mit.inf.modes3.components.safetylogic.systemlevel.event.app` project (`Main.xtend`).
 . Add the following command line parameters to run configuration: `-address root.modes3.intra -port 1883`.
+
+== Component-level safety logic
+
+Add the ssh key so that you do not have to enter the password each time:
+
+```
+eval $(ssh-agent)
+ssh-add modes3_key
+```
+
+Then login for each node separately (or use cluster SSH to login at once): `ssh debian@{t1-t6}.modes3.intra`
+
+Finally, on each node start the service: `sudo systemctl start modes3-componentlevel.sc`
+
+To stop the service, do it on each node: `sudo systemctl stop modes3-componentlevel.sc`
