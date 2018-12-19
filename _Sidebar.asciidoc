@@ -11,6 +11,7 @@ link:IoT-Core-Mobile-Controller[Mobile Controller] +
 
 === Gateway
 link:IoT-Core-Gateway-Messaging[Messaging with Node-RED] +
+link:IoT-Core-Gateway-StreamProcessor[Stream Processing] +
 
 ==== Gateway Functions
 link:IoT-Core-Gateway-Functions[Functions with Node-RED] +
