@@ -1,6 +1,6 @@
 = IoT
 
-link:IoT-Structure-overview[IoT-Structure-overview] +
+link:IoT-Structure-overview[IoT Structure overview] +
 
 = Base System
 link:Home[] +
