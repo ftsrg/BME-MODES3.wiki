@@ -10,6 +10,8 @@ link:Starting-the-IoT-Core[Starting the IoT-Core] +
 ==== Network messages
 link:IoT-Core-Network-Messages[IoT-Core Network Messages] +
 
+== Hardware
+
 = Base System
 link:Home[] +
 link:Structure-overview[Structure overview] +
