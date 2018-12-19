@@ -10,11 +10,15 @@ link:Starting-the-IoT-Core[Starting the IoT-Core] +
 
 === Gateway
 link:IoT-Core-Gateway-Messaging[Messaging with Node-RED] +
+
+==== Gateway Functions
 link:IoT-Core-Gateway-Functions[Functions with Node-RED] +
 link:IoT-Core-Gateway-API[Segment Control] +
 
 === Network messages
 link:IoT-Core-Network-Messages[Network Messages] +
+
+=== Camera
 
 == Hardware
 
