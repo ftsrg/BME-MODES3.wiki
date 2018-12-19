@@ -15,6 +15,9 @@ link:IoT-Core-Gateway-Messaging[Messaging with Node-RED] +
 link:IoT-Core-Gateway-Functions[Functions with Node-RED] +
 link:IoT-Core-Gateway-API[Segment Control] +
 
+=== DB and Visualisation
+link:IoT-Core-db[InfluxDb and Grafana] +
+
 === Network messages
 link:IoT-Core-Network-Messages[Network Messages] +
 
