@@ -12,7 +12,7 @@ link:Starting-the-IoT-Core[Starting the IoT-Core] +
 link:IoT-Core-Gateway-Messaging[Messaging with Node-RED] +
 
 === Network messages
-link:IoT-Core-Network-Messages[IoT-Core Network Messages] +
+link:IoT-Core-Network-Messages[Network Messages] +
 
 == Hardware
 
