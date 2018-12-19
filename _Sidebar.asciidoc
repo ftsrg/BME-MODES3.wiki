@@ -9,7 +9,7 @@ link:Starting-the-IoT-Core[Starting the IoT-Core] +
 == Software
 
 === Gateway
-link:IoT-Core-Gateway-Messaging[Messaging] +
+link:IoT-Core-Gateway-Messaging[Messaging with Node-RED] +
 
 === Network messages
 link:IoT-Core-Network-Messages[IoT-Core Network Messages] +
