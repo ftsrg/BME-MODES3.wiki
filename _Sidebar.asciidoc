@@ -7,7 +7,7 @@ link:IoT-Structure-overview[Structure overview] +
 link:Starting-the-IoT-Core[Starting the IoT-Core] +
 
 == Software
-link:IoT-Core-Mobile-Controller[Mobile Controller]+
+link:IoT-Core-Mobile-Controller[Mobile Controller] +
 
 === Gateway
 link:IoT-Core-Gateway-Messaging[Messaging with Node-RED] +
