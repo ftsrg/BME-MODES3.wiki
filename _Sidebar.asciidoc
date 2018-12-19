@@ -8,9 +8,10 @@ link:Starting-the-IoT-Core[Starting the IoT-Core] +
 
 == Software
 
-link:IoT-Core-Gateway[Gateway] +
+=== Gateway
+link:IoT-Core-Gateway-Messaging[Messaging] +
 
-==== Network messages
+=== Network messages
 link:IoT-Core-Network-Messages[IoT-Core Network Messages] +
 
 == Hardware
