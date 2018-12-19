@@ -4,6 +4,6 @@ You could read more about [Sensors](https://github.com/FTSRG/BME-MODES3/wiki/Sen
 [Gateway](https://github.com/FTSRG/BME-MODES3/wiki#gateway),
 [Visualisation](https://github.com/FTSRG/BME-MODES3/wiki#db-and-visualisation).
 
-`Sensors collect RawData, then send to Gateway.`
+Sensors collect RawData, then send to Gateway.
 
-`Gateway [process](https://github.com/FTSRG/BME-MODES3/wiki/IoT-Core-Gateway-StreamProcessor) incoming RawData. After the process, clean data sent to DB for Visualisation, and also to Station Controller.`
+Gateway [process](https://github.com/FTSRG/BME-MODES3/wiki/IoT-Core-Gateway-StreamProcessor) incoming RawData. After the process, clean data sent to DB for Visualisation, and also to Station Controller.
