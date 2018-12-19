@@ -1,3 +1,8 @@
+= IoT
+
+link:IoT-Structure-overview[IoT-Structure-overview] +
+
+= Base System
 link:Home[] +
 link:Structure-overview[Structure overview] +
 link:Starting-the-demonstrator[Starting the demonstrator] +
@@ -29,7 +34,6 @@ link:HW-Expander-design[Expander design] +
 link:HW-Segment-actuator[BeagleBone expander: Segment actuator] +
 link:HW-Turnout-actuator[BeagleBone expander: Turnout Actuator] +
 link:HW-BeagleBone-expander-assignments[BeagleBone expander assignments]
-
 
 == Archive
 
