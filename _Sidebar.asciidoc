@@ -15,6 +15,9 @@ link:IoT-Core-Network-Messages[IoT-Core Network Messages] +
 
 == Hardware
 
+link:Sensors[Sensors] +
+link:3D-models[3D Models] +
+
 = Base System
 link:Home[] +
 link:Structure-overview[Structure overview] +
