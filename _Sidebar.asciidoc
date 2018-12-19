@@ -10,6 +10,8 @@ link:Starting-the-IoT-Core[Starting the IoT-Core] +
 
 === Gateway
 link:IoT-Core-Gateway-Messaging[Messaging with Node-RED] +
+link:IoT-Core-Gateway-Functions[Functions with Node-RED] +
+link:IoT-Core-Gateway-API[Control Segments] +
 
 === Network messages
 link:IoT-Core-Network-Messages[Network Messages] +
@@ -38,7 +40,7 @@ link:arduino-ide-best-practices[Arduino IDE best practices] +
 link:On-the-communication-component-of-the-API[On the communication component of the API] +
 link:Network-messages[Network messages] +
 link:Sensor-JSON-messages[Sensor JSON messages] +
-
+link:IoT-Core-JAVA-API[Using API under JAVA] +
 
 ==== State machine based safety logic
 
