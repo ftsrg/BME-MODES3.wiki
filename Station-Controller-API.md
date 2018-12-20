@@ -16,8 +16,8 @@ You can request manually to get Segment State current state, to `Topic: segment/
 Just send:  
 ```
 Topic: segment/state
-{"segmentID":01,"getstate":"one"}     //for one state
-{"getstate":"every"}     //for every states
+{"segmentID":01,"getstate":"one"}  //for one state
+{"getstate":"every"}               //for every states
 ```
 
 
