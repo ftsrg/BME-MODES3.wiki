@@ -16,3 +16,11 @@ influxd
 use modes
 show measurements
 ```
+
+---
+
+Sensor codes are under [ArduinoCodes](https://github.com/FTSRG/BME-MODES3/tree/IoT-Core/ArduinoCodes).
+
+---
+
+Camera codes are [here](https://github.com/FTSRG/BME-MODES3/tree/IoT-Core/station_camera).
