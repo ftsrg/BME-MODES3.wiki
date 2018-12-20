@@ -1,5 +1,5 @@
 ### Welcome here!
-## All passwords are located in Basecamp under docs&files.  
+## All passwords are located in Basecamp under [docs&files](https://3.basecamp.com/3198646/buckets/5714409/documents/1113561194).  
 You could reach Gateway's SSH by `ssh pi@192.168.1.150`.  
 Node-RED from any browser `192.168.1.150:1883`.  
 Station Controller runs on Node-RED, for basic functionalites.  
