@@ -1,9 +1,18 @@
 ### Welcome here!
-## All passwords are located in Basecamp under docs&files.
-
+## All passwords are located in Basecamp under docs&files.  
 You could reach Gateway's SSH by `ssh pi@192.168.1.150`.  
 Node-RED from any browser `192.168.1.150:1883`.  
 Station Controller runs on Node-RED, for basic functionalites.  
-A different [Station Controller](https://github.com/FTSRG/BME-MODES3/tree/IoT-Core/GatewayCodes) runs directly on Gateway.
+A different [Station Controller](https://github.com/FTSRG/BME-MODES3/tree/IoT-Core/GatewayCodes) runs directly on Gateway.  
 
+---
 
+DB and Visualisation runs on "Modes laptop", `ssh modes@192.168.1.153`.
+Grafana: `192.168.1.153:3000`
+InfluxDB:
+```
+ssh modes@192.168.1.153
+influxd
+use modes
+show measurements
+```
