@@ -12,7 +12,7 @@ Topic: segment/state
 
 ---
 
-You can request manually to get Segment State current state, to `Topic: segment/state`.  
+You can request manually to get Segment State current state.    
 Just send:  
 ```
 Topic: segment/state
