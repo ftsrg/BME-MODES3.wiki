@@ -8,7 +8,7 @@ A different [Station Controller](https://github.com/FTSRG/BME-MODES3/tree/IoT-Co
 ---
 
 DB and Visualisation runs on "Modes laptop", `ssh modes@192.168.1.153`.  
-Grafana: `192.168.1.153:3000`
+Grafana: `192.168.1.153:3000`  
 InfluxDB:  
 ```
 ssh modes@192.168.1.153
