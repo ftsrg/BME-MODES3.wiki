@@ -6,6 +6,6 @@ State changed messages are sent automatically by StationControllerAPI.
 
 ```
 Topic: segment/state
-{"segmentID":01,"state":"0"}
-{"segmentID":01,"state":"1"}
+{"segmentID":01,"state":0}
+{"segmentID":01,"state":1}
 ```
