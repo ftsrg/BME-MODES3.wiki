@@ -1,1 +1,1 @@
-TODO
+You can read more about Station Controller API message [here](https://github.com/FTSRG/BME-MODES3/wiki/Station-Controller-API).
