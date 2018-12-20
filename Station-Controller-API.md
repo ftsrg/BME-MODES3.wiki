@@ -3,8 +3,8 @@
 ### Segment State
 Status info about a segment if it is enabled or disabled.
 
-'''
-Topic: segment/sate
+```
+Topic: segment/state
 {"segmentID":01,"state":"on"}
 {"segmentID":01,"state":"off"}
-'''
+```
