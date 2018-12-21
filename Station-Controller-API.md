@@ -6,8 +6,8 @@ Segment State changed messages are sent automatically by StationControllerAPI.
 "state" has the current state.
 ```
 Topic: segment/state
-{"segmentID":01,"state":0}
-{"segmentID":01,"state":1}
+{"segmentID":01,"state":0} //disabled
+{"segmentID":01,"state":1} //enabled
 ```
 
 ---
