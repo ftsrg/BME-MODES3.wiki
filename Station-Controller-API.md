@@ -9,7 +9,7 @@ Topic: segment/state
 {"segmentID":01,"state":0} //disabled
 {"segmentID":01,"state":1} //enabled
 ```
-You can request manually to get Segment State current state.    
+In addition, to extend basic functionality, you can request manually to get Segment State current state.    
 Just send:  
 ```
 Topic: segment/state
@@ -29,7 +29,7 @@ Topic: turnout/state
 {"turnoutID":01,"state":"divergent"} 
 ```
 
-You can request manually to get Turnout State current state.    
+In addition, to extend basic functionality, you can request manually to get Turnout State current state.    
 Just send:  
 ```
 Topic: turnout/state
