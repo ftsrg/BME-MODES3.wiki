@@ -25,8 +25,8 @@ Turnout State changed messages are sent automatically by StationControllerAPI.
 "state" has the current state.
 ```
 Topic: turnout/state
-{"turnoutID":01,"state":0} //disabled
-{"turnoutID":01,"state":1} //enabled
+{"turnoutID":01,"state":"straight"}
+{"turnoutID":01,"state":"divergent"} 
 ```
 
 You can request manually to get Turnout State current state.    
