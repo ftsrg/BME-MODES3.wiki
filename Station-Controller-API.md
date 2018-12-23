@@ -20,7 +20,7 @@ Topic: segment/state
 ---
 
 ### Turnout State
-Status info about a turnout’s reference state, if it is straight or divergent. 
+Status info about a turnout’s reference state, if it is straight or divergent.  
 Turnout State changed messages are sent automatically by StationControllerAPI.  
 "state" has the current state.
 ```
