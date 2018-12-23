@@ -206,7 +206,7 @@ message TurnoutState {
 	TurnoutStateValue state = 2;
 }
 
-Status info about a turnout's reference state, if it is straight or divergent)
+Status info about a turnout's reference state, if it is straight or divergent.
 
 
 == Enums
