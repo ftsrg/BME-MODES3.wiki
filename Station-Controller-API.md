@@ -13,8 +13,8 @@ In addition, to extend basic functionality, you can request manually to get Segm
 Just send:  
 ```
 Topic: segment/state
-{"segmentID":01,"getstate":"one"}  //for one state
-{"getstate":"every"}               //for every states
+{"segmentID":01,"getstate":"one"}  //for one segment
+{"getstate":"every"}               //for every segments
 ```
 
 ---
@@ -35,6 +35,27 @@ Just send:
 Topic: turnout/state
 {"turnoutID":01,"getstate":"one"}  //for one state
 {"getstate":"every"}               //for every states
+```
+
+---
+
+
+### Segment Occupancy
+Status info about which segment has train on it.  
+Segment Occupancy messages are sent automatically by StationControllerAPI.  
+"state" has the current state.
+```
+Topic: segment/occupancy
+{"segmentID":01,"occupancy":"occupied"}
+{"segmentID":01,"occupancy":"free"}
+```
+
+In addition, to extend basic functionality, you can request manually to get Occupancy.    
+Just send:  
+```
+Topic: segment/occupancy
+{"segmentID":01,"getoccupancy":"one"}  //for one segment
+{"getoccupancy":"every"}               //for every segment
 ```
 
 
