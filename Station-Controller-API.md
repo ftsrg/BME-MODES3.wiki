@@ -59,7 +59,7 @@ Topic: segment/occupancy
 ```
 
 ## Command Messages
-### Segment State Change
+### Segment State Command
 Change Segment State to enabled or disabled. 
  
 ```
@@ -67,5 +67,14 @@ Topic: command/segment
 {"segmentID":01,"state":0} //disabled
 {"segmentID":01,"state":1} //enabled
 ```
+---
 
+### Turnout State Command
+Change Turnout State to straight or divergent.
+
+```
+Topic: command/turnout
+{"turnoutID":01,"state":"straight"}
+{"turnoutID":01,"state":"divergent"} 
+```
 
