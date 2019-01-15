@@ -67,6 +67,15 @@ Topic: command/segment
 {"segmentID":01,"state":0} //disabled
 {"segmentID":01,"state":1} //enabled
 ```
+
+Change every Segment State to enabled or disabled. 
+ 
+```
+Topic: command/segment
+{"stateAll":0} //disabled
+{"stateAll":1} //enabled
+```
+
 ---
 
 ### Turnout State Command
