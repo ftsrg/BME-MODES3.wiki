@@ -1,3 +1,5 @@
+Creates a simple MQTT interface, to use MoDeS3 resources.
+
 # Messages
 ## Status Messages
 ### Segment State
