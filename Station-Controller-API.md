@@ -1,4 +1,4 @@
-Creates a simple MQTT interface, to use MoDeS3 resources.
+This is a MQTT interface, to use MoDeS3 resources.
 
 # Messages
 ## Status Messages
