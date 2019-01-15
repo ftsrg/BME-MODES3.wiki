@@ -86,4 +86,3 @@ Topic: command/turnout
 {"turnoutID":01,"state":"straight"}
 {"turnoutID":01,"state":"divergent"} 
 ```
-
