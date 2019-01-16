@@ -8,14 +8,14 @@ Segment State changed messages are sent automatically by StationControllerAPI.
 "state" has the current state.
 ```
 Topic: segment/state
-{"segmentID":01,"state":0} //disabled
-{"segmentID":01,"state":1} //enabled
+{"segmentID":1,"state":0} //disabled
+{"segmentID":1,"state":1} //enabled
 ```
 In addition, to extend basic functionality, you can request manually to get Segment State current state.    
 Just send:  
 ```
 Topic: segment/state
-{"segmentID":01,"getstate":"one"}  //for one segment
+{"segmentID":1,"getstate":"one"}  //for one segment
 {"getstate":"every"}               //for every segments
 ```
 
@@ -27,15 +27,15 @@ Turnout State changed messages are sent automatically by StationControllerAPI.
 "state" has the current state.
 ```
 Topic: turnout/state
-{"turnoutID":01,"state":"straight"}
-{"turnoutID":01,"state":"divergent"} 
+{"turnoutID":1,"state":"straight"}
+{"turnoutID":1,"state":"divergent"} 
 ```
 
 In addition, to extend basic functionality, you can request manually to get Turnout State current state.    
 Just send:  
 ```
 Topic: turnout/state
-{"turnoutID":01,"getstate":"one"}  //for one state
+{"turnoutID":1,"getstate":"one"}  //for one state
 {"getstate":"every"}               //for every states
 ```
 
@@ -48,15 +48,15 @@ Segment Occupancy messages are sent automatically by StationControllerAPI.
 "state" has the current state.
 ```
 Topic: segment/occupancy
-{"segmentID":01,"occupancy":"occupied"}
-{"segmentID":01,"occupancy":"free"}
+{"segmentID":1,"occupancy":"occupied"}
+{"segmentID":1,"occupancy":"free"}
 ```
 
 In addition, to extend basic functionality, you can request manually to get Occupancy.    
 Just send:  
 ```
 Topic: segment/occupancy
-{"segmentID":01,"getoccupancy":"one"}  //for one segment
+{"segmentID":1,"getoccupancy":"one"}  //for one segment
 {"getoccupancy":"every"}               //for every segment
 ```
 
@@ -66,8 +66,8 @@ Change Segment State to enabled or disabled.
  
 ```
 Topic: command/segment
-{"segmentID":01,"state":0} //disabled
-{"segmentID":01,"state":1} //enabled
+{"segmentID":1,"state":0} //disabled
+{"segmentID":1,"state":1} //enabled
 ```
 
 Change every Segment State to enabled or disabled. 
@@ -85,8 +85,8 @@ Change Turnout State to straight or divergent.
 
 ```
 Topic: command/turnout
-{"turnoutID":01,"state":"straight"}
-{"turnoutID":01,"state":"divergent"} 
+{"turnoutID":1,"state":"straight"}
+{"turnoutID":1,"state":"divergent"} 
 ```
 ---
 
@@ -97,4 +97,14 @@ Topic: command/train
 {"trainID":"taurus","speed":0, "direction":"forward"} 
 {"trainID":"piros","speed":126, "direction":"backward"}  //max 126
 {"trainID":"sncf","speed":64, "direction":"backward"} 
+```
+---
+
+
+### Segment Occupancy Command
+Set Segment Occupancy.
+```
+Topic: command/occupancy
+{"segmentID":1,"occupancy":"occupied"}
+{"segmentID":1,"occupancy":"free"}
 ```
