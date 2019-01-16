@@ -60,6 +60,7 @@ Topic: segment/occupancy
 {"getoccupancy":"every"}               //for every segment
 ```
 
+
 ## Command Messages
 ### Segment State Command
 Change Segment State to enabled or disabled. 
@@ -76,6 +77,14 @@ Change every Segment State to enabled or disabled.
 Topic: command/segment
 {"stateAll":0} //disabled
 {"stateAll":1} //enabled
+```
+---
+### Segment Occupancy Command
+Set Segment Occupancy.
+```
+Topic: command/occupancy
+{"segmentID":1,"occupancy":"occupied"}
+{"segmentID":1,"occupancy":"free"}
 ```
 
 ---
@@ -101,10 +110,3 @@ Topic: command/train
 ---
 
 
-### Segment Occupancy Command
-Set Segment Occupancy.
-```
-Topic: command/occupancy
-{"segmentID":1,"occupancy":"occupied"}
-{"segmentID":1,"occupancy":"free"}
-```
