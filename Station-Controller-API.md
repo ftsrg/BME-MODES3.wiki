@@ -88,3 +88,11 @@ Topic: command/turnout
 {"turnoutID":01,"state":"straight"}
 {"turnoutID":01,"state":"divergent"} 
 ```
+### Train Speed Command
+Set Train speed and direction
+```
+Topic: command/train
+{"trainID":"taurus","speed":0, "direction":"forward"} 
+{"trainID":"piros","speed":126, "direction":"backward"}  //max 126
+{"trainID":"sncf","speed":64, "direction":"backward"} 
+```
