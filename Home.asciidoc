@@ -6,4 +6,5 @@ A brief overview of the project is available in link:https://github.com/FTSRG/BM
 
 == MoDeS3 network architecture theoretical overview and practical deep dive into listening to network messages (i.e. section occupancies)
 
-See in Hungarian in link:https://github.com/ftsrg/BME-MODES3/files/15313813/modes3.txt[this file].
+See in Hungarian in link:https://github.com/ftsrg/BME-MODES3/files/15313867/modes3.txt[this file].
+
